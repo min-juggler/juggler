@@ -195,6 +195,15 @@ def save_json(path, data):
     os.replace(tmp, path)
 
 
+def same_data(a, b):
+    """fetched_at(実行のたびに変わる)を除いて中身が同じか見る。
+    これを見ないと、データに変化が無くても毎回コミットが積まれてしまう。"""
+    if a is None or b is None:
+        return False
+    strip = lambda d: {k: v for k, v in d.items() if k != "fetched_at"}
+    return strip(a) == strip(b)
+
+
 def live_stands(store):
     """G数が入っている台の数。中身の薄いスナップショットで上書きしないための判定に使う。"""
     return sum(1 for m in store.get("machines", [])
@@ -246,11 +255,11 @@ def main():
                 # 中身のある方を残す。再取得で空スナップショットが来ても消さない。
                 if old and live_stands(old) > live_stands(st):
                     continue
-                if old == st:
+                if same_data(old, st):
                     continue
                 rec["stores"][sid] = st
+                rec["fetched_at"] = st["fetched_at"]
                 touched = True
-            rec["fetched_at"] = st["fetched_at"]
         if touched:
             save_json(path, hist)
             changed.append("history/%s.json" % month)
@@ -266,7 +275,7 @@ def main():
         old = cur["stores"].get(sid)
         if old and old.get("data_date") == today and live_stands(old) > live_stands(st):
             continue
-        if old != st:
+        if not same_data(old, st):
             cur["stores"][sid] = st
             touched = True
     if touched:

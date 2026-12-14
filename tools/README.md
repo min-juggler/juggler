@@ -64,3 +64,30 @@ python3 tools/collect_pscube.py
 - **書式をブックマークレットと揃える**（history は圧縮、他は indent 2）。
   揃えないと毎回ファイル全体が差分になる。
 - UA はブラウザを騙らず素性を書く。リクエスト間隔は 1.5 秒。
+
+## 自動実行（Mac / launchd）
+
+`tools/auto_collect.sh` を launchd が毎日 23:30 と 07:00（保険）に呼ぶ。
+07:00 の方は、23:30 に Mac が寝ていた場合の取りこぼし用。
+
+```sh
+# 登録
+cp tools/com.juggler.collect.plist ~/Library/LaunchAgents/
+launchctl bootstrap "gui/$UID" ~/Library/LaunchAgents/com.juggler.collect.plist
+
+# 状態を見る / 今すぐ動かす / 外す
+launchctl print    "gui/$UID/com.juggler.collect" | grep -E "runs|last exit code"
+launchctl kickstart "gui/$UID/com.juggler.collect"
+launchctl bootout   "gui/$UID/com.juggler.collect"
+```
+
+ログは `~/Library/Logs/juggler/collect.log`。1MBを超えたら自動で切り詰める。
+
+数日動かなくても、保持日数（成沢7日 / MGM3日）の範囲なら次の実行で穴が埋まる。
+ネットに出られないときは何もせず終了して次回に回す。
+
+### GitHub Actions で動かす場合
+
+`.github/workflows/collect.yml` を push すれば Mac と無関係にクラウドで回せるが、
+**push するトークンに `workflow` スコープが要る**（無いと remote rejected になる）。
+その場合 launchd 側は外しておくこと（二重に走る）。
