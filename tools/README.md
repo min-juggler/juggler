@@ -23,3 +23,44 @@ ghGet の1行目で TypeError になって全く動かなくなった。構文�
 
 Node が入っていない環境なので osascript (JavaScriptCore) で動かしている。
 JXA は Promise の microtask を回さないため、確認できるのは最初の await までの同期部分だけ。
+
+---
+
+# tools/collect_pscube.py
+
+ベガスベガス成沢店 / MGM米沢店 の台データを自動で取る。
+`.github/workflows/collect.yml` が毎日 JST 23:30 と翌06:00 に実行する。手でも動く:
+
+```sh
+python3 tools/collect_pscube.py
+```
+
+標準ライブラリだけで動くので pip install は要らない。書き込むのは
+`docs/data/stores.json`（当日分）と `docs/data/history/YYYY-MM.json`（全保持日分）。
+
+## なぜこの2店だけなのか（2026-12-14 調査）
+
+7店のデータ元は3系統あり、無人で取りにいってよいのは P'sCUBE だけだった。
+
+| 系統 | 店 | robots.txt | ゲート | 自動化 |
+|---|---|---|---|---|
+| P'sCUBE (www.pscube.jp) | 成沢 / MGM | `User-agent: *` → `Allow: /`、`Content-Signal: use=reference` | なし | する |
+| テラモバ (*.teramoba2.com) | アイランド米沢 / 上山 / ベガス米沢 | `Disallow: /*/standlist_slot/`、`/*/rack_info_kt/`、`/*/standgraph/` | 利用規約の同意ページ | **しない** |
+| ダイナム (www.dynam-data.jp) | 天童 / 米沢 | 無し(404) | `nc-captcha.php` の bot ゲート | **しない** |
+
+テラモバは robots.txt がデータのあるパスそのものを拒否しているうえ、同意ページの
+規約本文に「スクレイピングと判断し、またはスクレイピングに類すると判断し、不当に
+データを収集したりアクセスする行為」の禁止が明記されている。ダイナムの captcha も
+同じく「自動アクセスお断り」の意思表示であって、破る対象ではない。
+**この5店は今まで通りブックマークレットを人が押して取ること。**
+
+## 取得の作りで気をつけている点
+
+- **毎回その店の保持日分を全部取り直す**（成沢 D0〜D6 / MGM D0〜D2）。1日落ちても
+  次の実行で穴が埋まる。日付はローカル時刻ではなくデータ側の `YMD_biz` を使う。
+- **合算データのキーは店で違う**（成沢 `toku0` / MGM `toku1`）。決め打ちせず
+  `toku\d+` を走査して `ratio` を持つものを拾う。
+- **中身の薄いスナップショットで上書きしない**。既存のほうが稼働台数が多ければ残す。
+- **書式をブックマークレットと揃える**（history は圧縮、他は indent 2）。
+  揃えないと毎回ファイル全体が差分になる。
+- UA はブラウザを騙らず素性を書く。リクエスト間隔は 1.5 秒。

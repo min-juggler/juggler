@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-10-15T22:05:55.848Z",
+  "fetched_at": "2026-12-14T14:22:22.813Z",
   "stores": {
     "yonezawa": {
       "name": "アイランド米沢店",
@@ -4946,514 +4946,62 @@
       "name": "ベガスベガス成沢店",
       "machines": [
         {
-          "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-          "count": 26,
-          "stands": [
-            {
-              "rack_no": "850",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 7904,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 49,
-              "combined_prob": 161.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "851",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 311,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 311,
-              "combined_only": true
-            },
-            {
-              "rack_no": "852",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3735,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 28,
-              "combined_prob": 133.4,
-              "combined_only": true
-            },
-            {
-              "rack_no": "853",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 1044,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 3,
-              "combined_prob": 348,
-              "combined_only": true
-            },
-            {
-              "rack_no": "854",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3377,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 22,
-              "combined_prob": 153.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "855",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3807,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 23,
-              "combined_prob": 165.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "856",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3331,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 22,
-              "combined_prob": 151.4,
-              "combined_only": true
-            },
-            {
-              "rack_no": "857",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 1359,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 151,
-              "combined_only": true
-            },
-            {
-              "rack_no": "858",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 6202,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 57,
-              "combined_prob": 108.8,
-              "combined_only": true
-            },
-            {
-              "rack_no": "859",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 400,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 400,
-              "combined_only": true
-            },
-            {
-              "rack_no": "860",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 695,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 3,
-              "combined_prob": 231.7,
-              "combined_only": true
-            },
-            {
-              "rack_no": "861",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3264,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 16,
-              "combined_prob": 204,
-              "combined_only": true
-            },
-            {
-              "rack_no": "862",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 2130,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 11,
-              "combined_prob": 193.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "863",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 1510,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 5,
-              "combined_prob": 302,
-              "combined_only": true
-            },
-            {
-              "rack_no": "864",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 1454,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 8,
-              "combined_prob": 181.7,
-              "combined_only": true
-            },
-            {
-              "rack_no": "865",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3159,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 22,
-              "combined_prob": 143.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "866",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 2637,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 17,
-              "combined_prob": 155.1,
-              "combined_only": true
-            },
-            {
-              "rack_no": "867",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 2385,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 10,
-              "combined_prob": 238.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "979",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3894,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 22,
-              "combined_prob": 177,
-              "combined_only": true
-            },
-            {
-              "rack_no": "980",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 4318,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 31,
-              "combined_prob": 139.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "981",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "982",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5236,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 37,
-              "combined_prob": 141.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "983",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 2240,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 14,
-              "combined_prob": 160,
-              "combined_only": true
-            },
-            {
-              "rack_no": "984",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 2045,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 12,
-              "combined_prob": 170.4,
-              "combined_only": true
-            },
-            {
-              "rack_no": "985",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 1733,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 192.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "986",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3953,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 24,
-              "combined_prob": 164.7,
-              "combined_only": true
-            }
-          ]
-        },
-        {
-          "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-          "count": 16,
-          "stands": [
-            {
-              "rack_no": "775",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 551,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 551,
-              "combined_only": true
-            },
-            {
-              "rack_no": "776",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 592,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 296,
-              "combined_only": true
-            },
-            {
-              "rack_no": "777",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2531,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 18,
-              "combined_prob": 140.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "778",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1105,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 157.9,
-              "combined_only": true
-            },
-            {
-              "rack_no": "779",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "780",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1330,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 8,
-              "combined_prob": 166.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "781",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 4883,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 39,
-              "combined_prob": 125.2,
-              "combined_only": true
-            },
-            {
-              "rack_no": "987",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1089,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 155.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "988",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 978,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 5,
-              "combined_prob": 195.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "989",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "990",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 980,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 3,
-              "combined_prob": 326.7,
-              "combined_only": true
-            },
-            {
-              "rack_no": "991",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "992",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1987,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 11,
-              "combined_prob": 180.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "993",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 745,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 186.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "994",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "995",
-              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2286,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 18,
-              "combined_prob": 127,
-              "combined_only": true
-            }
-          ]
-        },
-        {
           "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
           "count": 16,
           "stands": [
             {
-              "rack_no": "957",
+              "rack_no": "955",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
+              "games": 303,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 1,
+              "combined_prob": 303.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "956",
+              "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 617,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 1,
+              "combined_prob": 617.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "957",
+              "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1023,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 9,
+              "combined_prob": 113.7,
               "combined_only": true
             },
             {
               "rack_no": "958",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1457,
+              "games": 2494,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 161.9,
+              "total_bonus": 20,
+              "combined_prob": 124.7,
               "combined_only": true
             },
             {
               "rack_no": "959",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 659,
+              "games": 1783,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 164.8,
+              "total_bonus": 11,
+              "combined_prob": 162.1,
               "combined_only": true
             },
             {
@@ -5464,29 +5012,29 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0,
+              "combined_prob": 0.0,
               "combined_only": true
             },
             {
               "rack_no": "961",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1058,
+              "games": 740,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 117.6,
+              "total_bonus": 2,
+              "combined_prob": 370.0,
               "combined_only": true
             },
             {
               "rack_no": "962",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
+              "games": 538,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 2,
+              "combined_prob": 269.0,
               "combined_only": true
             },
             {
@@ -5497,18 +5045,18 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0,
+              "combined_prob": 0.0,
               "combined_only": true
             },
             {
               "rack_no": "964",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2195,
+              "games": 722,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 14,
-              "combined_prob": 156.8,
+              "total_bonus": 3,
+              "combined_prob": 240.7,
               "combined_only": true
             },
             {
@@ -5519,316 +5067,338 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0,
+              "combined_prob": 0.0,
               "combined_only": true
             },
             {
               "rack_no": "966",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
+              "games": 1134,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 7,
+              "combined_prob": 162.0,
               "combined_only": true
             },
             {
               "rack_no": "967",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1140,
+              "games": 2504,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 162.9,
+              "total_bonus": 19,
+              "combined_prob": 131.8,
               "combined_only": true
             },
             {
               "rack_no": "968",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
+              "games": 1733,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 12,
+              "combined_prob": 144.4,
               "combined_only": true
             },
             {
               "rack_no": "969",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
+              "games": 593,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 2,
+              "combined_prob": 296.5,
               "combined_only": true
             },
             {
               "rack_no": "970",
               "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
+              "games": 849,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "971",
-              "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1917,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 213,
-              "combined_only": true
-            },
-            {
-              "rack_no": "972",
-              "machine_name": "SｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 6,
+              "combined_prob": 141.5,
               "combined_only": true
             }
           ]
         },
         {
-          "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-          "count": 10,
+          "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+          "count": 5,
           "stands": [
             {
-              "rack_no": "947",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1704,
+              "rack_no": "974",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "975",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 386,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 1,
+              "combined_prob": 386.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "976",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 1607,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 10,
+              "combined_prob": 160.7,
+              "combined_only": true
+            },
+            {
+              "rack_no": "977",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 1699,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 12,
-              "combined_prob": 142,
+              "combined_prob": 141.6,
               "combined_only": true
             },
             {
-              "rack_no": "948",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1838,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 262.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "949",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 393,
+              "rack_no": "978",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 134,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 393,
-              "combined_only": true
-            },
-            {
-              "rack_no": "950",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 3301,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 23,
-              "combined_prob": 143.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "951",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 441,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 220.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "952",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 4890,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 32,
-              "combined_prob": 152.8,
-              "combined_only": true
-            },
-            {
-              "rack_no": "953",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 707,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 707,
-              "combined_only": true
-            },
-            {
-              "rack_no": "954",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "955",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 4838,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 36,
-              "combined_prob": 134.4,
-              "combined_only": true
-            },
-            {
-              "rack_no": "956",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "combined_prob": 134.0,
               "combined_only": true
             }
           ]
         },
         {
-          "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-          "count": 10,
+          "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+          "count": 19,
           "stands": [
             {
-              "rack_no": "996",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 1367,
+              "rack_no": "775",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 2535,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 151.9,
+              "total_bonus": 17,
+              "combined_prob": 149.1,
               "combined_only": true
             },
             {
-              "rack_no": "997",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 1029,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 5,
-              "combined_prob": 205.8,
-              "combined_only": true
-            },
-            {
-              "rack_no": "998",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "999",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 288,
+              "rack_no": "776",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 239,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 288,
+              "combined_prob": 239.0,
               "combined_only": true
             },
             {
-              "rack_no": "1000",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 557,
+              "rack_no": "777",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 4637,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 42,
+              "combined_prob": 110.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "778",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 2132,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 15,
+              "combined_prob": 142.1,
+              "combined_only": true
+            },
+            {
+              "rack_no": "779",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 1010,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 6,
+              "combined_prob": 168.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "780",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 1401,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 9,
+              "combined_prob": 155.7,
+              "combined_only": true
+            },
+            {
+              "rack_no": "781",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 849,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 4,
+              "combined_prob": 212.3,
+              "combined_only": true
+            },
+            {
+              "rack_no": "987",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 7988,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 71,
+              "combined_prob": 112.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "988",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 713,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 5,
-              "combined_prob": 111.4,
+              "combined_prob": 142.6,
               "combined_only": true
             },
             {
-              "rack_no": "1001",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "rack_no": "989",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 329,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 1,
+              "combined_prob": 329.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "990",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 375,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 2,
+              "combined_prob": 187.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "991",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 4666,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 33,
+              "combined_prob": 141.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "992",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
               "games": 0,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0,
+              "combined_prob": 0.0,
               "combined_only": true
             },
             {
-              "rack_no": "1002",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 3484,
+              "rack_no": "993",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 3916,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 21,
+              "combined_prob": 186.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "994",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 1359,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 9,
+              "combined_prob": 151.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "995",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 751,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 2,
+              "combined_prob": 375.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "996",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 2635,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 24,
+              "combined_prob": 109.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "997",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 454,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 2,
+              "combined_prob": 227.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "998",
+              "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
+              "games": 3801,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 26,
-              "combined_prob": 134,
-              "combined_only": true
-            },
-            {
-              "rack_no": "1003",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "1004",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "1005",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "combined_prob": 146.2,
               "combined_only": true
             }
           ]
@@ -5840,78 +5410,636 @@
             {
               "rack_no": "768",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 738,
+              "games": 654,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 184.5,
+              "total_bonus": 3,
+              "combined_prob": 218.0,
               "combined_only": true
             },
             {
               "rack_no": "769",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 2576,
+              "games": 1894,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 18,
-              "combined_prob": 143.1,
+              "total_bonus": 12,
+              "combined_prob": 157.8,
               "combined_only": true
             },
             {
               "rack_no": "770",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 1760,
+              "games": 1327,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 11,
-              "combined_prob": 160,
+              "total_bonus": 6,
+              "combined_prob": 221.2,
               "combined_only": true
             },
             {
               "rack_no": "771",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 1312,
+              "games": 870,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 11,
-              "combined_prob": 119.3,
+              "total_bonus": 5,
+              "combined_prob": 174.0,
               "combined_only": true
             },
             {
               "rack_no": "772",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 4030,
+              "games": 5104,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 25,
-              "combined_prob": 161.2,
+              "total_bonus": 43,
+              "combined_prob": 118.7,
               "combined_only": true
             },
             {
               "rack_no": "773",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 390,
+              "games": 2764,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 390,
+              "total_bonus": 19,
+              "combined_prob": 145.5,
               "combined_only": true
             },
             {
               "rack_no": "774",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 2582,
+              "games": 2013,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 9,
+              "combined_prob": 223.7,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+          "count": 8,
+          "stands": [
+            {
+              "rack_no": "947",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 3268,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 26,
+              "combined_prob": 125.7,
+              "combined_only": true
+            },
+            {
+              "rack_no": "948",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 572,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 2,
+              "combined_prob": 286.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "949",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 347,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 1,
+              "combined_prob": 347.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "950",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 3088,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 20,
+              "combined_prob": 154.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "951",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1410,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 11,
+              "combined_prob": 128.2,
+              "combined_only": true
+            },
+            {
+              "rack_no": "952",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 880,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 4,
+              "combined_prob": 220.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "953",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1454,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 6,
+              "combined_prob": 242.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "954",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 2527,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 14,
+              "combined_prob": 180.5,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+          "count": 4,
+          "stands": [
+            {
+              "rack_no": "868",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "869",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 3242,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 26,
+              "combined_prob": 124.7,
+              "combined_only": true
+            },
+            {
+              "rack_no": "870",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 1588,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 8,
+              "combined_prob": 198.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "871",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 940,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 4,
+              "combined_prob": 235.0,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+          "count": 10,
+          "stands": [
+            {
+              "rack_no": "971",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 924,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 4,
+              "combined_prob": 231.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "972",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 1194,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 10,
+              "combined_prob": 119.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "973",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 584,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 2,
+              "combined_prob": 292.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "999",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 1593,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 10,
+              "combined_prob": 159.3,
+              "combined_only": true
+            },
+            {
+              "rack_no": "1000",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 490,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 5,
+              "combined_prob": 98.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "1001",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 330,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 1,
+              "combined_prob": 330.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "1002",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "1003",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 1418,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 7,
+              "combined_prob": 202.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "1004",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "1005",
+              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
+              "games": 1673,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 13,
+              "combined_prob": 128.7,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+          "count": 8,
+          "stands": [
+            {
+              "rack_no": "979",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 1145,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 5,
+              "combined_prob": 229.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "980",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 1971,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 7,
+              "combined_prob": 281.6,
+              "combined_only": true
+            },
+            {
+              "rack_no": "981",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 1582,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 12,
+              "combined_prob": 131.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "982",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 2311,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 12,
+              "combined_prob": 192.6,
+              "combined_only": true
+            },
+            {
+              "rack_no": "983",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 3084,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 23,
+              "combined_prob": 134.1,
+              "combined_only": true
+            },
+            {
+              "rack_no": "984",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "985",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 1198,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 10,
+              "combined_prob": 119.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "986",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+              "games": 7990,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 68,
+              "combined_prob": 117.5,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+          "count": 18,
+          "stands": [
+            {
+              "rack_no": "850",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 2869,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 18,
+              "combined_prob": 159.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "851",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1215,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 5,
+              "combined_prob": 243.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "852",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4828,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 34,
+              "combined_prob": 142.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "853",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1525,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 7,
+              "combined_prob": 217.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "854",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 2486,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 11,
+              "combined_prob": 226.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "855",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 2960,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 16,
-              "combined_prob": 161.4,
+              "combined_prob": 185.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "856",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 6266,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 38,
+              "combined_prob": 164.9,
+              "combined_only": true
+            },
+            {
+              "rack_no": "857",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1356,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 6,
+              "combined_prob": 226.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "858",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4489,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 31,
+              "combined_prob": 144.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "859",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 3739,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 24,
+              "combined_prob": 155.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "860",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 5851,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 42,
+              "combined_prob": 139.3,
+              "combined_only": true
+            },
+            {
+              "rack_no": "861",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1494,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 7,
+              "combined_prob": 213.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "862",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 5346,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 44,
+              "combined_prob": 121.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "863",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1107,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 4,
+              "combined_prob": 276.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "864",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4131,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 27,
+              "combined_prob": 153.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "865",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1269,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 7,
+              "combined_prob": 181.3,
+              "combined_only": true
+            },
+            {
+              "rack_no": "866",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 6261,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 46,
+              "combined_prob": 136.1,
+              "combined_only": true
+            },
+            {
+              "rack_no": "867",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4996,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 23,
+              "combined_prob": 217.2,
               "combined_only": true
             }
           ]
@@ -5923,378 +6051,113 @@
             {
               "rack_no": "764",
               "machine_name": "ﾐｽﾀｰｼﾞｬｸﾞﾗｰ",
-              "games": 0,
+              "games": 690,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 3,
+              "combined_prob": 230.0,
               "combined_only": true
             },
             {
               "rack_no": "765",
               "machine_name": "ﾐｽﾀｰｼﾞｬｸﾞﾗｰ",
-              "games": 0,
+              "games": 545,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 3,
+              "combined_prob": 181.7,
               "combined_only": true
             },
             {
               "rack_no": "766",
               "machine_name": "ﾐｽﾀｰｼﾞｬｸﾞﾗｰ",
-              "games": 189,
+              "games": 527,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 189,
+              "total_bonus": 5,
+              "combined_prob": 105.4,
               "combined_only": true
             },
             {
               "rack_no": "767",
               "machine_name": "ﾐｽﾀｰｼﾞｬｸﾞﾗｰ",
-              "games": 3236,
+              "games": 954,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 21,
-              "combined_prob": 154.1,
-              "combined_only": true
-            }
-          ]
-        },
-        {
-          "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-          "count": 4,
-          "stands": [
-            {
-              "rack_no": "975",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "976",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 376,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 188,
-              "combined_only": true
-            },
-            {
-              "rack_no": "977",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "978",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 884,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 221,
-              "combined_only": true
-            }
-          ]
-        },
-        {
-          "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-          "count": 2,
-          "stands": [
-            {
-              "rack_no": "973",
-              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "974",
-              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
+              "total_bonus": 7,
+              "combined_prob": 136.3,
               "combined_only": true
             }
           ]
         }
       ],
-      "fetched_at": "2026-10-08T21:37:35.032Z",
-      "data_date": "2026-10-08"
+      "fetched_at": "2026-12-14T14:22:09.062Z",
+      "data_date": "2026-12-14"
     },
     "mgm_yonezawa": {
       "name": "MGM米沢店",
       "machines": [
         {
-          "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-          "count": 22,
+          "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+          "count": 5,
           "stands": [
             {
-              "rack_no": "501",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1866,
+              "rack_no": "601",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 2332,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 5,
+              "combined_prob": 466.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "602",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 686,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 2,
+              "combined_prob": 343.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "603",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 1929,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 11,
+              "combined_prob": 175.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "604",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 6542,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 29,
+              "combined_prob": 225.6,
+              "combined_only": true
+            },
+            {
+              "rack_no": "605",
+              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
+              "games": 2916,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 14,
-              "combined_prob": 133.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "502",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1219,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 304.8,
-              "combined_only": true
-            },
-            {
-              "rack_no": "503",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2292,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 6,
-              "combined_prob": 382,
-              "combined_only": true
-            },
-            {
-              "rack_no": "504",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2424,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 269.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "505",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 660,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 330,
-              "combined_only": true
-            },
-            {
-              "rack_no": "506",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2912,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 16,
-              "combined_prob": 182,
-              "combined_only": true
-            },
-            {
-              "rack_no": "507",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2539,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 10,
-              "combined_prob": 253.9,
-              "combined_only": true
-            },
-            {
-              "rack_no": "508",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 852,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 852,
-              "combined_only": true
-            },
-            {
-              "rack_no": "509",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1445,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 722.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "530",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1338,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 8,
-              "combined_prob": 167.2,
-              "combined_only": true
-            },
-            {
-              "rack_no": "531",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1398,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 6,
-              "combined_prob": 233,
-              "combined_only": true
-            },
-            {
-              "rack_no": "532",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 3499,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 16,
-              "combined_prob": 218.7,
-              "combined_only": true
-            },
-            {
-              "rack_no": "533",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 325,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 325,
-              "combined_only": true
-            },
-            {
-              "rack_no": "534",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1900,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 5,
-              "combined_prob": 380,
-              "combined_only": true
-            },
-            {
-              "rack_no": "535",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 3032,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 15,
-              "combined_prob": 202.1,
-              "combined_only": true
-            },
-            {
-              "rack_no": "536",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1198,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 5,
-              "combined_prob": 239.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "537",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 3405,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 15,
-              "combined_prob": 227,
-              "combined_only": true
-            },
-            {
-              "rack_no": "538",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1745,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 249.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "581",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2793,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 10,
-              "combined_prob": 279.3,
-              "combined_only": true
-            },
-            {
-              "rack_no": "582",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2585,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 287.2,
-              "combined_only": true
-            },
-            {
-              "rack_no": "583",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1640,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 6,
-              "combined_prob": 273.4,
-              "combined_only": true
-            },
-            {
-              "rack_no": "584",
-              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1528,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 6,
-              "combined_prob": 254.7,
+              "combined_prob": 208.3,
               "combined_only": true
             }
           ]
@@ -6306,338 +6169,122 @@
             {
               "rack_no": "588",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2596,
+              "games": 670,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 8,
-              "combined_prob": 324.5,
+              "total_bonus": 2,
+              "combined_prob": 335.0,
               "combined_only": true
             },
             {
               "rack_no": "589",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1204,
+              "games": 4100,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 602,
+              "total_bonus": 12,
+              "combined_prob": 341.7,
               "combined_only": true
             },
             {
               "rack_no": "590",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2127,
+              "games": 1536,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 303.8,
+              "total_bonus": 1,
+              "combined_prob": 1536.0,
               "combined_only": true
             },
             {
               "rack_no": "591",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1841,
+              "games": 4950,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 263,
+              "total_bonus": 21,
+              "combined_prob": 235.7,
               "combined_only": true
             },
             {
               "rack_no": "592",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2922,
+              "games": 2164,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 12,
-              "combined_prob": 243.5,
+              "total_bonus": 5,
+              "combined_prob": 432.8,
               "combined_only": true
             },
             {
               "rack_no": "593",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1525,
+              "games": 3537,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 381.3,
+              "total_bonus": 9,
+              "combined_prob": 393.0,
               "combined_only": true
             },
             {
               "rack_no": "594",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2814,
+              "games": 5256,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 12,
-              "combined_prob": 234.5,
+              "total_bonus": 28,
+              "combined_prob": 187.7,
               "combined_only": true
             },
             {
               "rack_no": "595",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2079,
+              "games": 2328,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 8,
-              "combined_prob": 259.9,
+              "combined_prob": 291.0,
               "combined_only": true
             },
             {
               "rack_no": "596",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2130,
+              "games": 5315,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 8,
-              "combined_prob": 266.2,
+              "total_bonus": 16,
+              "combined_prob": 332.2,
               "combined_only": true
             },
             {
               "rack_no": "597",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1645,
+              "games": 2054,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 5,
-              "combined_prob": 329,
+              "total_bonus": 8,
+              "combined_prob": 256.7,
               "combined_only": true
             },
             {
               "rack_no": "598",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2952,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 15,
-              "combined_prob": 196.8,
-              "combined_only": true
-            }
-          ]
-        },
-        {
-          "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-          "count": 8,
-          "stands": [
-            {
-              "rack_no": "611",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "612",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 857,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 428.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "613",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 1719,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 7,
-              "combined_prob": 245.6,
-              "combined_only": true
-            },
-            {
-              "rack_no": "614",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "615",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "616",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 1958,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 9,
-              "combined_prob": 217.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "617",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 785,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 2,
-              "combined_prob": 392.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "618",
-              "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 1207,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 3,
-              "combined_prob": 402.4,
-              "combined_only": true
-            }
-          ]
-        },
-        {
-          "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-          "count": 5,
-          "stands": [
-            {
-              "rack_no": "601",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 1111,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 277.8,
-              "combined_only": true
-            },
-            {
-              "rack_no": "602",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 1309,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 6,
-              "combined_prob": 218.2,
-              "combined_only": true
-            },
-            {
-              "rack_no": "603",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 3092,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 17,
-              "combined_prob": 181.9,
-              "combined_only": true
-            },
-            {
-              "rack_no": "604",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 842,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 210.5,
-              "combined_only": true
-            },
-            {
-              "rack_no": "605",
-              "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 535,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 3,
-              "combined_prob": 178.4,
-              "combined_only": true
-            }
-          ]
-        },
-        {
-          "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-          "count": 5,
-          "stands": [
-            {
-              "rack_no": "606",
-              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 2314,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 6,
-              "combined_prob": 385.7,
-              "combined_only": true
-            },
-            {
-              "rack_no": "607",
-              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 1246,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 1,
-              "combined_prob": 1246,
-              "combined_only": true
-            },
-            {
-              "rack_no": "608",
-              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 0,
-              "combined_prob": 0,
-              "combined_only": true
-            },
-            {
-              "rack_no": "609",
-              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 2609,
+              "games": 4333,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 11,
-              "combined_prob": 237.2,
-              "combined_only": true
-            },
-            {
-              "rack_no": "610",
-              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 2315,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0,
-              "total_bonus": 8,
-              "combined_prob": 289.4,
+              "combined_prob": 393.9,
               "combined_only": true
             }
           ]
@@ -6649,41 +6296,444 @@
             {
               "rack_no": "585",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 931,
+              "games": 2604,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 232.8,
+              "total_bonus": 13,
+              "combined_prob": 200.3,
               "combined_only": true
             },
             {
               "rack_no": "586",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 1350,
+              "games": 716,
               "bb": 0,
               "rb": 0,
               "diff": 0,
-              "total_bonus": 4,
-              "combined_prob": 337.5,
+              "total_bonus": 2,
+              "combined_prob": 358.0,
               "combined_only": true
             },
             {
               "rack_no": "587",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 2282,
+              "games": 6992,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 32,
+              "combined_prob": 218.5,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+          "count": 22,
+          "stands": [
+            {
+              "rack_no": "501",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 4774,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 27,
+              "combined_prob": 176.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "502",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1182,
               "bb": 0,
               "rb": 0,
               "diff": 0,
               "total_bonus": 8,
-              "combined_prob": 285.3,
+              "combined_prob": 147.7,
+              "combined_only": true
+            },
+            {
+              "rack_no": "503",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 2713,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 9,
+              "combined_prob": 301.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "504",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 3261,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 16,
+              "combined_prob": 203.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "505",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1008,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 3,
+              "combined_prob": 336.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "506",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "507",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1929,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 7,
+              "combined_prob": 275.6,
+              "combined_only": true
+            },
+            {
+              "rack_no": "508",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1131,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 2,
+              "combined_prob": 565.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "509",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1534,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 3,
+              "combined_prob": 511.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "530",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 2960,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 11,
+              "combined_prob": 269.1,
+              "combined_only": true
+            },
+            {
+              "rack_no": "531",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "532",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 3803,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 16,
+              "combined_prob": 237.7,
+              "combined_only": true
+            },
+            {
+              "rack_no": "533",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 745,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 4,
+              "combined_prob": 186.3,
+              "combined_only": true
+            },
+            {
+              "rack_no": "534",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 511,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 1,
+              "combined_prob": 511.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "535",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 5158,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 16,
+              "combined_prob": 322.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "536",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 3445,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 12,
+              "combined_prob": 287.1,
+              "combined_only": true
+            },
+            {
+              "rack_no": "537",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1881,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 6,
+              "combined_prob": 313.5,
+              "combined_only": true
+            },
+            {
+              "rack_no": "538",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 1757,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 6,
+              "combined_prob": 292.9,
+              "combined_only": true
+            },
+            {
+              "rack_no": "581",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 6033,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 23,
+              "combined_prob": 262.3,
+              "combined_only": true
+            },
+            {
+              "rack_no": "582",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 2627,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 11,
+              "combined_prob": 238.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "583",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 585,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 1,
+              "combined_prob": 585.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "584",
+              "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
+              "games": 4828,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 23,
+              "combined_prob": 209.9,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+          "count": 5,
+          "stands": [
+            {
+              "rack_no": "606",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "607",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 5697,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 23,
+              "combined_prob": 247.7,
+              "combined_only": true
+            },
+            {
+              "rack_no": "608",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 2171,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 6,
+              "combined_prob": 361.9,
+              "combined_only": true
+            },
+            {
+              "rack_no": "609",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 1334,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 5,
+              "combined_prob": 266.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "610",
+              "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 0,
+              "combined_prob": 0.0,
+              "combined_only": true
+            }
+          ]
+        },
+        {
+          "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+          "count": 8,
+          "stands": [
+            {
+              "rack_no": "611",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 7722,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 28,
+              "combined_prob": 275.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "612",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1747,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 6,
+              "combined_prob": 291.2,
+              "combined_only": true
+            },
+            {
+              "rack_no": "613",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 8330,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 36,
+              "combined_prob": 231.4,
+              "combined_only": true
+            },
+            {
+              "rack_no": "614",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 3199,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 13,
+              "combined_prob": 246.1,
+              "combined_only": true
+            },
+            {
+              "rack_no": "615",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 3722,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 8,
+              "combined_prob": 465.2,
+              "combined_only": true
+            },
+            {
+              "rack_no": "616",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 7290,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 30,
+              "combined_prob": 243.0,
+              "combined_only": true
+            },
+            {
+              "rack_no": "617",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 6432,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 29,
+              "combined_prob": 221.8,
+              "combined_only": true
+            },
+            {
+              "rack_no": "618",
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4501,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0,
+              "total_bonus": 14,
+              "combined_prob": 321.5,
               "combined_only": true
             }
           ]
         }
       ],
-      "fetched_at": "2026-10-14T07:43:25.145Z",
-      "data_date": "2026-10-14"
+      "fetched_at": "2026-12-14T14:22:22.794Z",
+      "data_date": "2026-12-14"
     }
   }
 }
