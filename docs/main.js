@@ -2170,20 +2170,30 @@ function loadDemoData() {
 
 // ===== 店舗認証カード =====
 const STORE_AUTH_URLS = [
-  { name: 'アイランド米沢店',  url: 'https://island.pt.teramoba2.com/yonezawa/standlist_slot?kind_code=Z' },
-  { name: '1円劇場上山店', url: 'https://island.pt.teramoba2.com/kaminoyama/standlist_slot?kind_code=Z' },
-  { name: 'ベガスベガス米沢店', url: 'https://vegasmobile.pt.teramoba2.com/hl-105/rack_info_kt?kind_code=21' },
+  // 【2026-12-15】押す必要があるのはこの3つだけ。同一オリジンの店はまとめて取れる。
+  { name: 'アイランド米沢店',  url: 'https://island.pt.teramoba2.com/yonezawa/standlist_slot?kind_code=Z',
+    covers: ['アイランド米沢', '1円劇場上山'] },
+  { name: 'ベガスベガス米沢店', url: 'https://vegasmobile.pt.teramoba2.com/hl-105/rack_info_kt?kind_code=21',
+    covers: ['ベガスベガス米沢'] },
   // 成沢はテラモバ(hl-106)が500で非公開。実データはP'sCUBE(pscube.jp)にあり、
   // DMMぱちタウンはそれを別オリジンのiframeで埋め込んでいるだけ＝DMM側では中身を読めない。
   // よってpscube.jpを直接開く。ホールコード c721220。取得はダイナム同様に合算のみ。
-  { name: 'ベガスベガス成沢店', url: 'https://www.pscube.jp/dedamajyoho-P-townDMMpachi/c721220/' },
+  { name: 'ダイナム米沢店', url: 'https://www.dynam-data.jp/h/a725254/cgi-bin/nc-v13-001.php?cd_ps=2',
+    covers: ['ダイナム米沢', 'ダイナム天童'] },
+
+  // ↓ ここから下は押さなくていい。リンクはデータを目で見たいとき用に残す。
+  // 成沢はテラモバ(hl-106)が500で非公開。実データはP'sCUBE(pscube.jp)にあり、
+  // DMMぱちタウンはそれを別オリジンのiframeで埋め込んでいるだけ＝DMM側では中身を読めない。
+  // よってpscube.jpを直接開く。ホールコード c721220。取得はダイナム同様に合算のみ。
+  { name: 'ベガスベガス成沢店', url: 'https://www.pscube.jp/dedamajyoho-P-townDMMpachi/c721220/', auto: true },
   // MGM米沢も同じP'sCUBE。DMMぱちタウン(shops/yamagata/12631)はiframeで埋めているだけなので直接開く。
   // ※この店はD0〜D2の3日分しか持たない（成沢は7日）。
-  // 2026-12-14から成沢とこの店は tools/collect_pscube.py が毎日自動で取っている（launchd）。
-  // ブックマークレットを押す必要は無いが、押しても壊れない。
-  { name: 'MGM米沢店', url: 'https://www.pscube.jp/dedamajyoho-P-townDMMpachi/c741309/' },
-  { name: 'ダイナム米沢店', url: 'https://www.dynam-data.jp/h/a725254/cgi-bin/nc-v13-001.php?cd_ps=2' },
-  { name: 'ダイナム天童店', url: 'https://www.dynam-data.jp/h/a736724/cgi-bin/nc-v13-001.php?cd_ps=2' },
+  { name: 'MGM米沢店', url: 'https://www.pscube.jp/dedamajyoho-P-townDMMpachi/c741309/', auto: true },
+  // 上山と天童は、上の「アイランド米沢」「ダイナム米沢」で一緒に取れる（同一オリジン）。
+  { name: '1円劇場上山店', url: 'https://island.pt.teramoba2.com/kaminoyama/standlist_slot?kind_code=Z',
+    coveredBy: 'アイランド米沢店' },
+  { name: 'ダイナム天童店', url: 'https://www.dynam-data.jp/h/a736724/cgi-bin/nc-v13-001.php?cd_ps=2',
+    coveredBy: 'ダイナム米沢店' },
   // ニラク吉原店(pscube.jp/h/a720930/)は削除。Cloudflareのボット認証を突破できず、
   // 2026-05-25〜08-25の3ヶ月間で一度もデータ取得に成功しなかったため対応を打ち切った。
 ];
@@ -2470,12 +2480,25 @@ function buildBookmarklet() {
 function buildAuthCard() {
   const container = document.getElementById('auth-store-buttons');
   if (!container) return;
-  container.innerHTML = STORE_AUTH_URLS.map(s => `
-    <a class="auth-store-btn" href="${s.url}" target="_blank" rel="noopener">
-      <span>📍 ${s.name}${s.manual ? '<br><span style="font-size:11px;color:#c1121f;font-weight:400">⚠️ 自動取得は非対応。データを見て上の電卓に手入力してください</span>' : ''}</span>
-      <span class="arrow">${s.manual ? 'データを見る →' : '認証ページへ →'}</span>
-    </a>
-  `).join('');
+  // 【2026-12-15】押すのは3つだけ。残りは「自動」か「一緒に取れる」なので触らなくていい。
+  // ここを店の一覧のままにしておくと、結局7回押してしまう。
+  const note = (s) => {
+    if (s.manual)    return ['⚠️ 自動取得は非対応。データを見て上の電卓に手入力してください', '#c1121f', 'データを見る →'];
+    if (s.auto)      return ['✅ Macが毎日23:30に自動取得。押す必要なし', '#2e7d32', 'データを見る →'];
+    if (s.coveredBy) return [`✅「${s.coveredBy}」で一緒に取れます。押す必要なし`, '#2e7d32', 'データを見る →'];
+    if (s.covers && s.covers.length > 1)
+                     return [`🔗 この1回で ${s.covers.join(' ＋ ')} の2店ぶん取れます`, '#1565c0', '開いて取得 →'];
+    return ['', '', '開いて取得 →'];
+  };
+  const skip = (s) => !!(s.auto || s.coveredBy || s.manual);
+  container.innerHTML = STORE_AUTH_URLS.map(s => {
+    const [msg, color, arrow] = note(s);
+    return `
+    <a class="auth-store-btn" href="${s.url}" target="_blank" rel="noopener"${skip(s) ? ' style="opacity:.6"' : ''}>
+      <span>${skip(s) ? '📄' : '📍'} ${s.name}${msg ? `<br><span style="font-size:11px;color:${color};font-weight:400">${msg}</span>` : ''}</span>
+      <span class="arrow">${arrow}</span>
+    </a>`;
+  }).join('');
 }
 
 function showAuthCard(show) {
