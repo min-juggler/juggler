@@ -29,7 +29,7 @@ JXA は Promise の microtask を回さないため、確認できるのは最�
 # tools/collect_pscube.py
 
 ベガスベガス成沢店 / MGM米沢店 の台データを自動で取る。
-`.github/workflows/collect.yml` が毎日 JST 23:30 と翌06:00 に実行する。手でも動く:
+このMac上で launchd が毎日 23:30 と 07:00 に実行する（後述）。手でも動く:
 
 ```sh
 python3 tools/collect_pscube.py
@@ -86,8 +86,33 @@ launchctl bootout   "gui/$UID/com.juggler.collect"
 数日動かなくても、保持日数（成沢7日 / MGM3日）の範囲なら次の実行で穴が埋まる。
 ネットに出られないときは何もせず終了して次回に回す。
 
-### GitHub Actions で動かす場合
+### GitHub Actions は使えない（2026-12-15 実測）
 
-`.github/workflows/collect.yml` を push すれば Mac と無関係にクラウドで回せるが、
-**push するトークンに `workflow` スコープが要る**（無いと remote rejected になる）。
-その場合 launchd 側は外しておくこと（二重に走る）。
+クラウドで回せれば Mac の電源に左右されずに済むので試したが、**P'sCUBE 側が
+GitHub Actions の IP を拒否する**。ワークフローを組んで手動実行したところ、
+2店とも即座に落ちた:
+
+```
+!! 取得失敗: HTTP Error 403: Forbidden   ← 成沢
+!! 取得失敗: HTTP Error 403: Forbidden   ← MGM
+全店で取得できませんでした
+```
+
+同じコードを自宅回線（日本の住宅IP）から叩くと 200 が返るので、UA でも
+リクエスト内容でもなく**アクセス元の判定**で弾かれている。海外データセンターからの
+アクセスお断り、という店側の意思表示なので、プロキシ等で回避はしない。
+`.github/workflows/collect.yml` は削除済み（履歴には残っている）。
+
+→ **この収集は自宅の Mac から動かすのが前提**。launchd 方式を正とする。
+
+### push の認証について
+
+`origin` は SSH（`git@github.com:min-juggler/juggler.git`）。鍵は
+`~/.ssh/juggler_deploy` で、GitHub 側にはこのリポジトリ限定の deploy key
+（書き込み可）として登録してある。パスフレーズ無しなので launchd から
+無人で push できる。
+
+以前は `.git/config` の remote URL に個人アクセストークンが平文で埋まっていたが、
+2026-12-15 に SSH へ移行して消した。**同じことをやり直さないこと** —
+トークンを URL に書くと `.git/config` に平文で残り、`workflow` スコープが無いと
+`.github/` 配下も push できない。SSH 鍵にはそのスコープ制限が無い。

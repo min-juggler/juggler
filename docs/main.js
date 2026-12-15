@@ -2178,7 +2178,9 @@ const STORE_AUTH_URLS = [
   // よってpscube.jpを直接開く。ホールコード c721220。取得はダイナム同様に合算のみ。
   { name: 'ベガスベガス成沢店', url: 'https://www.pscube.jp/dedamajyoho-P-townDMMpachi/c721220/' },
   // MGM米沢も同じP'sCUBE。DMMぱちタウン(shops/yamagata/12631)はiframeで埋めているだけなので直接開く。
-  // ※この店はD0〜D2の3日分しか持たない（成沢は7日）。週1回だと穴が空くので3日に1回は回すこと。
+  // ※この店はD0〜D2の3日分しか持たない（成沢は7日）。
+  // 2026-12-14から成沢とこの店は tools/collect_pscube.py が毎日自動で取っている（launchd）。
+  // ブックマークレットを押す必要は無いが、押しても壊れない。
   { name: 'MGM米沢店', url: 'https://www.pscube.jp/dedamajyoho-P-townDMMpachi/c741309/' },
   { name: 'ダイナム米沢店', url: 'https://www.dynam-data.jp/h/a725254/cgi-bin/nc-v13-001.php?cd_ps=2' },
   { name: 'ダイナム天童店', url: 'https://www.dynam-data.jp/h/a736724/cgi-bin/nc-v13-001.php?cd_ps=2' },
