@@ -1,98 +1,90 @@
 {
-  "fetched_at": "2026-12-15T14:30:28.821Z",
+  "fetched_at": "2026-12-15T15:07:50.659Z",
   "stores": {
     "yonezawa": {
       "name": "アイランド米沢店",
       "machines": [
         {
-          "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
-          "count": 4,
+          "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
+          "count": 5,
           "stands": [
             {
               "rack_no": "285",
-              "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
-              "games": 1887,
-              "bb": 5,
-              "rb": 0,
-              "diff": -1114
+              "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
+              "games": 807,
+              "bb": 0,
+              "rb": 1,
+              "diff": -487
             },
             {
               "rack_no": "286",
-              "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
-              "games": 646,
-              "bb": 2,
-              "rb": 0,
-              "diff": 868
+              "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
+              "games": 381,
+              "bb": 0,
+              "rb": 1,
+              "diff": -49
             },
             {
               "rack_no": "287",
-              "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
-              "games": 0,
+              "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
+              "games": 1089,
               "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "rb": 2,
+              "diff": -1000
             },
-            {
-              "rack_no": "330",
-              "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
-          "count": 6,
-          "stands": [
             {
               "rack_no": "288",
               "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
-              "games": 889,
+              "games": 614,
               "bb": 0,
-              "rb": 2,
-              "diff": 737
+              "rb": 1,
+              "diff": -137
             },
             {
               "rack_no": "300",
               "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
-              "games": 4563,
-              "bb": 0,
-              "rb": 11,
-              "diff": 2154
-            },
-            {
-              "rack_no": "301",
-              "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
-              "games": 1709,
+              "games": 947,
               "bb": 0,
               "rb": 3,
-              "diff": -790
+              "diff": -290
+            }
+          ]
+        },
+        {
+          "machine_name": "L押忍!番長番付",
+          "count": 4,
+          "stands": [
+            {
+              "rack_no": "301",
+              "machine_name": "L押忍!番長番付",
+              "games": 9238,
+              "bb": 0,
+              "rb": 0,
+              "diff": 7399
             },
             {
               "rack_no": "302",
-              "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
-              "games": 1961,
+              "machine_name": "L押忍!番長番付",
+              "games": 7493,
               "bb": 0,
-              "rb": 4,
-              "diff": 1657
+              "rb": 0,
+              "diff": 1159
             },
             {
               "rack_no": "303",
-              "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
-              "games": 2827,
+              "machine_name": "L押忍!番長番付",
+              "games": 6315,
               "bb": 0,
-              "rb": 7,
-              "diff": -98
+              "rb": 0,
+              "diff": -3106
             },
             {
               "rack_no": "305",
-              "machine_name": "Lﾘｺﾘｽ･ﾘｺｲﾙ",
-              "games": 2545,
+              "machine_name": "L押忍!番長番付",
+              "games": 8574,
               "bb": 0,
-              "rb": 7,
-              "diff": -2073
+              "rb": 0,
+              "diff": 6218
             }
           ]
         },
@@ -103,112 +95,104 @@
             {
               "rack_no": "306",
               "machine_name": "L戦国乙女5",
-              "games": 6571,
+              "games": 907,
               "bb": 0,
-              "rb": 8,
-              "diff": -4081
+              "rb": 0,
+              "diff": -1227
             },
             {
               "rack_no": "307",
               "machine_name": "L戦国乙女5",
-              "games": 1683,
+              "games": 4992,
               "bb": 0,
-              "rb": 3,
-              "diff": -773
+              "rb": 11,
+              "diff": 1036
             },
             {
               "rack_no": "308",
               "machine_name": "L戦国乙女5",
-              "games": 2975,
+              "games": 5162,
               "bb": 0,
               "rb": 7,
-              "diff": 2320
+              "diff": 149
             },
             {
               "rack_no": "310",
               "machine_name": "L戦国乙女5",
-              "games": 2848,
+              "games": 2929,
               "bb": 0,
-              "rb": 8,
-              "diff": 4110
+              "rb": 5,
+              "diff": -114
             },
             {
               "rack_no": "311",
               "machine_name": "L戦国乙女5",
-              "games": 1480,
+              "games": 915,
               "bb": 0,
-              "rb": 2,
-              "diff": -204
+              "rb": 0,
+              "diff": -1044
             },
             {
               "rack_no": "312",
               "machine_name": "L戦国乙女5",
-              "games": 7079,
+              "games": 3777,
               "bb": 0,
-              "rb": 19,
-              "diff": 5722
+              "rb": 6,
+              "diff": -54
             }
           ]
         },
         {
           "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-          "count": 7,
+          "count": 6,
           "stands": [
             {
               "rack_no": "313",
               "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-              "games": 2936,
+              "games": 5146,
               "bb": 0,
-              "rb": 8,
-              "diff": -2412
+              "rb": 12,
+              "diff": 3000
             },
             {
               "rack_no": "315",
               "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-              "games": 1946,
+              "games": 2147,
               "bb": 0,
-              "rb": 5,
-              "diff": -1194
+              "rb": 6,
+              "diff": -496
             },
             {
               "rack_no": "316",
               "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-              "games": 647,
+              "games": 1627,
               "bb": 0,
-              "rb": 1,
-              "diff": -729
+              "rb": 5,
+              "diff": -99
             },
             {
               "rack_no": "317",
               "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-              "games": 906,
+              "games": 1188,
               "bb": 0,
-              "rb": 2,
-              "diff": -108
+              "rb": 3,
+              "diff": -302
             },
             {
               "rack_no": "318",
               "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-              "games": 691,
+              "games": 1282,
               "bb": 0,
-              "rb": 1,
-              "diff": -921
+              "rb": 2,
+              "diff": -54
             },
             {
               "rack_no": "320",
               "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-              "games": 539,
+              "games": 2102,
               "bb": 0,
-              "rb": 1,
-              "diff": -682
-            },
-            {
-              "rack_no": "321",
-              "machine_name": "LﾓﾝｷｰﾀｰﾝV",
-              "games": 387,
-              "bb": 0,
-              "rb": 1,
-              "diff": -429
+              "rb": 3,
+              "diff": 27
             }
           ]
         },
@@ -217,84 +201,108 @@
           "count": 6,
           "stands": [
             {
+              "rack_no": "321",
+              "machine_name": "L甲鉄城のｶﾊﾞﾈﾘ海門決戦",
+              "games": 4952,
+              "bb": 0,
+              "rb": 13,
+              "diff": 908
+            },
+            {
               "rack_no": "322",
               "machine_name": "L甲鉄城のｶﾊﾞﾈﾘ海門決戦",
-              "games": 2305,
+              "games": 1492,
               "bb": 0,
-              "rb": 5,
-              "diff": 404
+              "rb": 2,
+              "diff": -721
             },
             {
               "rack_no": "323",
               "machine_name": "L甲鉄城のｶﾊﾞﾈﾘ海門決戦",
-              "games": 4962,
+              "games": 2157,
               "bb": 0,
               "rb": 5,
-              "diff": 967
+              "diff": -533
             },
             {
               "rack_no": "325",
               "machine_name": "L甲鉄城のｶﾊﾞﾈﾘ海門決戦",
-              "games": 1203,
+              "games": 934,
               "bb": 0,
-              "rb": 1,
-              "diff": -101
+              "rb": 2,
+              "diff": -777
             },
             {
               "rack_no": "326",
               "machine_name": "L甲鉄城のｶﾊﾞﾈﾘ海門決戦",
-              "games": 1205,
+              "games": 1368,
               "bb": 0,
-              "rb": 1,
-              "diff": -79
+              "rb": 3,
+              "diff": 476
             },
             {
               "rack_no": "327",
               "machine_name": "L甲鉄城のｶﾊﾞﾈﾘ海門決戦",
-              "games": 2418,
+              "games": 2685,
               "bb": 0,
-              "rb": 5,
-              "diff": -1216
-            },
-            {
-              "rack_no": "328",
-              "machine_name": "L甲鉄城のｶﾊﾞﾈﾘ海門決戦",
-              "games": 3389,
-              "bb": 0,
-              "rb": 2,
-              "diff": 1509
+              "rb": 3,
+              "diff": 260
             }
           ]
         },
         {
-          "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2",
-          "count": 2,
+          "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
+          "count": 3,
+          "stands": [
+            {
+              "rack_no": "328",
+              "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
+              "games": 2303,
+              "bb": 8,
+              "rb": 0,
+              "diff": 111
+            },
+            {
+              "rack_no": "330",
+              "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
+              "games": 2689,
+              "bb": 8,
+              "rb": 0,
+              "diff": 1313
+            },
+            {
+              "rack_no": "628",
+              "machine_name": "Lﾏｷﾞｱﾚｺｰﾄﾞ",
+              "games": 145,
+              "bb": 0,
+              "rb": 0,
+              "diff": -235
+            }
+          ]
+        },
+        {
+          "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ",
+          "count": 4,
           "stands": [
             {
               "rack_no": "375",
-              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2",
-              "games": 2869,
-              "bb": 11,
-              "rb": 3,
-              "diff": -1934
+              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ",
+              "games": 1636,
+              "bb": 3,
+              "rb": 0,
+              "diff": -1348
             },
             {
               "rack_no": "376",
-              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2",
-              "games": 1839,
-              "bb": 4,
-              "rb": 0,
-              "diff": -940
-            }
-          ]
-        },
-        {
-          "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
-          "count": 7,
-          "stands": [
+              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ",
+              "games": 1870,
+              "bb": 33,
+              "rb": 2,
+              "diff": 1829
+            },
             {
               "rack_no": "377",
-              "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
+              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ",
               "games": 0,
               "bb": 0,
               "rb": 0,
@@ -302,51 +310,57 @@
             },
             {
               "rack_no": "378",
-              "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            },
+              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ",
+              "games": 1861,
+              "bb": 4,
+              "rb": 1,
+              "diff": -1576
+            }
+          ]
+        },
+        {
+          "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
+          "count": 5,
+          "stands": [
             {
               "rack_no": "380",
               "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
-              "games": 2197,
-              "bb": 6,
+              "games": 3014,
+              "bb": 0,
               "rb": 0,
-              "diff": 3374
+              "diff": -1408
             },
             {
               "rack_no": "381",
               "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
-              "games": 0,
+              "games": 2595,
               "bb": 0,
               "rb": 0,
-              "diff": 0
+              "diff": -1089
             },
             {
               "rack_no": "382",
               "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
-              "games": 2714,
+              "games": 1187,
               "bb": 0,
               "rb": 0,
-              "diff": -874
+              "diff": -950
             },
             {
               "rack_no": "383",
               "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
-              "games": 4036,
+              "games": 3070,
               "bb": 0,
               "rb": 0,
-              "diff": -932
+              "diff": -2638
             },
             {
               "rack_no": "385",
               "machine_name": "Lﾐﾘｵﾝｺﾞｯﾄﾞ神々の軌跡",
-              "games": 0,
-              "bb": 0,
+              "games": 4113,
+              "bb": 2,
               "rb": 0,
-              "diff": 0
+              "diff": -303
             }
           ]
         },
@@ -357,246 +371,232 @@
             {
               "rack_no": "386",
               "machine_name": "L獣王",
-              "games": 5266,
+              "games": 6936,
               "bb": 0,
-              "rb": 3,
-              "diff": -2176
+              "rb": 11,
+              "diff": 3353
             },
             {
               "rack_no": "387",
               "machine_name": "L獣王",
-              "games": 3232,
+              "games": 6860,
               "bb": 0,
-              "rb": 2,
-              "diff": -1019
+              "rb": 3,
+              "diff": -1745
             },
             {
               "rack_no": "388",
               "machine_name": "L獣王",
-              "games": 9097,
+              "games": 2752,
               "bb": 0,
-              "rb": 18,
-              "diff": 14719
+              "rb": 0,
+              "diff": -3108
             },
             {
               "rack_no": "500",
               "machine_name": "L獣王",
-              "games": 5660,
+              "games": 3398,
               "bb": 0,
-              "rb": 6,
-              "diff": -96
+              "rb": 0,
+              "diff": -2168
             },
             {
               "rack_no": "501",
               "machine_name": "L獣王",
-              "games": 7111,
+              "games": 5095,
               "bb": 0,
-              "rb": 7,
-              "diff": -3077
+              "rb": 5,
+              "diff": -2400
             }
           ]
         },
         {
           "machine_name": "L東京喰種",
-          "count": 19,
+          "count": 23,
           "stands": [
             {
               "rack_no": "502",
               "machine_name": "L東京喰種",
-              "games": 572,
+              "games": 1748,
               "bb": 0,
-              "rb": 2,
-              "diff": -156
+              "rb": 4,
+              "diff": 22
             },
             {
               "rack_no": "503",
               "machine_name": "L東京喰種",
-              "games": 7444,
+              "games": 3815,
               "bb": 0,
-              "rb": 16,
-              "diff": 1861
+              "rb": 6,
+              "diff": 790
             },
             {
               "rack_no": "505",
               "machine_name": "L東京喰種",
-              "games": 403,
+              "games": 252,
               "bb": 0,
-              "rb": 2,
-              "diff": -285
+              "rb": 1,
+              "diff": -73
             },
             {
               "rack_no": "506",
               "machine_name": "L東京喰種",
-              "games": 2583,
+              "games": 191,
               "bb": 0,
-              "rb": 5,
-              "diff": 540
+              "rb": 1,
+              "diff": 112
             },
             {
               "rack_no": "507",
               "machine_name": "L東京喰種",
-              "games": 1675,
+              "games": 3784,
               "bb": 0,
-              "rb": 5,
-              "diff": -720
+              "rb": 8,
+              "diff": 1931
             },
             {
               "rack_no": "508",
               "machine_name": "L東京喰種",
-              "games": 4652,
+              "games": 3900,
               "bb": 0,
-              "rb": 15,
-              "diff": 791
+              "rb": 8,
+              "diff": 983
             },
             {
               "rack_no": "510",
               "machine_name": "L東京喰種",
-              "games": 1675,
+              "games": 7177,
               "bb": 0,
-              "rb": 5,
-              "diff": -781
+              "rb": 17,
+              "diff": -511
             },
             {
               "rack_no": "511",
               "machine_name": "L東京喰種",
-              "games": 2908,
+              "games": 3129,
               "bb": 0,
-              "rb": 8,
-              "diff": 499
+              "rb": 10,
+              "diff": -1024
             },
             {
               "rack_no": "512",
               "machine_name": "L東京喰種",
-              "games": 451,
+              "games": 411,
               "bb": 0,
               "rb": 1,
-              "diff": 54
+              "diff": -34
             },
             {
               "rack_no": "513",
               "machine_name": "L東京喰種",
-              "games": 3081,
+              "games": 2684,
               "bb": 0,
-              "rb": 12,
-              "diff": -1209
+              "rb": 6,
+              "diff": -2989
             },
             {
               "rack_no": "515",
               "machine_name": "L東京喰種",
-              "games": 7386,
+              "games": 1618,
               "bb": 0,
-              "rb": 22,
-              "diff": 1848
+              "rb": 5,
+              "diff": -988
             },
             {
               "rack_no": "520",
               "machine_name": "L東京喰種",
-              "games": 3172,
+              "games": 208,
               "bb": 0,
-              "rb": 5,
-              "diff": 2040
+              "rb": 1,
+              "diff": 56
             },
             {
               "rack_no": "521",
               "machine_name": "L東京喰種",
-              "games": 4578,
+              "games": 1146,
               "bb": 0,
-              "rb": 8,
-              "diff": 624
+              "rb": 4,
+              "diff": -827
             },
             {
               "rack_no": "522",
               "machine_name": "L東京喰種",
-              "games": 1061,
+              "games": 6434,
               "bb": 0,
-              "rb": 5,
-              "diff": -708
+              "rb": 15,
+              "diff": -1160
             },
             {
               "rack_no": "523",
               "machine_name": "L東京喰種",
-              "games": 3950,
+              "games": 801,
               "bb": 0,
-              "rb": 6,
-              "diff": 3044
+              "rb": 2,
+              "diff": -488
             },
             {
               "rack_no": "525",
               "machine_name": "L東京喰種",
-              "games": 846,
+              "games": 752,
               "bb": 0,
-              "rb": 4,
-              "diff": -307
+              "rb": 3,
+              "diff": -488
             },
             {
               "rack_no": "526",
               "machine_name": "L東京喰種",
-              "games": 672,
+              "games": 2557,
               "bb": 0,
-              "rb": 2,
-              "diff": -739
+              "rb": 7,
+              "diff": -1407
             },
             {
               "rack_no": "527",
               "machine_name": "L東京喰種",
-              "games": 793,
+              "games": 893,
               "bb": 0,
-              "rb": 2,
-              "diff": -487
+              "rb": 3,
+              "diff": -833
             },
             {
               "rack_no": "528",
               "machine_name": "L東京喰種",
-              "games": 2250,
+              "games": 1045,
               "bb": 0,
-              "rb": 4,
-              "diff": -74
-            }
-          ]
-        },
-        {
-          "machine_name": "Lからくりｻｰｶｽ2",
-          "count": 5,
-          "stands": [
+              "rb": 1,
+              "diff": 871
+            },
             {
               "rack_no": "530",
-              "machine_name": "Lからくりｻｰｶｽ2",
-              "games": 310,
+              "machine_name": "L東京喰種",
+              "games": 4994,
               "bb": 0,
-              "rb": 2,
-              "diff": 21
+              "rb": 11,
+              "diff": -823
             },
             {
               "rack_no": "531",
-              "machine_name": "Lからくりｻｰｶｽ2",
-              "games": 209,
+              "machine_name": "L東京喰種",
+              "games": 2204,
               "bb": 0,
-              "rb": 1,
-              "diff": -329
+              "rb": 5,
+              "diff": -722
             },
             {
               "rack_no": "532",
-              "machine_name": "Lからくりｻｰｶｽ2",
-              "games": 0,
+              "machine_name": "L東京喰種",
+              "games": 6398,
               "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "rb": 13,
+              "diff": -3604
             },
             {
               "rack_no": "533",
-              "machine_name": "Lからくりｻｰｶｽ2",
-              "games": 654,
+              "machine_name": "L東京喰種",
+              "games": 7179,
               "bb": 0,
-              "rb": 2,
-              "diff": -144
-            },
-            {
-              "rack_no": "631",
-              "machine_name": "Lからくりｻｰｶｽ2",
-              "games": 141,
-              "bb": 0,
-              "rb": 1,
-              "diff": -234
+              "rb": 18,
+              "diff": 1337
             }
           ]
         },
@@ -607,82 +607,82 @@
             {
               "rack_no": "535",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 5190,
-              "bb": 24,
+              "games": 5732,
+              "bb": 29,
               "rb": 15,
-              "diff": 794
+              "diff": 1307
             },
             {
               "rack_no": "536",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2725,
-              "bb": 14,
-              "rb": 7,
-              "diff": 469
+              "games": 1149,
+              "bb": 2,
+              "rb": 2,
+              "diff": -786
             },
             {
               "rack_no": "537",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1762,
-              "bb": 8,
-              "rb": 6,
-              "diff": 136
+              "games": 6293,
+              "bb": 24,
+              "rb": 27,
+              "diff": 486
             },
             {
               "rack_no": "538",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 6454,
-              "bb": 21,
-              "rb": 22,
-              "diff": -498
+              "games": 3159,
+              "bb": 10,
+              "rb": 12,
+              "diff": -703
             },
             {
               "rack_no": "550",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 802,
-              "bb": 1,
-              "rb": 4,
-              "diff": -361
+              "games": 4507,
+              "bb": 12,
+              "rb": 13,
+              "diff": -1358
             },
             {
               "rack_no": "551",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2544,
-              "bb": 9,
-              "rb": 10,
-              "diff": -203
+              "games": 872,
+              "bb": 3,
+              "rb": 2,
+              "diff": -230
             },
             {
               "rack_no": "552",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 6559,
-              "bb": 26,
-              "rb": 25,
-              "diff": 959
+              "games": 7948,
+              "bb": 31,
+              "rb": 44,
+              "diff": 1568
             },
             {
               "rack_no": "553",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 1094,
-              "bb": 2,
-              "rb": 4,
-              "diff": -514
+              "games": 634,
+              "bb": 1,
+              "rb": 2,
+              "diff": -284
             },
             {
               "rack_no": "555",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 5217,
-              "bb": 22,
-              "rb": 18,
-              "diff": 236
+              "games": 1547,
+              "bb": 3,
+              "rb": 4,
+              "diff": -756
             },
             {
               "rack_no": "556",
               "machine_name": "ｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3",
-              "games": 2647,
-              "bb": 6,
-              "rb": 8,
-              "diff": -967
+              "games": 7485,
+              "bb": 25,
+              "rb": 33,
+              "diff": -581
             }
           ]
         },
@@ -693,150 +693,150 @@
             {
               "rack_no": "557",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2490,
-              "bb": 9,
-              "rb": 7,
-              "diff": -3
+              "games": 4949,
+              "bb": 21,
+              "rb": 25,
+              "diff": 1537
             },
             {
               "rack_no": "558",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 3347,
-              "bb": 3,
-              "rb": 14,
-              "diff": -1618
+              "games": 863,
+              "bb": 1,
+              "rb": 1,
+              "diff": -579
             },
             {
               "rack_no": "560",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1379,
-              "bb": 6,
-              "rb": 4,
-              "diff": -18
+              "games": 1245,
+              "bb": 8,
+              "rb": 2,
+              "diff": 709
             },
             {
               "rack_no": "561",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 2167,
-              "bb": 8,
-              "rb": 4,
-              "diff": -69
+              "games": 2982,
+              "bb": 7,
+              "rb": 8,
+              "diff": -1111
             },
             {
               "rack_no": "562",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1424,
-              "bb": 2,
-              "rb": 3,
-              "diff": -761
+              "games": 2089,
+              "bb": 8,
+              "rb": 9,
+              "diff": 554
             },
             {
               "rack_no": "563",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 928,
-              "bb": 3,
-              "rb": 3,
-              "diff": -44
+              "games": 4871,
+              "bb": 14,
+              "rb": 18,
+              "diff": -534
             },
             {
               "rack_no": "565",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 6507,
-              "bb": 29,
-              "rb": 29,
-              "diff": 2153
+              "games": 313,
+              "bb": 0,
+              "rb": 0,
+              "diff": -430
             },
             {
               "rack_no": "566",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 1353,
-              "bb": 8,
-              "rb": 2,
-              "diff": 634
+              "games": 5878,
+              "bb": 25,
+              "rb": 20,
+              "diff": 918
             },
             {
               "rack_no": "567",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 575,
-              "bb": 4,
-              "rb": 0,
-              "diff": 351
+              "games": 843,
+              "bb": 7,
+              "rb": 1,
+              "diff": 766
             },
             {
               "rack_no": "568",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 6295,
-              "bb": 25,
-              "rb": 20,
-              "diff": 241
+              "games": 3523,
+              "bb": 11,
+              "rb": 11,
+              "diff": -128
             },
             {
               "rack_no": "570",
               "machine_name": "ﾈｵｱｲﾑｼﾞｬｸﾞﾗｰEX",
-              "games": 845,
-              "bb": 0,
-              "rb": 4,
-              "diff": -713
+              "games": 977,
+              "bb": 2,
+              "rb": 2,
+              "diff": -508
             }
           ]
         },
         {
-          "machine_name": "Lｺﾞｯﾄﾞｲｰﾀｰ ﾘｻﾞﾚｸｼｮﾝ",
-          "count": 3,
+          "machine_name": "L聖闘士星矢 黄金十二宮",
+          "count": 4,
           "stands": [
             {
               "rack_no": "571",
-              "machine_name": "Lｺﾞｯﾄﾞｲｰﾀｰ ﾘｻﾞﾚｸｼｮﾝ",
-              "games": 6817,
+              "machine_name": "L聖闘士星矢 黄金十二宮",
+              "games": 944,
               "bb": 0,
-              "rb": 10,
-              "diff": 5871
+              "rb": 2,
+              "diff": -1233
             },
             {
               "rack_no": "572",
-              "machine_name": "Lｺﾞｯﾄﾞｲｰﾀｰ ﾘｻﾞﾚｸｼｮﾝ",
-              "games": 993,
+              "machine_name": "L聖闘士星矢 黄金十二宮",
+              "games": 4189,
               "bb": 0,
-              "rb": 3,
-              "diff": 511
+              "rb": 10,
+              "diff": 387
             },
             {
               "rack_no": "573",
-              "machine_name": "Lｺﾞｯﾄﾞｲｰﾀｰ ﾘｻﾞﾚｸｼｮﾝ",
-              "games": 0,
+              "machine_name": "L聖闘士星矢 黄金十二宮",
+              "games": 3398,
               "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "rb": 8,
+              "diff": 1268
+            },
+            {
+              "rack_no": "575",
+              "machine_name": "L聖闘士星矢 黄金十二宮",
+              "games": 1407,
+              "bb": 0,
+              "rb": 4,
+              "diff": 47
             }
           ]
         },
         {
-          "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
-          "count": 3,
+          "machine_name": "Lからくりｻｰｶｽ2",
+          "count": 2,
           "stands": [
             {
-              "rack_no": "575",
-              "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
-              "games": 1657,
-              "bb": 8,
-              "rb": 0,
-              "diff": -377
-            },
-            {
               "rack_no": "576",
-              "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
-              "games": 2748,
-              "bb": 19,
-              "rb": 0,
-              "diff": -459
+              "machine_name": "Lからくりｻｰｶｽ2",
+              "games": 843,
+              "bb": 0,
+              "rb": 1,
+              "diff": -867
             },
             {
               "rack_no": "577",
-              "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
-              "games": 2847,
-              "bb": 8,
-              "rb": 0,
-              "diff": -1398
+              "machine_name": "Lからくりｻｰｶｽ2",
+              "games": 2282,
+              "bb": 0,
+              "rb": 6,
+              "diff": -2723
             }
           ]
         },
@@ -847,26 +847,26 @@
             {
               "rack_no": "578",
               "machine_name": "L北斗 転生の章2",
-              "games": 1455,
+              "games": 4367,
               "bb": 0,
-              "rb": 4,
-              "diff": -1223
+              "rb": 12,
+              "diff": 573
             },
             {
               "rack_no": "580",
               "machine_name": "L北斗 転生の章2",
-              "games": 994,
+              "games": 249,
               "bb": 0,
-              "rb": 3,
-              "diff": -88
+              "rb": 1,
+              "diff": -3
             },
             {
               "rack_no": "581",
               "machine_name": "L北斗 転生の章2",
-              "games": 194,
+              "games": 562,
               "bb": 0,
-              "rb": 0,
-              "diff": -327
+              "rb": 1,
+              "diff": -178
             }
           ]
         },
@@ -877,18 +877,18 @@
             {
               "rack_no": "582",
               "machine_name": "L炎炎ﾉ消防隊2",
-              "games": 269,
+              "games": 1473,
               "bb": 0,
-              "rb": 0,
-              "diff": 40
+              "rb": 3,
+              "diff": -836
             },
             {
               "rack_no": "583",
               "machine_name": "L炎炎ﾉ消防隊2",
-              "games": 3584,
+              "games": 3171,
               "bb": 0,
-              "rb": 7,
-              "diff": 3000
+              "rb": 4,
+              "diff": -1456
             }
           ]
         },
@@ -899,46 +899,40 @@
             {
               "rack_no": "585",
               "machine_name": "L戦国ｺﾚｸｼｮﾝ6",
-              "games": 590,
+              "games": 1134,
               "bb": 0,
               "rb": 1,
-              "diff": -278
+              "diff": -1243
             },
             {
               "rack_no": "586",
               "machine_name": "L戦国ｺﾚｸｼｮﾝ6",
-              "games": 677,
+              "games": 1258,
               "bb": 0,
-              "rb": 1,
-              "diff": -199
+              "rb": 3,
+              "diff": -1081
             }
           ]
         },
         {
-          "machine_name": "L彼女、お借りします",
-          "count": 1,
+          "machine_name": "L Vivy",
+          "count": 2,
           "stands": [
             {
               "rack_no": "587",
-              "machine_name": "L彼女、お借りします",
-              "games": 1728,
-              "bb": 21,
-              "rb": 2,
-              "diff": 993
-            }
-          ]
-        },
-        {
-          "machine_name": "Lﾊﾟﾘﾋﾟ孔明",
-          "count": 1,
-          "stands": [
+              "machine_name": "L Vivy",
+              "games": 1423,
+              "bb": 0,
+              "rb": 0,
+              "diff": -1951
+            },
             {
               "rack_no": "588",
-              "machine_name": "Lﾊﾟﾘﾋﾟ孔明",
-              "games": 1805,
+              "machine_name": "L Vivy",
+              "games": 1115,
               "bb": 0,
-              "rb": 6,
-              "diff": -1276
+              "rb": 0,
+              "diff": -546
             }
           ]
         },
@@ -949,52 +943,52 @@
             {
               "rack_no": "600",
               "machine_name": "L邪神ちゃんﾄﾞﾛｯﾌﾟｷｯｸ",
-              "games": 1631,
+              "games": 281,
               "bb": 0,
-              "rb": 4,
-              "diff": -118
+              "rb": 0,
+              "diff": -317
             }
           ]
         },
         {
-          "machine_name": "Lﾀｸﾄｵｰﾊﾟｽ ﾃﾞｽﾃｨﾆｰ",
+          "machine_name": "Lｶﾞﾝｹﾞｲﾙ･ｵﾝﾗｲﾝ",
           "count": 1,
           "stands": [
             {
               "rack_no": "601",
-              "machine_name": "Lﾀｸﾄｵｰﾊﾟｽ ﾃﾞｽﾃｨﾆｰ",
-              "games": 1443,
-              "bb": 0,
-              "rb": 6,
-              "diff": -766
+              "machine_name": "Lｶﾞﾝｹﾞｲﾙ･ｵﾝﾗｲﾝ",
+              "games": 2918,
+              "bb": 46,
+              "rb": 0,
+              "diff": 6941
             }
           ]
         },
         {
-          "machine_name": "L虚構推理",
+          "machine_name": "Lﾗｸﾞﾅﾄﾞｰﾙ",
           "count": 1,
           "stands": [
             {
               "rack_no": "602",
-              "machine_name": "L虚構推理",
-              "games": 1122,
+              "machine_name": "Lﾗｸﾞﾅﾄﾞｰﾙ",
+              "games": 432,
               "bb": 0,
-              "rb": 1,
-              "diff": -943
+              "rb": 3,
+              "diff": 151
             }
           ]
         },
         {
-          "machine_name": "Lｽｰﾊﾟｰﾘｵｴｰｽ2",
+          "machine_name": "L彼女、お借りします",
           "count": 1,
           "stands": [
             {
               "rack_no": "603",
-              "machine_name": "Lｽｰﾊﾟｰﾘｵｴｰｽ2",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "machine_name": "L彼女、お借りします",
+              "games": 1204,
+              "bb": 8,
+              "rb": 3,
+              "diff": -427
             }
           ]
         },
@@ -1005,24 +999,24 @@
             {
               "rack_no": "605",
               "machine_name": "L防振り",
-              "games": 1140,
-              "bb": 8,
-              "rb": 6,
-              "diff": 822
+              "games": 1078,
+              "bb": 6,
+              "rb": 3,
+              "diff": -179
             }
           ]
         },
         {
-          "machine_name": "L攻殻機動隊",
+          "machine_name": "L魔法少女にあこがれて",
           "count": 1,
           "stands": [
             {
               "rack_no": "606",
-              "machine_name": "L攻殻機動隊",
-              "games": 331,
+              "machine_name": "L魔法少女にあこがれて",
+              "games": 530,
               "bb": 0,
               "rb": 1,
-              "diff": 62
+              "diff": -275
             }
           ]
         },
@@ -1033,10 +1027,10 @@
             {
               "rack_no": "607",
               "machine_name": "L青春ﾌﾞﾀ野郎はﾊﾞﾆｰｶﾞｰﾙ",
-              "games": 4101,
+              "games": 1521,
               "bb": 0,
-              "rb": 13,
-              "diff": -1764
+              "rb": 4,
+              "diff": 1003
             }
           ]
         },
@@ -1047,10 +1041,10 @@
             {
               "rack_no": "608",
               "machine_name": "Lﾜｰﾙﾄﾞﾀﾞｲｽﾀｰ",
-              "games": 3485,
+              "games": 1449,
               "bb": 0,
-              "rb": 24,
-              "diff": 1527
+              "rb": 7,
+              "diff": -1941
             }
           ]
         },
@@ -1061,24 +1055,24 @@
             {
               "rack_no": "610",
               "machine_name": "Lとある魔術の禁書目録2",
-              "games": 4478,
+              "games": 368,
               "bb": 0,
-              "rb": 13,
-              "diff": -3638
+              "rb": 1,
+              "diff": -237
             }
           ]
         },
         {
-          "machine_name": "LｱｽﾞｰﾙﾚｰﾝTHE ANIMATION",
+          "machine_name": "Lｺﾞｼﾞﾗ対ｴｳﾞｧﾝｹﾞﾘｵﾝ2",
           "count": 1,
           "stands": [
             {
               "rack_no": "611",
-              "machine_name": "LｱｽﾞｰﾙﾚｰﾝTHE ANIMATION",
-              "games": 1492,
+              "machine_name": "Lｺﾞｼﾞﾗ対ｴｳﾞｧﾝｹﾞﾘｵﾝ2",
+              "games": 6169,
               "bb": 0,
               "rb": 8,
-              "diff": -755
+              "diff": -3197
             }
           ]
         },
@@ -1089,10 +1083,10 @@
             {
               "rack_no": "612",
               "machine_name": "Lｿｰﾄﾞｱｰﾄ･ｵﾝﾗｲﾝII",
-              "games": 9548,
+              "games": 8403,
               "bb": 0,
               "rb": 0,
-              "diff": -2327
+              "diff": 2062
             }
           ]
         },
@@ -1103,10 +1097,10 @@
             {
               "rack_no": "613",
               "machine_name": "ﾆｭｰﾊﾟﾙｻｰSP4 太鼓の達人",
-              "games": 1063,
-              "bb": 1,
+              "games": 1591,
+              "bb": 4,
               "rb": 3,
-              "diff": -908
+              "diff": -642
             }
           ]
         },
@@ -1117,10 +1111,10 @@
             {
               "rack_no": "615",
               "machine_name": "ｸﾗﾝｷｰｸﾚｽﾄ",
-              "games": 1180,
-              "bb": 2,
-              "rb": 4,
-              "diff": -637
+              "games": 5928,
+              "bb": 28,
+              "rb": 21,
+              "diff": 2430
             }
           ]
         },
@@ -1131,18 +1125,18 @@
             {
               "rack_no": "616",
               "machine_name": "新ﾊﾅﾋﾞ",
-              "games": 1366,
-              "bb": 6,
-              "rb": 2,
-              "diff": 34
+              "games": 1828,
+              "bb": 4,
+              "rb": 4,
+              "diff": -653
             },
             {
               "rack_no": "617",
               "machine_name": "新ﾊﾅﾋﾞ",
-              "games": 2990,
-              "bb": 10,
-              "rb": 5,
-              "diff": -527
+              "games": 5873,
+              "bb": 23,
+              "rb": 22,
+              "diff": 1136
             }
           ]
         },
@@ -1153,128 +1147,134 @@
             {
               "rack_no": "618",
               "machine_name": "沖ﾄﾞｷ!GOLD",
-              "games": 3550,
-              "bb": 10,
-              "rb": 7,
-              "diff": -3005
+              "games": 1619,
+              "bb": 11,
+              "rb": 2,
+              "diff": 18
             },
             {
               "rack_no": "620",
               "machine_name": "沖ﾄﾞｷ!GOLD",
-              "games": 1371,
-              "bb": 9,
-              "rb": 4,
-              "diff": -10
+              "games": 2721,
+              "bb": 6,
+              "rb": 3,
+              "diff": -2681
             },
             {
               "rack_no": "621",
               "machine_name": "沖ﾄﾞｷ!GOLD",
-              "games": 2333,
-              "bb": 12,
-              "rb": 7,
-              "diff": -523
+              "games": 939,
+              "bb": 3,
+              "rb": 1,
+              "diff": -655
             },
             {
               "rack_no": "622",
               "machine_name": "沖ﾄﾞｷ!GOLD",
-              "games": 416,
-              "bb": 8,
-              "rb": 4,
-              "diff": 1491
+              "games": 639,
+              "bb": 7,
+              "rb": 3,
+              "diff": 721
             },
             {
               "rack_no": "623",
               "machine_name": "沖ﾄﾞｷ!GOLD",
-              "games": 623,
-              "bb": 1,
-              "rb": 0,
-              "diff": -752
+              "games": 4267,
+              "bb": 25,
+              "rb": 16,
+              "diff": 191
             },
             {
               "rack_no": "625",
               "machine_name": "沖ﾄﾞｷ!GOLD",
-              "games": 755,
-              "bb": 2,
-              "rb": 1,
-              "diff": -717
-            }
-          ]
-        },
-        {
-          "machine_name": "L沖ﾄﾞｷ!DUO ｱﾝｺｰﾙ",
-          "count": 2,
-          "stands": [
-            {
-              "rack_no": "626",
-              "machine_name": "L沖ﾄﾞｷ!DUO ｱﾝｺｰﾙ",
-              "games": 2080,
-              "bb": 10,
+              "games": 1087,
+              "bb": 17,
               "rb": 3,
-              "diff": -1895
-            },
-            {
-              "rack_no": "627",
-              "machine_name": "L沖ﾄﾞｷ!DUO ｱﾝｺｰﾙ",
-              "games": 53,
-              "bb": 0,
-              "rb": 0,
-              "diff": -103
+              "diff": 2257
             }
           ]
         },
         {
-          "machine_name": "L南国育ちSPECIAL",
+          "machine_name": "LｾﾞｰｶﾞﾍﾟｲﾝETR",
           "count": 1,
           "stands": [
             {
-              "rack_no": "628",
-              "machine_name": "L南国育ちSPECIAL",
-              "games": 223,
+              "rack_no": "626",
+              "machine_name": "LｾﾞｰｶﾞﾍﾟｲﾝETR",
+              "games": 7258,
               "bb": 0,
-              "rb": 0,
-              "diff": -331
+              "rb": 15,
+              "diff": -2041
             }
           ]
         },
         {
-          "machine_name": "L吉宗",
+          "machine_name": "L新鬼武者3",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "627",
+              "machine_name": "L新鬼武者3",
+              "games": 1347,
+              "bb": 0,
+              "rb": 10,
+              "diff": 1205
+            }
+          ]
+        },
+        {
+          "machine_name": "L牙狼 闇を照らす者",
           "count": 1,
           "stands": [
             {
               "rack_no": "630",
-              "machine_name": "L吉宗",
-              "games": 1934,
-              "bb": 11,
-              "rb": 4,
-              "diff": 5170
+              "machine_name": "L牙狼 闇を照らす者",
+              "games": 6215,
+              "bb": 0,
+              "rb": 3,
+              "diff": -3189
             }
           ]
         },
         {
-          "machine_name": "L鉄拳6",
+          "machine_name": "Lかぐや様は告らせたい",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "631",
+              "machine_name": "Lかぐや様は告らせたい",
+              "games": 2836,
+              "bb": 13,
+              "rb": 3,
+              "diff": -860
+            }
+          ]
+        },
+        {
+          "machine_name": "L攻殻機動隊",
           "count": 1,
           "stands": [
             {
               "rack_no": "632",
-              "machine_name": "L鉄拳6",
-              "games": 1199,
-              "bb": 5,
-              "rb": 3,
-              "diff": -1209
+              "machine_name": "L攻殻機動隊",
+              "games": 1365,
+              "bb": 0,
+              "rb": 4,
+              "diff": -1313
             }
           ]
         },
         {
-          "machine_name": "Lやじきた道中記参る!",
+          "machine_name": "L東京ﾘﾍﾞﾝｼﾞｬｰｽﾞ",
           "count": 1,
           "stands": [
             {
               "rack_no": "633",
-              "machine_name": "Lやじきた道中記参る!",
-              "games": 0,
+              "machine_name": "L東京ﾘﾍﾞﾝｼﾞｬｰｽﾞ",
+              "games": 881,
               "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "rb": 1,
+              "diff": 207
             }
           ]
         },
@@ -1285,38 +1285,24 @@
             {
               "rack_no": "635",
               "machine_name": "Lいざ!番長",
-              "games": 0,
+              "games": 1987,
               "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "rb": 5,
+              "diff": -718
             }
           ]
         },
         {
-          "machine_name": "Lｱﾆﾏﾙｽﾛｯﾄﾄﾞｯﾁ",
+          "machine_name": "Lｱｻﾙﾄﾘﾘｨ",
           "count": 1,
           "stands": [
             {
               "rack_no": "636",
-              "machine_name": "Lｱﾆﾏﾙｽﾛｯﾄﾄﾞｯﾁ",
-              "games": 755,
-              "bb": 2,
-              "rb": 3,
-              "diff": -679
-            }
-          ]
-        },
-        {
-          "machine_name": "LﾊﾞｲｵﾊｻﾞｰﾄﾞRE：3",
-          "count": 1,
-          "stands": [
-            {
-              "rack_no": "637",
-              "machine_name": "LﾊﾞｲｵﾊｻﾞｰﾄﾞRE：3",
-              "games": 0,
+              "machine_name": "Lｱｻﾙﾄﾘﾘｨ",
+              "games": 5469,
               "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "rb": 8,
+              "diff": -4849
             }
           ]
         },
@@ -1325,84 +1311,86 @@
           "count": 1,
           "stands": [
             {
-              "rack_no": "638",
+              "rack_no": "637",
               "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ",
-              "games": 1940,
+              "games": 1345,
               "bb": 0,
-              "rb": 4,
-              "diff": -1031
+              "rb": 2,
+              "diff": -559
             }
           ]
         },
         {
-          "machine_name": "L東京ﾘﾍﾞﾝｼﾞｬｰｽﾞ",
-          "count": 1,
+          "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2",
+          "count": 2,
           "stands": [
             {
-              "rack_no": "650",
-              "machine_name": "L東京ﾘﾍﾞﾝｼﾞｬｰｽﾞ",
-              "games": 0,
+              "rack_no": "638",
+              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2",
+              "games": 350,
               "bb": 0,
-              "rb": 0,
-              "diff": 0
+              "rb": 1,
+              "diff": -470
+            },
+            {
+              "rack_no": "650",
+              "machine_name": "L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2",
+              "games": 2809,
+              "bb": 16,
+              "rb": 1,
+              "diff": -1573
             }
           ]
         },
         {
-          "machine_name": "Lかぐや様は告らせたい",
-          "count": 1,
+          "machine_name": "Lｺﾞｯﾄﾞｲｰﾀｰ ﾘｻﾞﾚｸｼｮﾝ",
+          "count": 2,
           "stands": [
             {
               "rack_no": "651",
-              "machine_name": "Lかぐや様は告らせたい",
-              "games": 1261,
+              "machine_name": "Lｺﾞｯﾄﾞｲｰﾀｰ ﾘｻﾞﾚｸｼｮﾝ",
+              "games": 1321,
               "bb": 0,
-              "rb": 3,
-              "diff": -1718
-            }
-          ]
-        },
-        {
-          "machine_name": "Lｽﾄﾘｰﾄﾌｧｲﾀｰ6",
-          "count": 2,
-          "stands": [
-            {
-              "rack_no": "652",
-              "machine_name": "Lｽﾄﾘｰﾄﾌｧｲﾀｰ6",
-              "games": 2469,
-              "bb": 0,
-              "rb": 6,
-              "diff": -878
+              "rb": 2,
+              "diff": 973
             },
             {
-              "rack_no": "653",
-              "machine_name": "Lｽﾄﾘｰﾄﾌｧｲﾀｰ6",
-              "games": 3098,
+              "rack_no": "652",
+              "machine_name": "Lｺﾞｯﾄﾞｲｰﾀｰ ﾘｻﾞﾚｸｼｮﾝ",
+              "games": 336,
               "bb": 0,
-              "rb": 6,
-              "diff": 1720
+              "rb": 1,
+              "diff": -406
             }
           ]
         },
         {
-          "machine_name": "L新鬼武者3",
-          "count": 2,
+          "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
+          "count": 3,
           "stands": [
             {
-              "rack_no": "655",
-              "machine_name": "L新鬼武者3",
-              "games": 1607,
+              "rack_no": "653",
+              "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
+              "games": 868,
               "bb": 0,
               "rb": 0,
-              "diff": -1701
+              "diff": -1205
+            },
+            {
+              "rack_no": "655",
+              "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
+              "games": 323,
+              "bb": 2,
+              "rb": 0,
+              "diff": 197
             },
             {
               "rack_no": "656",
-              "machine_name": "L新鬼武者3",
-              "games": 1679,
-              "bb": 0,
-              "rb": 1,
-              "diff": -590
+              "machine_name": "Lﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞ：ｻﾝﾌﾞﾚｲｸ",
+              "games": 1767,
+              "bb": 13,
+              "rb": 0,
+              "diff": -246
             }
           ]
         },
@@ -1413,26 +1401,26 @@
             {
               "rack_no": "657",
               "machine_name": "ﾐｽﾀｰｼﾞｬｸﾞﾗｰ",
-              "games": 5890,
-              "bb": 28,
-              "rb": 15,
-              "diff": 1170
+              "games": 1775,
+              "bb": 3,
+              "rb": 4,
+              "diff": -800
             },
             {
               "rack_no": "658",
               "machine_name": "ﾐｽﾀｰｼﾞｬｸﾞﾗｰ",
-              "games": 3647,
-              "bb": 28,
-              "rb": 19,
-              "diff": 4111
+              "games": 4174,
+              "bb": 17,
+              "rb": 9,
+              "diff": 58
             },
             {
               "rack_no": "660",
               "machine_name": "ﾐｽﾀｰｼﾞｬｸﾞﾗｰ",
-              "games": 588,
+              "games": 1212,
               "bb": 2,
-              "rb": 0,
-              "diff": -243
+              "rb": 2,
+              "diff": -747
             }
           ]
         },
@@ -1443,26 +1431,26 @@
             {
               "rack_no": "661",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 4623,
-              "bb": 21,
-              "rb": 13,
-              "diff": 496
+              "games": 2420,
+              "bb": 7,
+              "rb": 6,
+              "diff": -561
             },
             {
               "rack_no": "662",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 312,
-              "bb": 0,
-              "rb": 1,
-              "diff": -350
+              "games": 1862,
+              "bb": 2,
+              "rb": 6,
+              "diff": -1196
             },
             {
               "rack_no": "663",
               "machine_name": "ｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS",
-              "games": 5611,
-              "bb": 11,
-              "rb": 22,
-              "diff": -2067
+              "games": 1955,
+              "bb": 7,
+              "rb": 3,
+              "diff": -467
             }
           ]
         },
@@ -1473,34 +1461,34 @@
             {
               "rack_no": "665",
               "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 2200,
-              "bb": 10,
-              "rb": 5,
-              "diff": 158
+              "games": 309,
+              "bb": 0,
+              "rb": 1,
+              "diff": -372
             },
             {
               "rack_no": "666",
               "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 495,
-              "bb": 0,
-              "rb": 1,
-              "diff": -602
+              "games": 4856,
+              "bb": 23,
+              "rb": 8,
+              "diff": 382
             },
             {
               "rack_no": "667",
               "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 1240,
-              "bb": 6,
-              "rb": 0,
-              "diff": -196
+              "games": 2681,
+              "bb": 13,
+              "rb": 16,
+              "diff": 1591
             },
             {
               "rack_no": "668",
               "machine_name": "ｳﾙﾄﾗﾐﾗｸﾙｼﾞｬｸﾞﾗｰ",
-              "games": 3439,
-              "bb": 20,
-              "rb": 9,
-              "diff": 1735
+              "games": 1648,
+              "bb": 3,
+              "rb": 5,
+              "diff": -663
             }
           ]
         },
@@ -1511,26 +1499,26 @@
             {
               "rack_no": "670",
               "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 647,
-              "bb": 0,
-              "rb": 1,
-              "diff": -690
+              "games": 1597,
+              "bb": 6,
+              "rb": 2,
+              "diff": -551
             },
             {
               "rack_no": "671",
               "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 4714,
-              "bb": 17,
-              "rb": 20,
-              "diff": 482
+              "games": 587,
+              "bb": 2,
+              "rb": 1,
+              "diff": -165
             },
             {
               "rack_no": "672",
               "machine_name": "ﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰVIII",
-              "games": 633,
-              "bb": 2,
-              "rb": 4,
-              "diff": 132
+              "games": 5605,
+              "bb": 35,
+              "rb": 16,
+              "diff": 3000
             }
           ]
         },
@@ -1541,248 +1529,248 @@
             {
               "rack_no": "673",
               "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 3392,
-              "bb": 15,
-              "rb": 7,
-              "diff": 182
+              "games": 566,
+              "bb": 1,
+              "rb": 0,
+              "diff": -486
             },
             {
               "rack_no": "675",
               "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 2316,
-              "bb": 9,
-              "rb": 6,
-              "diff": -355
+              "games": 2443,
+              "bb": 13,
+              "rb": 9,
+              "diff": 1195
             },
             {
               "rack_no": "676",
               "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 3699,
-              "bb": 17,
-              "rb": 6,
-              "diff": 244
+              "games": 419,
+              "bb": 1,
+              "rb": 0,
+              "diff": -157
             },
             {
               "rack_no": "677",
               "machine_name": "ﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 3362,
-              "bb": 11,
-              "rb": 8,
-              "diff": -443
+              "games": 4473,
+              "bb": 20,
+              "rb": 12,
+              "diff": 801
             }
           ]
         },
         {
-          "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
+          "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
           "count": 26,
           "stands": [
             {
               "rack_no": "678",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5862,
-              "bb": 27,
-              "rb": 21,
-              "diff": 1894
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 6902,
+              "bb": 32,
+              "rb": 28,
+              "diff": 2350
             },
             {
               "rack_no": "680",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 6805,
-              "bb": 27,
-              "rb": 21,
-              "diff": 822
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 8404,
+              "bb": 40,
+              "rb": 26,
+              "diff": 2542
             },
             {
               "rack_no": "681",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3681,
-              "bb": 13,
-              "rb": 11,
-              "diff": -82
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4033,
+              "bb": 15,
+              "rb": 10,
+              "diff": -100
             },
             {
               "rack_no": "682",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 6133,
-              "bb": 21,
-              "rb": 23,
-              "diff": 117
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 5984,
+              "bb": 26,
+              "rb": 18,
+              "diff": 724
             },
             {
               "rack_no": "683",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 4296,
-              "bb": 12,
-              "rb": 19,
-              "diff": -508
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4911,
+              "bb": 13,
+              "rb": 20,
+              "diff": -916
             },
             {
               "rack_no": "685",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3430,
-              "bb": 12,
-              "rb": 11,
-              "diff": -158
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 5426,
+              "bb": 16,
+              "rb": 18,
+              "diff": -1253
             },
             {
               "rack_no": "686",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5161,
-              "bb": 17,
-              "rb": 14,
-              "diff": -827
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 7226,
+              "bb": 31,
+              "rb": 27,
+              "diff": 1783
             },
             {
               "rack_no": "687",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 4482,
-              "bb": 8,
-              "rb": 17,
-              "diff": -1729
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 6948,
+              "bb": 19,
+              "rb": 23,
+              "diff": -1286
             },
             {
               "rack_no": "688",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 4707,
-              "bb": 26,
-              "rb": 11,
-              "diff": 1768
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1790,
+              "bb": 2,
+              "rb": 4,
+              "diff": -1155
             },
             {
               "rack_no": "700",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5859,
-              "bb": 25,
-              "rb": 15,
-              "diff": 452
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4191,
+              "bb": 19,
+              "rb": 8,
+              "diff": 411
             },
             {
               "rack_no": "701",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 6610,
-              "bb": 33,
-              "rb": 23,
-              "diff": 2455
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 1299,
+              "bb": 2,
+              "rb": 4,
+              "diff": -748
             },
             {
               "rack_no": "702",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 1585,
-              "bb": 4,
-              "rb": 3,
-              "diff": -780
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 6081,
+              "bb": 26,
+              "rb": 14,
+              "diff": 533
             },
             {
               "rack_no": "703",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3483,
-              "bb": 8,
-              "rb": 9,
-              "diff": -1465
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 5114,
+              "bb": 22,
+              "rb": 16,
+              "diff": 877
             },
             {
               "rack_no": "705",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 7741,
-              "bb": 25,
-              "rb": 30,
-              "diff": -46
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 3734,
+              "bb": 12,
+              "rb": 10,
+              "diff": -891
             },
             {
               "rack_no": "706",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 6562,
-              "bb": 27,
-              "rb": 15,
-              "diff": 37
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4497,
+              "bb": 11,
+              "rb": 8,
+              "diff": -1837
             },
             {
               "rack_no": "707",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5837,
-              "bb": 23,
-              "rb": 17,
-              "diff": 450
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 3249,
+              "bb": 8,
+              "rb": 9,
+              "diff": -973
             },
             {
               "rack_no": "708",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5648,
-              "bb": 24,
-              "rb": 14,
-              "diff": 1084
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 7728,
+              "bb": 33,
+              "rb": 16,
+              "diff": 420
             },
             {
               "rack_no": "710",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 4218,
-              "bb": 9,
-              "rb": 16,
-              "diff": -1346
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4073,
+              "bb": 11,
+              "rb": 13,
+              "diff": -876
             },
             {
               "rack_no": "711",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 3879,
-              "bb": 11,
-              "rb": 11,
-              "diff": -867
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4682,
+              "bb": 18,
+              "rb": 12,
+              "diff": -61
             },
             {
               "rack_no": "712",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5346,
-              "bb": 20,
-              "rb": 17,
-              "diff": 13
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 5581,
+              "bb": 26,
+              "rb": 19,
+              "diff": 1343
             },
             {
               "rack_no": "713",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 1961,
-              "bb": 4,
-              "rb": 4,
-              "diff": -734
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 8264,
+              "bb": 31,
+              "rb": 29,
+              "diff": 960
             },
             {
               "rack_no": "715",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 7010,
-              "bb": 25,
-              "rb": 23,
-              "diff": 369
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 2458,
+              "bb": 6,
+              "rb": 7,
+              "diff": -836
             },
             {
               "rack_no": "716",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 6552,
-              "bb": 19,
-              "rb": 24,
-              "diff": -1162
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 4618,
+              "bb": 18,
+              "rb": 10,
+              "diff": -226
             },
             {
               "rack_no": "717",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 4048,
-              "bb": 13,
-              "rb": 8,
-              "diff": -902
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 7926,
+              "bb": 36,
+              "rb": 29,
+              "diff": 2349
             },
             {
               "rack_no": "718",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 4265,
-              "bb": 16,
-              "rb": 12,
-              "diff": -321
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 2040,
+              "bb": 9,
+              "rb": 7,
+              "diff": 366
             },
             {
               "rack_no": "720",
-              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰV",
-              "games": 5379,
-              "bb": 17,
-              "rb": 16,
-              "diff": -679
+              "machine_name": "ﾏｲｼﾞｬｸﾞﾗｰVI",
+              "games": 5357,
+              "bb": 12,
+              "rb": 10,
+              "diff": -2358
             }
           ]
         },
@@ -1793,24 +1781,24 @@
             {
               "rack_no": "721",
               "machine_name": "LB不二子",
-              "games": 350,
-              "bb": 3,
-              "rb": 1,
-              "diff": -20
+              "games": 59,
+              "bb": 0,
+              "rb": 0,
+              "diff": -106
             }
           ]
         },
         {
-          "machine_name": "LBｴｳﾞｧﾝｹﾞﾘｦﾝ約束の扉",
+          "machine_name": "L快盗天使ﾂｲﾝｴﾝｼﾞｪﾙ2",
           "count": 1,
           "stands": [
             {
               "rack_no": "722",
-              "machine_name": "LBｴｳﾞｧﾝｹﾞﾘｦﾝ約束の扉",
-              "games": 1165,
-              "bb": 3,
-              "rb": 1,
-              "diff": -434
+              "machine_name": "L快盗天使ﾂｲﾝｴﾝｼﾞｪﾙ2",
+              "games": 6005,
+              "bb": 26,
+              "rb": 14,
+              "diff": 1429
             }
           ]
         },
@@ -1821,10 +1809,10 @@
             {
               "rack_no": "723",
               "machine_name": "LBｸﾚｱの秘宝伝",
-              "games": 1082,
+              "games": 795,
               "bb": 4,
-              "rb": 4,
-              "diff": 275
+              "rb": 0,
+              "diff": 169
             }
           ]
         },
@@ -1835,10 +1823,10 @@
             {
               "rack_no": "725",
               "machine_name": "LB異世界かるてっと",
-              "games": 6615,
-              "bb": 52,
-              "rb": 25,
-              "diff": 2394
+              "games": 47,
+              "bb": 1,
+              "rb": 0,
+              "diff": 133
             }
           ]
         },
@@ -1849,10 +1837,10 @@
             {
               "rack_no": "726",
               "machine_name": "LBｹﾛｯﾄ5",
-              "games": 2052,
-              "bb": 14,
-              "rb": 6,
-              "diff": 1274
+              "games": 1718,
+              "bb": 7,
+              "rb": 3,
+              "diff": -671
             }
           ]
         },
@@ -1863,10 +1851,10 @@
             {
               "rack_no": "727",
               "machine_name": "Lﾊﾅﾋﾞ",
-              "games": 1337,
-              "bb": 1,
-              "rb": 3,
-              "diff": -873
+              "games": 966,
+              "bb": 2,
+              "rb": 2,
+              "diff": -347
             }
           ]
         },
@@ -1877,16 +1865,16 @@
             {
               "rack_no": "728",
               "machine_name": "LBｱﾚｯｸｽ ﾌﾞﾗｲﾄ",
-              "games": 1662,
-              "bb": 3,
-              "rb": 2,
-              "diff": -1091
+              "games": 4045,
+              "bb": 16,
+              "rb": 13,
+              "diff": 962
             }
           ]
         }
       ],
-      "fetched_at": "2026-10-15T22:05:55.848Z",
-      "data_date": "2026-10-15"
+      "fetched_at": "2026-12-15T15:07:50.659Z",
+      "data_date": "2026-12-15"
     },
     "kaminoyama": {
       "name": "1円劇場上山店",
@@ -4957,7 +4945,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0.0,
+              "combined_prob": 0,
               "combined_only": true
             },
             {
@@ -4979,7 +4967,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0.0,
+              "combined_prob": 0,
               "combined_only": true
             },
             {
@@ -5045,7 +5033,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0.0,
+              "combined_prob": 0,
               "combined_only": true
             },
             {
@@ -5150,7 +5138,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 282.0,
+              "combined_prob": 282,
               "combined_only": true
             },
             {
@@ -5211,7 +5199,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 7,
-              "combined_prob": 146.0,
+              "combined_prob": 146,
               "combined_only": true
             },
             {
@@ -5299,7 +5287,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 355.0,
+              "combined_prob": 355,
               "combined_only": true
             },
             {
@@ -5310,7 +5298,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 282.0,
+              "combined_prob": 282,
               "combined_only": true
             },
             {
@@ -5332,7 +5320,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 651.0,
+              "combined_prob": 651,
               "combined_only": true
             },
             {
@@ -5426,7 +5414,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 395.0,
+              "combined_prob": 395,
               "combined_only": true
             },
             {
@@ -5459,7 +5447,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 309.0,
+              "combined_prob": 309,
               "combined_only": true
             },
             {
@@ -5481,7 +5469,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 4,
-              "combined_prob": 240.0,
+              "combined_prob": 240,
               "combined_only": true
             }
           ]
@@ -5520,7 +5508,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 6,
-              "combined_prob": 158.0,
+              "combined_prob": 158,
               "combined_only": true
             },
             {
@@ -5531,7 +5519,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 280.0,
+              "combined_prob": 280,
               "combined_only": true
             },
             {
@@ -5575,7 +5563,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 546.0,
+              "combined_prob": 546,
               "combined_only": true
             }
           ]
@@ -5625,7 +5613,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 212.0,
+              "combined_prob": 212,
               "combined_only": true
             }
           ]
@@ -5642,7 +5630,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 341.0,
+              "combined_prob": 341,
               "combined_only": true
             },
             {
@@ -5653,7 +5641,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 217.0,
+              "combined_prob": 217,
               "combined_only": true
             },
             {
@@ -5664,7 +5652,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 304.0,
+              "combined_prob": 304,
               "combined_only": true
             },
             {
@@ -5675,7 +5663,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 687.0,
+              "combined_prob": 687,
               "combined_only": true
             },
             {
@@ -5697,7 +5685,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 2,
-              "combined_prob": 225.0,
+              "combined_prob": 225,
               "combined_only": true
             },
             {
@@ -5708,7 +5696,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 22,
-              "combined_prob": 134.0,
+              "combined_prob": 134,
               "combined_only": true
             },
             {
@@ -5719,7 +5707,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 189.0,
+              "combined_prob": 189,
               "combined_only": true
             },
             {
@@ -5730,7 +5718,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0.0,
+              "combined_prob": 0,
               "combined_only": true
             },
             {
@@ -5802,7 +5790,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 18,
-              "combined_prob": 135.0,
+              "combined_prob": 135,
               "combined_only": true
             },
             {
@@ -5813,7 +5801,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 13,
-              "combined_prob": 164.0,
+              "combined_prob": 164,
               "combined_only": true
             },
             {
@@ -5907,7 +5895,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 43,
-              "combined_prob": 132.0,
+              "combined_prob": 132,
               "combined_only": true
             },
             {
@@ -5951,7 +5939,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 24,
-              "combined_prob": 150.0,
+              "combined_prob": 150,
               "combined_only": true
             },
             {
@@ -5973,7 +5961,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 21,
-              "combined_prob": 174.0,
+              "combined_prob": 174,
               "combined_only": true
             },
             {
@@ -6078,7 +6066,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 302.0,
+              "combined_prob": 302,
               "combined_only": true
             },
             {
@@ -6089,7 +6077,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 4,
-              "combined_prob": 143.0,
+              "combined_prob": 143,
               "combined_only": true
             }
           ]
@@ -6146,7 +6134,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 699.0,
+              "combined_prob": 699,
               "combined_only": true
             },
             {
@@ -6157,7 +6145,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 10,
-              "combined_prob": 261.0,
+              "combined_prob": 261,
               "combined_only": true
             }
           ]
@@ -6240,7 +6228,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 25,
-              "combined_prob": 183.0,
+              "combined_prob": 183,
               "combined_only": true
             },
             {
@@ -6301,7 +6289,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0.0,
+              "combined_prob": 0,
               "combined_only": true
             },
             {
@@ -6323,7 +6311,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 4,
-              "combined_prob": 345.0,
+              "combined_prob": 345,
               "combined_only": true
             }
           ]
@@ -6406,7 +6394,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 2,
-              "combined_prob": 401.0,
+              "combined_prob": 401,
               "combined_only": true
             },
             {
@@ -6472,7 +6460,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 34,
-              "combined_prob": 217.0,
+              "combined_prob": 217,
               "combined_only": true
             },
             {
@@ -6483,7 +6471,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 0,
-              "combined_prob": 0.0,
+              "combined_prob": 0,
               "combined_only": true
             },
             {
@@ -6538,7 +6526,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 3,
-              "combined_prob": 783.0,
+              "combined_prob": 783,
               "combined_only": true
             },
             {
@@ -6588,7 +6576,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 1136.0,
+              "combined_prob": 1136,
               "combined_only": true
             },
             {
@@ -6671,7 +6659,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 1,
-              "combined_prob": 876.0,
+              "combined_prob": 876,
               "combined_only": true
             },
             {
@@ -6715,7 +6703,7 @@
               "rb": 0,
               "diff": 0,
               "total_bonus": 5,
-              "combined_prob": 487.0,
+              "combined_prob": 487,
               "combined_only": true
             },
             {
