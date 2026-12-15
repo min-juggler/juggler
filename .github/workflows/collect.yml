@@ -1,0 +1,70 @@
+name: データ自動収集 (P'sCUBE系2店)
+
+# ベガスベガス成沢店 / MGM米沢店 の台データを自動で取りにいく。
+#
+# この2店だけなのは、ここだけが自動取得を許しているから:
+#   P'sCUBE  robots.txt = "User-agent: * / Allow: /"、ゲートも captcha も無し
+#   テラモバ  robots.txt がデータページを Disallow、さらに利用規約でスクレイピング禁止
+#   ダイナム  nc-captcha.php による bot ゲートあり
+# 後ろ2系統は今まで通りブックマークレットを人が押して取ること。
+#
+# 保持日数は成沢7日 / MGM3日。毎回その全部を取り直して履歴にマージするので、
+# 1〜2日動かなくても穴は次の実行で自動的に埋まる。
+
+on:
+  schedule:
+    # 閉店後(JST 23:30)。GitHubのcronはUTC。
+    - cron: '30 14 * * *'
+    # 取りこぼし用の保険(JST 翌06:00)。前営業日はD1として取り直される。
+    - cron: '0 21 * * *'
+  workflow_dispatch:        # 手動実行もできるようにしておく
+
+# 同時に2本走ってpushがぶつからないようにする
+concurrency:
+  group: collect-pscube
+  cancel-in-progress: false
+
+permissions:
+  contents: write           # PATは不要。この権限でGITHUB_TOKENが書き込める
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: データ取得
+        run: python3 tools/collect_pscube.py
+
+      - name: 変更があればコミットして push
+        run: |
+          set -euo pipefail
+          git config user.name  "juggler-collector[bot]"
+          git config user.email "juggler-collector[bot]@users.noreply.github.com"
+
+          if git diff --quiet -- docs/data && git diff --cached --quiet -- docs/data \
+             && [ -z "$(git ls-files --others --exclude-standard -- docs/data)" ]; then
+            echo "内容に変化なし。コミットしません。"
+            exit 0
+          fi
+
+          git add docs/data
+          git commit -m "データ自動収集 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M') (成沢/MGM)"
+
+          # ブックマークレットからの書き込みと衝突しうるので、rebaseして数回やり直す
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "push 成功 (${i}回目)"
+              exit 0
+            fi
+            echo "push が弾かれました。pull --rebase して再試行 (${i}/5)"
+            git pull --rebase origin main
+            sleep $((i * 5))
+          done
+          echo "5回試しても push できませんでした" >&2
+          exit 1
