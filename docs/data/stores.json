@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T15:07:50.659Z",
+  "fetched_at": "2026-12-15T15:08:30.304Z",
   "stores": {
     "yonezawa": {
       "name": "アイランド米沢店",
@@ -3163,55 +3163,55 @@
             {
               "rack_no": "451",
               "machine_name": "⑳L東京喰種CT",
-              "games": 2723,
-              "bb": 15,
-              "rb": 10,
+              "games": 740,
+              "bb": 6,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "452",
               "machine_name": "⑳L東京喰種CT",
-              "games": 1841,
-              "bb": 11,
-              "rb": 10,
+              "games": 879,
+              "bb": 2,
+              "rb": 4,
               "diff": 0
             },
             {
               "rack_no": "453",
               "machine_name": "⑳L東京喰種CT",
-              "games": 502,
-              "bb": 2,
-              "rb": 2,
+              "games": 1370,
+              "bb": 4,
+              "rb": 5,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
+          "machine_name": "⑳L 甲鉄城のｶﾊﾞﾈﾘ 海門決戦 XX",
           "count": 3,
           "stands": [
             {
               "rack_no": "454",
-              "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
-              "games": 156,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳L 甲鉄城のｶﾊﾞﾈﾘ 海門決戦 XX",
+              "games": 1659,
+              "bb": 13,
+              "rb": 9,
               "diff": 0
             },
             {
               "rack_no": "455",
-              "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
-              "games": 47,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳L 甲鉄城のｶﾊﾞﾈﾘ 海門決戦 XX",
+              "games": 1108,
+              "bb": 22,
+              "rb": 4,
               "diff": 0
             },
             {
               "rack_no": "456",
-              "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
-              "games": 3536,
-              "bb": 34,
-              "rb": 14,
+              "machine_name": "⑳L 甲鉄城のｶﾊﾞﾈﾘ 海門決戦 XX",
+              "games": 629,
+              "bb": 2,
+              "rb": 4,
               "diff": 0
             }
           ]
@@ -3231,14 +3231,44 @@
             {
               "rack_no": "458",
               "machine_name": "⑳L ｽﾏｽﾛ東京ﾘﾍﾞﾝｼﾞｬｰｽﾞ ZF",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "games": 1090,
+              "bb": 5,
+              "rb": 2,
               "diff": 0
             },
             {
               "rack_no": "459",
               "machine_name": "⑳L ｽﾏｽﾛ東京ﾘﾍﾞﾝｼﾞｬｰｽﾞ ZF",
+              "games": 1807,
+              "bb": 12,
+              "rb": 3,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
+          "count": 3,
+          "stands": [
+            {
+              "rack_no": "460",
+              "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
+              "games": 650,
+              "bb": 2,
+              "rb": 1,
+              "diff": 0
+            },
+            {
+              "rack_no": "461",
+              "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
+              "games": 859,
+              "bb": 12,
+              "rb": 4,
+              "diff": 0
+            },
+            {
+              "rack_no": "462",
+              "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
               "games": 0,
               "bb": 0,
               "rb": 0,
@@ -3251,46 +3281,16 @@
           "count": 3,
           "stands": [
             {
-              "rack_no": "460",
-              "machine_name": "⑳L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2jF",
-              "games": 1187,
-              "bb": 13,
-              "rb": 0,
-              "diff": 0
-            },
-            {
-              "rack_no": "461",
-              "machine_name": "⑳L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2jF",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            },
-            {
-              "rack_no": "462",
-              "machine_name": "⑳L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2jF",
-              "games": 1394,
-              "bb": 15,
-              "rb": 2,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳LからくりｻｰｶｽG",
-          "count": 6,
-          "stands": [
-            {
               "rack_no": "463",
-              "machine_name": "⑳LからくりｻｰｶｽG",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2jF",
+              "games": 808,
+              "bb": 17,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "464",
-              "machine_name": "⑳LからくりｻｰｶｽG",
+              "machine_name": "⑳L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2jF",
               "games": 0,
               "bb": 0,
               "rb": 0,
@@ -3298,18 +3298,24 @@
             },
             {
               "rack_no": "465",
-              "machine_name": "⑳LからくりｻｰｶｽG",
-              "games": 883,
-              "bb": 17,
-              "rb": 3,
+              "machine_name": "⑳L革命機ｳﾞｧﾙｳﾞﾚｲｳﾞ2jF",
+              "games": 3246,
+              "bb": 4,
+              "rb": 2,
               "diff": 0
-            },
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LからくりｻｰｶｽG",
+          "count": 3,
+          "stands": [
             {
               "rack_no": "466",
               "machine_name": "⑳LからくりｻｰｶｽG",
-              "games": 1059,
-              "bb": 26,
-              "rb": 3,
+              "games": 1512,
+              "bb": 30,
+              "rb": 8,
               "diff": 0
             },
             {
@@ -3323,7 +3329,7 @@
             {
               "rack_no": "468",
               "machine_name": "⑳LからくりｻｰｶｽG",
-              "games": 119,
+              "games": 92,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -3337,7 +3343,7 @@
             {
               "rack_no": "469",
               "machine_name": "⑳L戦国乙女4S3",
-              "games": 351,
+              "games": 0,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -3345,45 +3351,45 @@
             {
               "rack_no": "470",
               "machine_name": "⑳L戦国乙女4S3",
-              "games": 2707,
-              "bb": 13,
-              "rb": 10,
-              "diff": 0
-            },
-            {
-              "rack_no": "471",
-              "machine_name": "⑳L戦国乙女4S3",
-              "games": 1228,
-              "bb": 5,
-              "rb": 4,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
-          "count": 3,
-          "stands": [
-            {
-              "rack_no": "472",
-              "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
-              "games": 89,
-              "bb": 7,
-              "rb": 1,
-              "diff": 0
-            },
-            {
-              "rack_no": "473",
-              "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
               "games": 0,
               "bb": 0,
               "rb": 0,
               "diff": 0
             },
             {
-              "rack_no": "474",
-              "machine_name": "⑳LﾊﾟﾁｽﾛｺﾞｯﾄﾞｲｰﾀｰﾘｻﾞﾚｸｼｮﾝSLED",
+              "rack_no": "471",
+              "machine_name": "⑳L戦国乙女4S3",
               "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
+          "count": 3,
+          "stands": [
+            {
+              "rack_no": "472",
+              "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
+              "games": 475,
+              "bb": 6,
+              "rb": 3,
+              "diff": 0
+            },
+            {
+              "rack_no": "473",
+              "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
+              "games": 883,
+              "bb": 9,
+              "rb": 2,
+              "diff": 0
+            },
+            {
+              "rack_no": "474",
+              "machine_name": "⑳L ｽﾏｽﾛ北斗の拳 転生の章2 MW",
+              "games": 59,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -3397,48 +3403,48 @@
             {
               "rack_no": "475",
               "machine_name": "⑳Lﾓﾝｷｰﾀｰﾝ5CE",
-              "games": 639,
-              "bb": 17,
-              "rb": 3,
+              "games": 542,
+              "bb": 1,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "476",
               "machine_name": "⑳Lﾓﾝｷｰﾀｰﾝ5CE",
-              "games": 272,
-              "bb": 1,
+              "games": 196,
+              "bb": 3,
               "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "477",
               "machine_name": "⑳Lﾓﾝｷｰﾀｰﾝ5CE",
-              "games": 183,
-              "bb": 5,
-              "rb": 1,
+              "games": 1880,
+              "bb": 28,
+              "rb": 6,
               "diff": 0
             },
             {
               "rack_no": "478",
               "machine_name": "⑳Lﾓﾝｷｰﾀｰﾝ5CE",
-              "games": 1373,
-              "bb": 31,
-              "rb": 6,
+              "games": 502,
+              "bb": 3,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "479",
               "machine_name": "⑳Lﾓﾝｷｰﾀｰﾝ5CE",
-              "games": 328,
-              "bb": 1,
-              "rb": 1,
+              "games": 820,
+              "bb": 19,
+              "rb": 2,
               "diff": 0
             },
             {
               "rack_no": "480",
               "machine_name": "⑳Lﾓﾝｷｰﾀｰﾝ5CE",
-              "games": 1121,
-              "bb": 5,
+              "games": 1175,
+              "bb": 7,
               "rb": 3,
               "diff": 0
             }
@@ -3451,23 +3457,23 @@
             {
               "rack_no": "481",
               "machine_name": "⑳L戦国乙女5L8",
-              "games": 3002,
-              "bb": 12,
-              "rb": 1,
+              "games": 5411,
+              "bb": 32,
+              "rb": 7,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳LｱｽﾞｰﾙﾚｰﾝTHE ANIMATION KN",
+          "machine_name": "⑳L邪神ちゃんﾄﾞﾛｯﾌﾟｷｯｸTX",
           "count": 1,
           "stands": [
             {
               "rack_no": "482",
-              "machine_name": "⑳LｱｽﾞｰﾙﾚｰﾝTHE ANIMATION KN",
-              "games": 329,
-              "bb": 6,
-              "rb": 4,
+              "machine_name": "⑳L邪神ちゃんﾄﾞﾛｯﾌﾟｷｯｸTX",
+              "games": 1249,
+              "bb": 4,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -3479,9 +3485,9 @@
             {
               "rack_no": "483",
               "machine_name": "⑳Lとある魔術の禁書目録2FA",
-              "games": 2216,
-              "bb": 26,
-              "rb": 10,
+              "games": 711,
+              "bb": 4,
+              "rb": 4,
               "diff": 0
             }
           ]
@@ -3493,37 +3499,93 @@
             {
               "rack_no": "484",
               "machine_name": "⑳LﾌﾟﾘｽﾞﾑﾅﾅCC",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "games": 1600,
+              "bb": 10,
+              "rb": 9,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳L 甲鉄城のｶﾊﾞﾈﾘ 海門決戦 XX",
+          "machine_name": "⑳L無職転生NM",
           "count": 1,
           "stands": [
             {
               "rack_no": "485",
-              "machine_name": "⑳L 甲鉄城のｶﾊﾞﾈﾘ 海門決戦 XX",
-              "games": 2228,
-              "bb": 40,
-              "rb": 12,
+              "machine_name": "⑳L無職転生NM",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳LﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞXA",
+          "machine_name": "⑳LｱｽﾞｰﾙﾚｰﾝTHE ANIMATION KN",
           "count": 1,
           "stands": [
             {
               "rack_no": "486",
-              "machine_name": "⑳LﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞXA",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳LｱｽﾞｰﾙﾚｰﾝTHE ANIMATION KN",
+              "games": 1509,
+              "bb": 7,
+              "rb": 8,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳Lやじきた道中記参る!BG",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "487",
+              "machine_name": "⑳Lやじきた道中記参る!BG",
+              "games": 1284,
+              "bb": 4,
+              "rb": 5,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳Lﾊﾟﾁｽﾛｽｰﾊﾟｰﾘｵｴｰｽ2ND02H",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "488",
+              "machine_name": "⑳Lﾊﾟﾁｽﾛｽｰﾊﾟｰﾘｵｴｰｽ2ND02H",
+              "games": 1544,
+              "bb": 20,
+              "rb": 19,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LﾀｸﾄｵｰﾊﾟｽM1",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "489",
+              "machine_name": "⑳LﾀｸﾄｵｰﾊﾟｽM1",
+              "games": 1391,
+              "bb": 7,
+              "rb": 9,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LﾊﾞｲｵﾊｻﾞｰﾄﾞRE:3 ZD",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "490",
+              "machine_name": "⑳LﾊﾞｲｵﾊｻﾞｰﾄﾞRE:3 ZD",
+              "games": 214,
+              "bb": 7,
+              "rb": 8,
               "diff": 0
             }
           ]
@@ -3533,63 +3595,19 @@
           "count": 2,
           "stands": [
             {
-              "rack_no": "487",
-              "machine_name": "⑳L/いざ番長/SB8",
-              "games": 1470,
-              "bb": 7,
-              "rb": 3,
-              "diff": 0
-            },
-            {
-              "rack_no": "488",
-              "machine_name": "⑳L/いざ番長/SB8",
-              "games": 303,
-              "bb": 1,
-              "rb": 0,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳L/ﾖｼﾑﾈS/SC2",
-          "count": 2,
-          "stands": [
-            {
-              "rack_no": "489",
-              "machine_name": "⑳L/ﾖｼﾑﾈS/SC2",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            },
-            {
-              "rack_no": "490",
-              "machine_name": "⑳L/ﾖｼﾑﾈS/SC2",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳L 防振り FN",
-          "count": 2,
-          "stands": [
-            {
               "rack_no": "491",
-              "machine_name": "⑳L 防振り FN",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳L/いざ番長/SB8",
+              "games": 905,
+              "bb": 2,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "492",
-              "machine_name": "⑳L 防振り FN",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳L/いざ番長/SB8",
+              "games": 2728,
+              "bb": 27,
+              "rb": 15,
               "diff": 0
             }
           ]
@@ -3601,25 +3619,25 @@
             {
               "rack_no": "493",
               "machine_name": "⑳L/ﾊﾞｼﾞﾘｽｸ絆2~天膳~/ZN",
-              "games": 2219,
-              "bb": 37,
-              "rb": 44,
+              "games": 1357,
+              "bb": 13,
+              "rb": 11,
               "diff": 0
             },
             {
               "rack_no": "494",
               "machine_name": "⑳L/ﾊﾞｼﾞﾘｽｸ絆2~天膳~/ZN",
-              "games": 3270,
-              "bb": 35,
-              "rb": 30,
+              "games": 952,
+              "bb": 12,
+              "rb": 14,
               "diff": 0
             },
             {
               "rack_no": "495",
               "machine_name": "⑳L/ﾊﾞｼﾞﾘｽｸ絆2~天膳~/ZN",
-              "games": 3758,
-              "bb": 42,
-              "rb": 48,
+              "games": 1198,
+              "bb": 11,
+              "rb": 7,
               "diff": 0
             }
           ]
@@ -3631,7 +3649,7 @@
             {
               "rack_no": "496",
               "machine_name": "⑳L ﾊﾟﾁｽﾛ北斗の拳AD XR",
-              "games": 153,
+              "games": 42,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -3639,25 +3657,25 @@
             {
               "rack_no": "497",
               "machine_name": "⑳L ﾊﾟﾁｽﾛ北斗の拳AD XR",
-              "games": 12,
-              "bb": 0,
-              "rb": 0,
+              "games": 119,
+              "bb": 8,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "498",
               "machine_name": "⑳L ﾊﾟﾁｽﾛ北斗の拳AD XR",
-              "games": 9,
-              "bb": 0,
-              "rb": 0,
+              "games": 2056,
+              "bb": 16,
+              "rb": 7,
               "diff": 0
             },
             {
               "rack_no": "499",
               "machine_name": "⑳L ﾊﾟﾁｽﾛ北斗の拳AD XR",
-              "games": 36,
-              "bb": 0,
-              "rb": 0,
+              "games": 423,
+              "bb": 2,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -3677,9 +3695,9 @@
             {
               "rack_no": "501",
               "machine_name": "⑳L炎炎ﾉ消防隊jG",
-              "games": 1782,
-              "bb": 6,
-              "rb": 4,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             },
             {
@@ -3693,23 +3711,29 @@
           ]
         },
         {
-          "machine_name": "⑳Lﾊﾞｲｵﾊｻﾞｰﾄﾞ5ZE",
-          "count": 2,
+          "machine_name": "⑳LﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞXA",
+          "count": 1,
           "stands": [
             {
               "rack_no": "503",
-              "machine_name": "⑳Lﾊﾞｲｵﾊｻﾞｰﾄﾞ5ZE",
+              "machine_name": "⑳LﾓﾝｽﾀｰﾊﾝﾀｰﾗｲｽﾞXA",
               "games": 0,
               "bb": 0,
               "rb": 0,
               "diff": 0
-            },
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LｱﾆﾏﾙｽﾛｯﾄﾄﾞｯﾁZT",
+          "count": 1,
+          "stands": [
             {
               "rack_no": "504",
-              "machine_name": "⑳Lﾊﾞｲｵﾊｻﾞｰﾄﾞ5ZE",
-              "games": 65,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳LｱﾆﾏﾙｽﾛｯﾄﾄﾞｯﾁZT",
+              "games": 908,
+              "bb": 10,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -3721,23 +3745,23 @@
             {
               "rack_no": "505",
               "machine_name": "⑳Lﾊﾟﾁｽﾛ鉄拳6YD01H",
-              "games": 2913,
-              "bb": 13,
-              "rb": 10,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳LﾊﾞｲｵﾊｻﾞｰﾄﾞRE:3 ZD",
+          "machine_name": "⑳Lﾚﾝﾀﾙ彼女bK",
           "count": 1,
           "stands": [
             {
               "rack_no": "506",
-              "machine_name": "⑳LﾊﾞｲｵﾊｻﾞｰﾄﾞRE:3 ZD",
-              "games": 767,
-              "bb": 6,
-              "rb": 10,
+              "machine_name": "⑳Lﾚﾝﾀﾙ彼女bK",
+              "games": 4332,
+              "bb": 51,
+              "rb": 6,
               "diff": 0
             }
           ]
@@ -3749,9 +3773,9 @@
             {
               "rack_no": "507",
               "machine_name": "⑳Lからくりｻｰｶｽ2jG",
-              "games": 1274,
-              "bb": 16,
-              "rb": 4,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -3763,23 +3787,23 @@
             {
               "rack_no": "508",
               "machine_name": "⑳L/ｽﾏｽﾛﾏｷﾞｱﾚｺｰﾄﾞ/RN",
-              "games": 1016,
-              "bb": 2,
-              "rb": 7,
+              "games": 1289,
+              "bb": 5,
+              "rb": 3,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳Lやじきた道中記参る!BG",
+          "machine_name": "⑳L炎炎ﾉ消防隊2",
           "count": 1,
           "stands": [
             {
               "rack_no": "509",
-              "machine_name": "⑳Lやじきた道中記参る!BG",
-              "games": 1031,
-              "bb": 2,
-              "rb": 8,
+              "machine_name": "⑳L炎炎ﾉ消防隊2",
+              "games": 1145,
+              "bb": 6,
+              "rb": 4,
               "diff": 0
             }
           ]
@@ -3791,9 +3815,9 @@
             {
               "rack_no": "510",
               "machine_name": "⑳L ｽﾏｽﾛ ﾘｺﾘｽ･ﾘｺｲﾙ KX",
-              "games": 4247,
-              "bb": 49,
-              "rb": 7,
+              "games": 965,
+              "bb": 8,
+              "rb": 3,
               "diff": 0
             }
           ]
@@ -3805,17 +3829,17 @@
             {
               "rack_no": "511",
               "machine_name": "⑳S ｴｳﾚｶｾﾌﾞﾝHIEVO XS",
-              "games": 738,
+              "games": 436,
               "bb": 2,
-              "rb": 7,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "512",
               "machine_name": "⑳S ｴｳﾚｶｾﾌﾞﾝHIEVO XS",
-              "games": 3575,
-              "bb": 21,
-              "rb": 18,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -3827,9 +3851,9 @@
             {
               "rack_no": "513",
               "machine_name": "⑳S炎炎ﾉ消防隊jS",
-              "games": 887,
-              "bb": 9,
-              "rb": 4,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -3855,17 +3879,17 @@
             {
               "rack_no": "515",
               "machine_name": "⑳S押忍!番長ZERO PC1",
-              "games": 479,
-              "bb": 2,
+              "games": 230,
+              "bb": 0,
               "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "516",
               "machine_name": "⑳S押忍!番長ZERO PC1",
-              "games": 182,
-              "bb": 0,
-              "rb": 0,
+              "games": 238,
+              "bb": 2,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -3891,7 +3915,7 @@
             {
               "rack_no": "518",
               "machine_name": "⑳L聖闘士星矢海皇覚醒ED",
-              "games": 0,
+              "games": 36,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -3905,9 +3929,9 @@
             {
               "rack_no": "519",
               "machine_name": "⑳Lﾏｼﾞｶﾙﾊﾛｳｨﾝ8FE",
-              "games": 4257,
-              "bb": 22,
-              "rb": 45,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -3919,9 +3943,9 @@
             {
               "rack_no": "520",
               "machine_name": "⑳Lﾗﾌﾞ嬢3M4",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "games": 527,
+              "bb": 4,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -3933,8 +3957,8 @@
             {
               "rack_no": "521",
               "machine_name": "⑳L押忍!番長4 A3",
-              "games": 0,
-              "bb": 0,
+              "games": 355,
+              "bb": 1,
               "rb": 0,
               "diff": 0
             }
@@ -3947,37 +3971,9 @@
             {
               "rack_no": "522",
               "machine_name": "⑳L/ｽﾏｽﾛ秘宝伝/PA7",
-              "games": 1072,
-              "bb": 12,
-              "rb": 7,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳L麻雀格闘倶楽部覚醒KM",
-          "count": 1,
-          "stands": [
-            {
-              "rack_no": "523",
-              "machine_name": "⑳L麻雀格闘倶楽部覚醒KM",
               "games": 0,
               "bb": 0,
               "rb": 0,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳Lｽﾛｯﾄ ｿﾞﾝﾋﾞﾗﾝﾄﾞｻｶﾞA1",
-          "count": 1,
-          "stands": [
-            {
-              "rack_no": "524",
-              "machine_name": "⑳Lｽﾛｯﾄ ｿﾞﾝﾋﾞﾗﾝﾄﾞｻｶﾞA1",
-              "games": 2126,
-              "bb": 12,
-              "rb": 3,
               "diff": 0
             }
           ]
@@ -3987,11 +3983,39 @@
           "count": 1,
           "stands": [
             {
-              "rack_no": "525",
+              "rack_no": "523",
               "machine_name": "⑳Lｺﾞｼﾞﾗ対ｴｳﾞｧﾝｹﾞﾘｵﾝjA",
-              "games": 2244,
-              "bb": 16,
-              "rb": 6,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳Lﾊﾞｲｵﾊｻﾞｰﾄﾞ5ZE",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "524",
+              "machine_name": "⑳Lﾊﾞｲｵﾊｻﾞｰﾄﾞ5ZE",
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳L/ﾖｼﾑﾈS/SC2",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "525",
+              "machine_name": "⑳L/ﾖｼﾑﾈS/SC2",
+              "games": 1287,
+              "bb": 3,
+              "rb": 3,
               "diff": 0
             }
           ]
@@ -4003,9 +4027,9 @@
             {
               "rack_no": "526",
               "machine_name": "⑳Lかぐや様は告らせたいjA",
-              "games": 1279,
-              "bb": 2,
-              "rb": 2,
+              "games": 117,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             },
             {
@@ -4019,23 +4043,29 @@
           ]
         },
         {
-          "machine_name": "⑳L新鬼武者3SA",
-          "count": 2,
+          "machine_name": "⑳L 防振り FN",
+          "count": 1,
           "stands": [
             {
               "rack_no": "528",
-              "machine_name": "⑳L新鬼武者3SA",
-              "games": 1414,
-              "bb": 11,
-              "rb": 0,
+              "machine_name": "⑳L 防振り FN",
+              "games": 1861,
+              "bb": 8,
+              "rb": 4,
               "diff": 0
-            },
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳L新鬼武者3SA",
+          "count": 1,
+          "stands": [
             {
               "rack_no": "529",
               "machine_name": "⑳L新鬼武者3SA",
-              "games": 907,
+              "games": 713,
               "bb": 2,
-              "rb": 0,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -4047,23 +4077,23 @@
             {
               "rack_no": "530",
               "machine_name": "⑳LGⅠ優駿倶楽部黄金KD",
-              "games": 0,
+              "games": 197,
               "bb": 0,
-              "rb": 0,
+              "rb": 1,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳L咲-Saki-頂上決戦YR",
+          "machine_name": "⑳L桃太郎電鉄定番PU",
           "count": 1,
           "stands": [
             {
               "rack_no": "531",
-              "machine_name": "⑳L咲-Saki-頂上決戦YR",
-              "games": 0,
+              "machine_name": "⑳L桃太郎電鉄定番PU",
+              "games": 867,
               "bb": 0,
-              "rb": 0,
+              "rb": 4,
               "diff": 0
             }
           ]
@@ -4075,9 +4105,9 @@
             {
               "rack_no": "532",
               "machine_name": "⑳Lﾊﾟﾁｽﾛ真･一騎当千V",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
+              "games": 920,
+              "bb": 3,
+              "rb": 2,
               "diff": 0
             }
           ]
@@ -4089,9 +4119,9 @@
             {
               "rack_no": "533",
               "machine_name": "⑳LToLOVEるﾀﾞｰｸﾈｽS8",
-              "games": 2559,
-              "bb": 17,
-              "rb": 10,
+              "games": 717,
+              "bb": 3,
+              "rb": 2,
               "diff": 0
             }
           ]
@@ -4103,20 +4133,20 @@
             {
               "rack_no": "534",
               "machine_name": "⑳LｽｰﾊﾟｰﾌﾞﾗｯｸｼﾞｬｯｸSLDC",
-              "games": 669,
-              "bb": 2,
-              "rb": 1,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳S/劇場版まどか/KK",
+          "machine_name": "⑳Lｽﾛｯﾄ ｿﾞﾝﾋﾞﾗﾝﾄﾞｻｶﾞA1",
           "count": 1,
           "stands": [
             {
               "rack_no": "535",
-              "machine_name": "⑳S/劇場版まどか/KK",
+              "machine_name": "⑳Lｽﾛｯﾄ ｿﾞﾝﾋﾞﾗﾝﾄﾞｻｶﾞA1",
               "games": 0,
               "bb": 0,
               "rb": 0,
@@ -4131,9 +4161,9 @@
             {
               "rack_no": "536",
               "machine_name": "⑳SｸﾞﾗﾝﾍﾞﾙﾑZXZ",
-              "games": 1498,
-              "bb": 70,
-              "rb": 59,
+              "games": 490,
+              "bb": 5,
+              "rb": 4,
               "diff": 0
             }
           ]
@@ -4159,25 +4189,25 @@
             {
               "rack_no": "538",
               "machine_name": "⑳Sﾊﾟﾁｽﾛ甲鉄城のｶﾊﾞﾈﾘZR",
-              "games": 373,
-              "bb": 4,
-              "rb": 3,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "539",
               "machine_name": "⑳Sﾊﾟﾁｽﾛ甲鉄城のｶﾊﾞﾈﾘZR",
-              "games": 723,
-              "bb": 3,
-              "rb": 4,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "540",
               "machine_name": "⑳Sﾊﾟﾁｽﾛ甲鉄城のｶﾊﾞﾈﾘZR",
-              "games": 255,
-              "bb": 3,
-              "rb": 2,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -4189,33 +4219,33 @@
             {
               "rack_no": "541",
               "machine_name": "⑳SﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰV III EA",
-              "games": 2854,
-              "bb": 12,
-              "rb": 6,
+              "games": 389,
+              "bb": 2,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "542",
               "machine_name": "⑳SﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰV III EA",
-              "games": 1536,
-              "bb": 4,
-              "rb": 3,
+              "games": 1735,
+              "bb": 5,
+              "rb": 4,
               "diff": 0
             },
             {
               "rack_no": "543",
               "machine_name": "⑳SﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰV III EA",
-              "games": 3169,
-              "bb": 10,
-              "rb": 11,
+              "games": 1001,
+              "bb": 3,
+              "rb": 2,
               "diff": 0
             },
             {
               "rack_no": "544",
               "machine_name": "⑳SﾊｯﾋﾟｰｼﾞｬｸﾞﾗｰV III EA",
-              "games": 2116,
-              "bb": 6,
-              "rb": 3,
+              "games": 617,
+              "bb": 1,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -4227,89 +4257,17 @@
             {
               "rack_no": "545",
               "machine_name": "⑳S/ｸﾗﾝｷｰｸﾚｽﾄ/CR",
-              "games": 982,
-              "bb": 3,
+              "games": 342,
+              "bb": 0,
               "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "546",
               "machine_name": "⑳S/ｸﾗﾝｷｰｸﾚｽﾄ/CR",
-              "games": 857,
-              "bb": 2,
-              "rb": 0,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳S ﾃﾞｨｽｸｱｯﾌﾟ2 ZF",
-          "count": 2,
-          "stands": [
-            {
-              "rack_no": "547",
-              "machine_name": "⑳S ﾃﾞｨｽｸｱｯﾌﾟ2 ZF",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            },
-            {
-              "rack_no": "548",
-              "machine_name": "⑳S ﾃﾞｨｽｸｱｯﾌﾟ2 ZF",
-              "games": 0,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳S/ｻﾝﾀﾞｰVﾗｲﾄﾆﾝｸﾞ/TH",
-          "count": 2,
-          "stands": [
-            {
-              "rack_no": "549",
-              "machine_name": "⑳S/ｻﾝﾀﾞｰVﾗｲﾄﾆﾝｸﾞ/TH",
-              "games": 1809,
-              "bb": 7,
-              "rb": 5,
-              "diff": 0
-            },
-            {
-              "rack_no": "550",
-              "machine_name": "⑳S/ｻﾝﾀﾞｰVﾗｲﾄﾆﾝｸﾞ/TH",
-              "games": 14,
-              "bb": 0,
-              "rb": 0,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳LB/ｸﾚｱの秘宝伝ﾎﾞｰﾅｽﾄﾘｶﾞｰVER.",
-          "count": 1,
-          "stands": [
-            {
-              "rack_no": "551",
-              "machine_name": "⑳LB/ｸﾚｱの秘宝伝ﾎﾞｰﾅｽﾄﾘｶﾞｰVER.",
-              "games": 782,
-              "bb": 1,
-              "rb": 2,
-              "diff": 0
-            }
-          ]
-        },
-        {
-          "machine_name": "⑳LBｴｳﾞｧﾝｹﾞﾘｵﾝsR",
-          "count": 1,
-          "stands": [
-            {
-              "rack_no": "552",
-              "machine_name": "⑳LBｴｳﾞｧﾝｹﾞﾘｵﾝsR",
-              "games": 883,
+              "games": 1334,
               "bb": 4,
-              "rb": 0,
+              "rb": 2,
               "diff": 0
             }
           ]
@@ -4319,11 +4277,47 @@
           "count": 1,
           "stands": [
             {
-              "rack_no": "553",
+              "rack_no": "547",
               "machine_name": "⑳Lﾄﾞﾙｱｰｶﾞの塔ZA",
-              "games": 83,
+              "games": 2644,
+              "bb": 12,
+              "rb": 2,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LB不二子M2",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "548",
+              "machine_name": "⑳LB不二子M2",
+              "games": 3306,
+              "bb": 18,
+              "rb": 10,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LBｴｳﾞｧﾝｹﾞﾘｵﾝsR",
+          "count": 2,
+          "stands": [
+            {
+              "rack_no": "549",
+              "machine_name": "⑳LBｴｳﾞｧﾝｹﾞﾘｵﾝsR",
+              "games": 29,
               "bb": 0,
-              "rb": 1,
+              "rb": 0,
+              "diff": 0
+            },
+            {
+              "rack_no": "552",
+              "machine_name": "⑳LBｴｳﾞｧﾝｹﾞﾘｵﾝsR",
+              "games": 357,
+              "bb": 1,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -4333,11 +4327,39 @@
           "count": 1,
           "stands": [
             {
-              "rack_no": "554",
+              "rack_no": "550",
               "machine_name": "⑳LﾈｵﾌﾟﾗﾈｯﾄSLED",
-              "games": 640,
+              "games": 416,
+              "bb": 0,
+              "rb": 1,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LB 異世界かるてっと KR",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "551",
+              "machine_name": "⑳LB 異世界かるてっと KR",
+              "games": 2313,
+              "bb": 12,
+              "rb": 13,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LB/ｸﾚｱの秘宝伝ﾎﾞｰﾅｽﾄﾘｶﾞｰVER.",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "553",
+              "machine_name": "⑳LB/ｸﾚｱの秘宝伝ﾎﾞｰﾅｽﾄﾘｶﾞｰVER.",
+              "games": 1950,
               "bb": 3,
-              "rb": 0,
+              "rb": 3,
               "diff": 0
             }
           ]
@@ -4347,11 +4369,25 @@
           "count": 1,
           "stands": [
             {
-              "rack_no": "555",
+              "rack_no": "554",
               "machine_name": "⑳LBﾏｼﾞｶﾙﾊﾛｳｨﾝGS",
-              "games": 2595,
+              "games": 1720,
               "bb": 4,
               "rb": 6,
+              "diff": 0
+            }
+          ]
+        },
+        {
+          "machine_name": "⑳LBｹﾛｯﾄ5ND05H",
+          "count": 1,
+          "stands": [
+            {
+              "rack_no": "555",
+              "machine_name": "⑳LBｹﾛｯﾄ5ND05H",
+              "games": 161,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -4363,31 +4399,31 @@
             {
               "rack_no": "556",
               "machine_name": "⑳S/新ﾊﾅﾋﾞR/HA",
-              "games": 6543,
-              "bb": 24,
-              "rb": 14,
+              "games": 1183,
+              "bb": 5,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "557",
               "machine_name": "⑳S/新ﾊﾅﾋﾞR/HA",
-              "games": 833,
-              "bb": 4,
-              "rb": 3,
+              "games": 575,
+              "bb": 2,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "558",
               "machine_name": "⑳S/新ﾊﾅﾋﾞR/HA",
-              "games": 4496,
-              "bb": 25,
-              "rb": 12,
+              "games": 2319,
+              "bb": 15,
+              "rb": 8,
               "diff": 0
             },
             {
               "rack_no": "559",
               "machine_name": "⑳S/新ﾊﾅﾋﾞR/HA",
-              "games": 205,
+              "games": 34,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -4395,17 +4431,17 @@
             {
               "rack_no": "560",
               "machine_name": "⑳S/新ﾊﾅﾋﾞR/HA",
-              "games": 174,
+              "games": 670,
               "bb": 0,
-              "rb": 0,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "561",
               "machine_name": "⑳S/新ﾊﾅﾋﾞR/HA",
-              "games": 1520,
-              "bb": 4,
-              "rb": 7,
+              "games": 1195,
+              "bb": 7,
+              "rb": 4,
               "diff": 0
             }
           ]
@@ -4417,17 +4453,17 @@
             {
               "rack_no": "562",
               "machine_name": "⑳S/ﾊﾞｰｻｽﾘｳﾞｧｲｽﾞ/HS",
-              "games": 1614,
-              "bb": 2,
-              "rb": 2,
+              "games": 0,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "563",
               "machine_name": "⑳S/ﾊﾞｰｻｽﾘｳﾞｧｲｽﾞ/HS",
-              "games": 2141,
-              "bb": 7,
-              "rb": 3,
+              "games": 1053,
+              "bb": 6,
+              "rb": 2,
               "diff": 0
             }
           ]
@@ -4439,23 +4475,23 @@
             {
               "rack_no": "564",
               "machine_name": "⑳SﾊｲﾊﾟｰﾗｯｼｭSLC8",
-              "games": 1536,
-              "bb": 2,
-              "rb": 0,
+              "games": 1303,
+              "bb": 3,
+              "rb": 5,
               "diff": 0
             }
           ]
         },
         {
-          "machine_name": "⑳S/ﾆｭｰｹﾞｯﾀｰﾏｳｽ/CG",
+          "machine_name": "⑳S/ｻﾝﾀﾞｰVﾗｲﾄﾆﾝｸﾞ/TH",
           "count": 1,
           "stands": [
             {
               "rack_no": "565",
-              "machine_name": "⑳S/ﾆｭｰｹﾞｯﾀｰﾏｳｽ/CG",
-              "games": 242,
-              "bb": 0,
-              "rb": 0,
+              "machine_name": "⑳S/ｻﾝﾀﾞｰVﾗｲﾄﾆﾝｸﾞ/TH",
+              "games": 2530,
+              "bb": 13,
+              "rb": 7,
               "diff": 0
             }
           ]
@@ -4467,9 +4503,9 @@
             {
               "rack_no": "566",
               "machine_name": "⑳SﾆｭｰﾊﾟﾙｻｰSP4SLE8",
-              "games": 2212,
-              "bb": 2,
-              "rb": 11,
+              "games": 1086,
+              "bb": 5,
+              "rb": 2,
               "diff": 0
             }
           ]
@@ -4481,33 +4517,33 @@
             {
               "rack_no": "567",
               "machine_name": "⑳Sﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 1314,
-              "bb": 4,
+              "games": 395,
+              "bb": 1,
               "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "568",
               "machine_name": "⑳Sﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 564,
-              "bb": 0,
-              "rb": 1,
+              "games": 2082,
+              "bb": 6,
+              "rb": 5,
               "diff": 0
             },
             {
               "rack_no": "569",
               "machine_name": "⑳Sﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 5092,
-              "bb": 18,
-              "rb": 13,
+              "games": 2041,
+              "bb": 11,
+              "rb": 4,
               "diff": 0
             },
             {
               "rack_no": "570",
               "machine_name": "⑳Sﾌｧﾝｷｰｼﾞｬｸﾞﾗｰ2KT",
-              "games": 2385,
-              "bb": 10,
-              "rb": 5,
+              "games": 2001,
+              "bb": 9,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -4519,49 +4555,49 @@
             {
               "rack_no": "571",
               "machine_name": "⑳Sｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3KA",
-              "games": 3323,
-              "bb": 15,
-              "rb": 5,
+              "games": 3822,
+              "bb": 16,
+              "rb": 15,
               "diff": 0
             },
             {
               "rack_no": "572",
               "machine_name": "⑳Sｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3KA",
-              "games": 1112,
-              "bb": 2,
-              "rb": 2,
+              "games": 1078,
+              "bb": 1,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "573",
               "machine_name": "⑳Sｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3KA",
-              "games": 702,
-              "bb": 1,
-              "rb": 1,
+              "games": 1118,
+              "bb": 4,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "574",
               "machine_name": "⑳Sｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3KA",
-              "games": 2056,
-              "bb": 5,
-              "rb": 11,
+              "games": 3317,
+              "bb": 21,
+              "rb": 10,
               "diff": 0
             },
             {
               "rack_no": "575",
               "machine_name": "⑳Sｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3KA",
-              "games": 2685,
-              "bb": 8,
-              "rb": 11,
+              "games": 1125,
+              "bb": 9,
+              "rb": 2,
               "diff": 0
             },
             {
               "rack_no": "576",
               "machine_name": "⑳Sｺﾞｰｺﾞｰｼﾞｬｸﾞﾗｰ3KA",
-              "games": 5735,
-              "bb": 29,
-              "rb": 24,
+              "games": 700,
+              "bb": 3,
+              "rb": 1,
               "diff": 0
             }
           ]
@@ -4573,9 +4609,9 @@
             {
               "rack_no": "577",
               "machine_name": "⑳SｼﾞｬｸﾞﾗｰｶﾞｰﾙｽﾞSS-KH",
-              "games": 935,
-              "bb": 2,
-              "rb": 1,
+              "games": 3266,
+              "bb": 19,
+              "rb": 11,
               "diff": 0
             }
           ]
@@ -4587,145 +4623,145 @@
             {
               "rack_no": "578",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 375,
-              "bb": 3,
+              "games": 452,
+              "bb": 0,
               "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "579",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 2311,
-              "bb": 9,
-              "rb": 6,
+              "games": 1696,
+              "bb": 5,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "580",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 1725,
-              "bb": 8,
-              "rb": 5,
+              "games": 1883,
+              "bb": 7,
+              "rb": 7,
               "diff": 0
             },
             {
               "rack_no": "581",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 1924,
-              "bb": 6,
-              "rb": 5,
+              "games": 358,
+              "bb": 1,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "582",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 1043,
-              "bb": 3,
+              "games": 646,
+              "bb": 1,
               "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "583",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 2465,
-              "bb": 11,
-              "rb": 7,
+              "games": 855,
+              "bb": 1,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "584",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 617,
-              "bb": 1,
-              "rb": 2,
+              "games": 422,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "585",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 2794,
-              "bb": 8,
-              "rb": 8,
+              "games": 2296,
+              "bb": 10,
+              "rb": 5,
               "diff": 0
             },
             {
               "rack_no": "586",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 4040,
-              "bb": 17,
-              "rb": 11,
+              "games": 4317,
+              "bb": 26,
+              "rb": 12,
               "diff": 0
             },
             {
               "rack_no": "587",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 428,
-              "bb": 1,
-              "rb": 0,
+              "games": 397,
+              "bb": 0,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "588",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 2835,
-              "bb": 11,
-              "rb": 8,
+              "games": 749,
+              "bb": 6,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "589",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 527,
-              "bb": 0,
-              "rb": 2,
+              "games": 313,
+              "bb": 1,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "590",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 1584,
-              "bb": 5,
-              "rb": 3,
+              "games": 402,
+              "bb": 0,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "591",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 5748,
-              "bb": 25,
-              "rb": 19,
+              "games": 1420,
+              "bb": 5,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "592",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 321,
-              "bb": 1,
+              "games": 201,
+              "bb": 0,
               "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "593",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 3463,
-              "bb": 16,
-              "rb": 8,
+              "games": 626,
+              "bb": 3,
+              "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "594",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 408,
-              "bb": 1,
+              "games": 347,
+              "bb": 2,
               "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "595",
               "machine_name": "⑳SｱｲﾑｼﾞｬｸﾞﾗｰEX-TP",
-              "games": 3153,
-              "bb": 12,
-              "rb": 5,
+              "games": 696,
+              "bb": 2,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -4737,41 +4773,41 @@
             {
               "rack_no": "596",
               "machine_name": "⑳SﾏｲｼﾞｬｸﾞﾗｰⅤKD",
-              "games": 5147,
-              "bb": 20,
-              "rb": 14,
+              "games": 1075,
+              "bb": 1,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "597",
               "machine_name": "⑳SﾏｲｼﾞｬｸﾞﾗｰⅤKD",
-              "games": 1113,
-              "bb": 3,
-              "rb": 1,
+              "games": 7740,
+              "bb": 36,
+              "rb": 27,
               "diff": 0
             },
             {
               "rack_no": "598",
               "machine_name": "⑳SﾏｲｼﾞｬｸﾞﾗｰⅤKD",
-              "games": 6463,
-              "bb": 30,
-              "rb": 14,
+              "games": 2598,
+              "bb": 10,
+              "rb": 6,
               "diff": 0
             },
             {
               "rack_no": "599",
               "machine_name": "⑳SﾏｲｼﾞｬｸﾞﾗｰⅤKD",
-              "games": 3950,
-              "bb": 14,
-              "rb": 9,
+              "games": 4424,
+              "bb": 12,
+              "rb": 16,
               "diff": 0
             },
             {
               "rack_no": "600",
               "machine_name": "⑳SﾏｲｼﾞｬｸﾞﾗｰⅤKD",
-              "games": 2237,
-              "bb": 2,
-              "rb": 6,
+              "games": 5697,
+              "bb": 23,
+              "rb": 12,
               "diff": 0
             }
           ]
@@ -4783,32 +4819,32 @@
             {
               "rack_no": "616",
               "machine_name": "⑳Sﾊﾅﾊﾅﾎｳｵｳ~天翔~LX",
-              "games": 1151,
-              "bb": 3,
+              "games": 168,
+              "bb": 0,
               "rb": 1,
               "diff": 0
             },
             {
               "rack_no": "617",
               "machine_name": "⑳Sﾊﾅﾊﾅﾎｳｵｳ~天翔~LX",
-              "games": 2395,
-              "bb": 13,
-              "rb": 6,
+              "games": 244,
+              "bb": 1,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "618",
               "machine_name": "⑳Sﾊﾅﾊﾅﾎｳｵｳ~天翔~LX",
-              "games": 2569,
-              "bb": 12,
-              "rb": 5,
+              "games": 947,
+              "bb": 3,
+              "rb": 3,
               "diff": 0
             },
             {
               "rack_no": "619",
               "machine_name": "⑳Sﾊﾅﾊﾅﾎｳｵｳ~天翔~LX",
-              "games": 1265,
-              "bb": 9,
+              "games": 325,
+              "bb": 0,
               "rb": 1,
               "diff": 0
             }
@@ -4821,7 +4857,7 @@
             {
               "rack_no": "620",
               "machine_name": "⑳Lﾁﾊﾞﾘﾖ2ZB",
-              "games": 0,
+              "games": 21,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -4829,7 +4865,7 @@
             {
               "rack_no": "621",
               "machine_name": "⑳Lﾁﾊﾞﾘﾖ2ZB",
-              "games": 27,
+              "games": 44,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -4837,15 +4873,15 @@
             {
               "rack_no": "622",
               "machine_name": "⑳Lﾁﾊﾞﾘﾖ2ZB",
-              "games": 0,
-              "bb": 0,
+              "games": 179,
+              "bb": 1,
               "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "623",
               "machine_name": "⑳Lﾁﾊﾞﾘﾖ2ZB",
-              "games": 40,
+              "games": 145,
               "bb": 0,
               "rb": 0,
               "diff": 0
@@ -4859,9 +4895,9 @@
             {
               "rack_no": "624",
               "machine_name": "⑳L/ｵｷﾄﾞｷﾃﾞｭｵ2/FR",
-              "games": 1160,
-              "bb": 5,
-              "rb": 5,
+              "games": 75,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             }
           ]
@@ -4873,32 +4909,32 @@
             {
               "rack_no": "625",
               "machine_name": "⑳S/沖ﾄﾞｷ!GOLD/GS",
-              "games": 1874,
-              "bb": 7,
-              "rb": 3,
+              "games": 4708,
+              "bb": 17,
+              "rb": 6,
               "diff": 0
             },
             {
               "rack_no": "626",
               "machine_name": "⑳S/沖ﾄﾞｷ!GOLD/GS",
-              "games": 3389,
-              "bb": 17,
-              "rb": 14,
+              "games": 3667,
+              "bb": 15,
+              "rb": 5,
               "diff": 0
             },
             {
               "rack_no": "627",
               "machine_name": "⑳S/沖ﾄﾞｷ!GOLD/GS",
-              "games": 353,
-              "bb": 0,
-              "rb": 0,
+              "games": 2003,
+              "bb": 7,
+              "rb": 2,
               "diff": 0
             },
             {
               "rack_no": "628",
               "machine_name": "⑳S/沖ﾄﾞｷ!GOLD/GS",
-              "games": 336,
-              "bb": 1,
+              "games": 188,
+              "bb": 8,
               "rb": 3,
               "diff": 0
             }
@@ -4911,24 +4947,24 @@
             {
               "rack_no": "629",
               "machine_name": "⑳S/沖ﾄﾞｷ!DUO/DH",
-              "games": 1081,
-              "bb": 3,
-              "rb": 3,
+              "games": 242,
+              "bb": 0,
+              "rb": 0,
               "diff": 0
             },
             {
               "rack_no": "630",
               "machine_name": "⑳S/沖ﾄﾞｷ!DUO/DH",
-              "games": 140,
+              "games": 867,
               "bb": 3,
-              "rb": 0,
+              "rb": 3,
               "diff": 0
             }
           ]
         }
       ],
-      "fetched_at": "2026-10-12T15:04:37.437Z",
-      "data_date": "2026-10-12"
+      "fetched_at": "2026-12-15T15:08:30.304Z",
+      "data_date": "2026-12-15"
     },
     "vegas_narusawa": {
       "name": "ベガスベガス成沢店",
