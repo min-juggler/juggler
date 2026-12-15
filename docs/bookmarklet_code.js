@@ -84,6 +84,64 @@ async function __finish(pushPromise){
   try{ await pushPromise; }catch(e){}
 }
 
+// ===== 同一オリジンの店は、この1回でまとめて回す =====
+// 【2026-12-16】このループは必ず「本体(このファイル)」側に置くこと。
+// 本体は実行のたびGitHubから取り直されるので、ブックマークやiOSショートカットを
+// 貼り直さなくても最新の挙動になる。
+// 一度これをローダー側(=ブックマークに焼き付く方)に書いて失敗した:
+// ページがキャッシュされていて古いローダーがドラッグされ、1店しか回らないまま
+// 「2店取れているはず」と誤認した。店の増減は必ずここに書くこと。
+//
+// 鍵(AES)もhall_idも「開いているページのDOM」ではなく fetch したページの
+// data-page から読んでいる(下のSTEP2)ので、どの店のページに立っていても
+// 同じオリジンの別店を取れる。オリジンをまたぐのはCORSで不可能。
+var __SITES=[
+  {host:'island.pt.teramoba2.com',     stores:[{sid:'yonezawa'},{sid:'kaminoyama'}]},
+  {host:'vegasmobile.pt.teramoba2.com',stores:[{sid:'vegas_yonezawa'}]},
+  {host:'dynam-data.jp',               stores:[{code:'a725254'},{code:'a736724'}]},
+];
+var __site=__SITES.filter(function(s){return location.hostname.indexOf(s.host)>=0;})[0];
+// 呼び出し側が1店だけ指定してきたらそれに従う(新しいローダーとの二重ループ防止)
+var __only=(window.__JUG_SID__||window.__JUG_STORE__)
+  ? [{sid:window.__JUG_SID__||null,code:window.__JUG_STORE__||null}] : null;
+var __list=__only||(__site?__site.stores.slice():[{}]);
+// 今いるページの店を先頭に。そこは確実に認証を通っているので切り分けやすい。
+__list.sort(function(a,b){
+  var k=function(x){
+    var v=x.code||x.sid||'';
+    if(v==='vegas_yonezawa')v='hl-105';
+    return (v&&location.href.indexOf(v)>=0)?0:1;
+  };
+  return k(a)-k(b);
+});
+
+// 何店目を回しているかを画面に出す。
+// 【2026-12-16】これが無くて事故った: 2店回っているつもりが1店しか回っておらず、
+// 画面(右上のバー)は最後の1店ぶんしか残らないので気づけなかった。
+// 右上のバーとは別の場所(左下)に、店の進み具合だけを出す。
+var __multi=null;
+if(__list.length>1){
+  __multi=document.getElementById('jug-multi');
+  if(!__multi){
+    __multi=document.createElement('div');
+    __multi.id='jug-multi';
+    __multi.style='position:fixed;left:10px;bottom:10px;background:#1d3557;color:#fff;padding:10px 16px;border-radius:8px;z-index:99999;font-size:13px;font-family:sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.35);max-width:85vw';
+    document.body.appendChild(__multi);
+  }
+}
+var __names={yonezawa:'アイランド米沢',kaminoyama:'1円劇場上山',vegas_yonezawa:'ベガス米沢',
+             a725254:'ダイナム米沢',a736724:'ダイナム天童'};
+
+for(var __i=0;__i<__list.length;__i++){
+  window.__JUG_SID__   = __list[__i].sid  || null;
+  window.__JUG_STORE__ = __list[__i].code || null;
+  if(__multi){
+    var __key=__list[__i].sid||__list[__i].code||'';
+    __multi.textContent='店 '+(__i+1)+'/'+__list.length+'  '+(__names[__key]||__key)
+      +(__OFF?'  ('+(-__OFF)+'日前)':'  (本日)');
+  }
+  await (async function(){
+
 // ===== ダイナム系（dynam-data.jp）専用処理 =====
 // CGI体系は /h/<コード>/cgi-bin/nc-m03-001.php 等。
 // ※ 個別台のBIG/REGはapikeyが使い捨てトークンのため取得不可。
@@ -847,4 +905,15 @@ try{
   await __finish(push(result));
 }catch(e){bar.style.background='#888';bar.textContent='❌ '+e.message;}
 setTimeout(()=>bar.remove(),10000);
+
+  })();   // ← 1店ぶんの処理ここまで
+  if(__i<__list.length-1)await new Promise(function(z){setTimeout(z,400);});
+}
+if(__multi){
+  __multi.style.background='#2d6a4f';
+  __multi.textContent='✅ '+__list.length+'店ぶん完了'+(__OFF?'  ('+(-__OFF)+'日前)':'  (本日)');
+  setTimeout(function(){var m=document.getElementById('jug-multi');if(m)m.remove();},15000);
+}
+// 次の実行に持ち越さない。残すと「1店だけ指定された」と誤判定してループしなくなる。
+window.__JUG_SID__=null;window.__JUG_STORE__=null;
 })();
