@@ -2223,9 +2223,29 @@ try{
 // 1クリックで直近FETCH_DAYS日分を取得。既存日は上書きなので重複しない＝穴埋め用。
 // 各サイトがD0〜D6の7日分を持っているので、週1回まわせば取りこぼしが出ない。
 const FETCH_DAYS = 7;
+
+// 【2026-12-15】同じサイトに複数店があるなら、1回の実行で全部回す。
+// 鍵もhall_idも「開いているページのDOM」ではなく fetch したページから読んでいるので
+// （bookmarklet_code.js の STEP2）、どの店のページに立っていても同サイトの他店を取れる。
+//
+// サイトをまたぐ自動化はできない。ブラウザが別オリジンのページを読ませないため(CORS)。
+// つまり「認証はサイトごとに1回、そこから先は全部自動」が到達できる上限。
+// 5店 → 3サイト = 押すのは3回。
+const COLLECT_GROUPS = [
+  { match: 'island.pt.teramoba2.com', stores: [
+      { sid: 'yonezawa',       urlKey: '/yonezawa',   name: 'アイランド米沢店' },
+      { sid: 'kaminoyama',     urlKey: '/kaminoyama', name: '1円劇場上山店' } ] },
+  { match: 'vegasmobile.pt.teramoba2.com', stores: [
+      { sid: 'vegas_yonezawa', urlKey: 'hl-105',      name: 'ベガスベガス米沢店' } ] },
+  { match: 'dynam-data.jp', stores: [
+      { code: 'a725254',       urlKey: 'a725254',     name: 'ダイナム米沢店' },
+      { code: 'a736724',       urlKey: 'a736724',     name: 'ダイナム天童店' } ] },
+];
+
 function buildInline3DayBookmarklet(token, repo, days = FETCH_DAYS) {
   return `(async function(){
 var T='${token}',R='${repo}';
+var GROUPS=${JSON.stringify(COLLECT_GROUPS)};
 try{
   // 【2026-10-14】raw.githubusercontent.com はエッジキャッシュが数分残り、
   // ?_=Date.now() を付けても古いコードを返すことがある。実際MGM追加の2分後に実行して
@@ -2236,11 +2256,45 @@ try{
   if(!r.ok)r=await fetch('https://raw.githubusercontent.com/'+R+'/main/docs/bookmarklet_code.js?_='+Date.now(),{cache:'no-store'});
   if(!r.ok){alert('コード取得失敗 '+r.status);return;}
   var code=(await r.text()).replace(/__TOKEN__/g,T).replace(/__REPO__/g,R);
-  for(var o=0;o>-${days};o--){
-    window.__JUG_DAYOFF__=o;
-    try{ await eval(code); }catch(e){ console.log('day',o,e); }
-    if(o>-${days}+1)await new Promise(r=>setTimeout(r,2500)); // 連続PUTのsha競合回避
+
+  // このサイトにある店を全部拾う。未知のサイトなら従来どおり「このページの店だけ」。
+  var grp=GROUPS.filter(function(g){return location.hostname.indexOf(g.match)>=0;})[0];
+  var stores=grp?grp.stores.slice():[{name:''}];
+  // いま開いている店を先頭に回す。その店は確実に認証を通っているので、
+  // 失敗するとしても「他店は未認証だった」と切り分けやすい。
+  var here=location.href;
+  stores.sort(function(a,b){
+    return ((a.urlKey&&here.indexOf(a.urlKey)>=0)?0:1)-((b.urlKey&&here.indexOf(b.urlKey)>=0)?0:1);
+  });
+
+  // 全体の進捗バー（各店の詳細バーは bookmarklet_code.js 側が右上に出す）
+  var ov=document.createElement('div');
+  ov.style='position:fixed;left:10px;bottom:10px;background:#1d3557;color:#fff;padding:10px 16px;border-radius:8px;z-index:99999;font-size:13px;font-family:sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.35);max-width:85vw';
+  document.body.appendChild(ov);
+
+  var done=[],failed=[];
+  for(var s=0;s<stores.length;s++){
+    var st=stores[s];
+    window.__JUG_SID__   = st.sid  || null;
+    window.__JUG_STORE__ = st.code || null;
+    var label=st.name||'この店';
+    var hadError=false;
+    for(var o=0;o>-${days};o--){
+      ov.textContent='['+(s+1)+'/'+stores.length+'] '+label+'  '+(1-o)+'/${days}日目';
+      window.__JUG_DAYOFF__=o;
+      try{ await eval(code); }catch(e){ hadError=true; console.log(label,'day',o,e); }
+      // ghUpdateが409を4回まで読み直して再試行するので、長い待ちは要らない。
+      // 以前の2.5秒は7日×店数ぶん積み上がって数十秒の無駄になっていた。
+      await new Promise(function(z){setTimeout(z,400);});
+    }
+    (hadError?failed:done).push(label);
   }
+  window.__JUG_SID__=null;window.__JUG_STORE__=null;window.__JUG_DAYOFF__=0;
+
+  ov.style.background=failed.length?'#b35':'#2d6a4f';
+  ov.textContent=(failed.length?'⚠️ ':'✅ ')+'完了: '+(done.join(' / ')||'なし')
+    +(failed.length?'  ／ 失敗: '+failed.join(' / ')+'（認証が切れている可能性）':'');
+  setTimeout(function(){ov.remove();},20000);
 }catch(e){alert('ローダーエラー: '+e.message);}
 })();`;
 }

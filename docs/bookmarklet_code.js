@@ -93,7 +93,9 @@ async function __finish(pushPromise){
 if(location.href.includes('dynam-data.jp')){
   var dm=location.href.match(/\/h\/([a-z0-9]+)\//);
   if(!dm){alert('店舗のページで実行してください');return;}
-  var storeCode=dm[1];
+  // 【2026-12-15】天童と米沢は同じ www.dynam-data.jp。ローダーが
+  // window.__JUG_STORE__ を差し替えて1回の実行で両店とも回す。
+  var storeCode=(typeof window!=='undefined'&&window.__JUG_STORE__)||dm[1];
   var DSTORES={'a725254':{sid:'dynam_yonezawa',name:'ダイナム米沢店'},'a736724':{sid:'dynam_tendo',name:'ダイナム天童店'}};
   // 【2026-10-14】未知のホールコードで勝手にIDを作らないこと。
   // 以前 dynam_a736724 という重複IDができ、今回も古いコードが動いた結果
@@ -118,6 +120,9 @@ if(location.href.includes('dynam-data.jp')){
     var r1=await fetch('/h/'+storeCode+'/cgi-bin/nc-m03-001.php?cd_ps=2&dt='+dToday,{credentials:'include'});
     if(!r1.ok)throw new Error('機種一覧失敗 '+r1.status);
     var d1=await r1.json();
+    // 【2026-12-15】captchaが未通過だと200で{"redirect_captcha":"..."}が返る。
+    // そのまま進むと「ジャグラーなし」という的外れなエラーになるので、ここで見分ける。
+    if(d1&&d1.redirect_captcha)throw new Error('この店は認証がまだです。'+dsname+'のページを開いて認証を通してから、もう一度実行してください');
     var ki=d1.Ki||[];
     // ジャグラー系のみ絞り込み
     var jugglers=ki.filter(function(k){var mn=k.nmk_kisyu||'';return mn.includes('ジャグラー')||mn.includes('ＪａｇＧｌａＲ');});
@@ -284,7 +289,12 @@ if(location.href.includes('p-town.dmm.com')){
   return;
 }
 
-var sid=(location.href.includes('vegasmobile')&&location.href.includes('hl-105'))?'vegas_yonezawa':location.href.includes('yonezawa')?'yonezawa':location.href.includes('kaminoyama')?'kaminoyama':null;
+// 【2026-12-15】同一オリジンなら、どの店のページに立っていても別の店を取れる。
+// 鍵もhall_idも「いま開いているページのDOM」ではなく fetch してきたページの
+// data-page から読んでいるため（下の STEP2 を参照）。ローダーが
+// window.__JUG_SID__ を順に差し替えて、1回の実行で同サイトの全店を回す。
+var sid=(typeof window!=='undefined'&&window.__JUG_SID__)||
+  ((location.href.includes('vegasmobile')&&location.href.includes('hl-105'))?'vegas_yonezawa':location.href.includes('yonezawa')?'yonezawa':location.href.includes('kaminoyama')?'kaminoyama':null);
 if(!sid){alert('この店舗サイトには対応していません。\n対応: アイランド米沢/上山/ベガス米沢(テラモバ)、ダイナム米沢/天童(dynam-data.jp)、ベガス成沢(pscube.jp)\n現在のURL: '+location.hostname);return;}
 var sname={yonezawa:'アイランド米沢店',kaminoyama:'1円劇場上山店',vegas_yonezawa:'ベガスベガス米沢店'}[sid];
 // hall_idはページのpropsから自動検出される（下記propsHid）。ここは検出失敗時のフォールバック値。
@@ -558,9 +568,21 @@ try{
   ];
   seeds.forEach(function(s){if(!machineNames.includes(s))machineNames.push(s);});
 
+  // 【2026-12-15】鍵・IV・hall_idは店ごとに固定で、日付が変わっても同じ。
+  // 以前は7日分ループの1日ごとに最大16機種ぶん探し直していて、その往復と
+  // 下の2秒表示だけで1店あたり数十秒を捨てていた。店単位でキャッシュする。
+  if(typeof window!=='undefined'&&!window.__JUG_KEYCACHE__)window.__JUG_KEYCACHE__={};
+  var keyCache=(typeof window!=='undefined')?window.__JUG_KEYCACHE__:{};
+  var cacheKey=location.hostname+'/'+pathSeg+'/'+urlKindCode;
+  var cached=keyCache[cacheKey];
+
   var tryForKey=machineNames.slice();
-  bar.textContent='鍵取得中... ('+tryForKey.length+'機種試行)';
   var dbgStep2={ok:0,nodp:0,nokey:0,lastUrl:'',lastKeys:''};
+  if(cached){
+    encKey=cached.key;encIv=cached.iv;if(cached.hid)hid=cached.hid;
+    bar.textContent='鍵は取得済み ('+sname+')';
+  } else {
+  bar.textContent='鍵取得中... ('+tryForKey.length+'機種試行)';
   for(var si=0;si<tryForKey.length;si++){
     try{
       var slUrl2='/'+pathSeg+'/standlist_slot?kind_code='+urlKindCode+'&machine_name='+encodeURIComponent(tryForKey[si]);
@@ -582,9 +604,12 @@ try{
       }
     }catch(e){}
   }
-
+  // 次の日付・次の店の実行で使い回す
+  if(encKey)keyCache[cacheKey]={key:encKey,iv:encIv,hid:hid};
   bar.textContent='key='+(encKey?encKey.slice(0,12)+'...':'none')+' hid='+hid+' 試行:'+tryForKey.length;
   await new Promise(r=>setTimeout(r,2000));
+  }
+
   if(!encKey){
     bar.textContent='❌ AES鍵取得失敗 ok='+dbgStep2.ok+' nodp='+dbgStep2.nodp+' nokey='+dbgStep2.nokey;
     setTimeout(()=>{bar.textContent='🔍 最後の200URL機種:'+dbgStep2.lastUrl+' sp.data.keys='+dbgStep2.lastKeys;},4000);
@@ -627,7 +652,10 @@ try{
   }
   // performanceエントリに実際のURLがあれば先頭に追加
   var mlPerfEntry=performance.getEntriesByType('resource').map(function(e){return e.name;}).find(function(u){return u.includes('machine_list');});
-  if(mlPerfEntry){try{var mlU=new URL(mlPerfEntry);var bp=new URLSearchParams(mlU.search);bp.set('machine_name','__MN__');bp.set('target_date','__DATE__');mlUrlBases.unshift(mlU.pathname+'?'+bp.toString());}catch(e){}}
+  // 【2026-12-15】performanceエントリは「いま開いているページ」が投げたURL＝そのページの
+  // hall_idが入っている。同一サイトの別店を回しているときにそのまま使うと、
+  // 2店目に1店目のデータを入れてしまう。hall_idは必ず解決済みのhidで上書きすること。
+  if(mlPerfEntry){try{var mlU=new URL(mlPerfEntry);var bp=new URLSearchParams(mlU.search);bp.set('hall_id',hid);bp.set('machine_name','__MN__');bp.set('target_date','__DATE__');mlUrlBases.unshift(mlU.pathname+'?'+bp.toString());}catch(e){}}
 
   // standlistページから直接台データを取る関数
   async function fetchStandsFromPage(mn){

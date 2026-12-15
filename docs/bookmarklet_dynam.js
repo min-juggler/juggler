@@ -8,7 +8,9 @@ var __OFF=(typeof window!=='undefined'&&typeof window.__JUG_DAYOFF__==='number')
 //   突破できず3ヶ月で一度も取得に成功しなかったため、2026-08-25に対応を打ち切った。
 var m=location.href.match(/\/h\/([a-z0-9]+)\//);
 if(!m){alert('店舗のページで実行してください');return;}
-var storeCode=m[1]; // 例: a725254
+// 【2026-12-15】天童と米沢は同じ www.dynam-data.jp。呼び出し側が
+// window.__JUG_STORE__ を差し替えて、1回の実行で両店とも回す。
+var storeCode=(typeof window!=='undefined'&&window.__JUG_STORE__)||m[1]; // 例: a725254
 
 var STORES={'a725254':{sid:'dynam_yonezawa',name:'ダイナム米沢店'},'a736724':{sid:'dynam_tendo',name:'ダイナム天童店'}};
 // 未知のコードで勝手にIDを作ると、重複店舗が履歴に紛れ込む(過去に dynam_a736724 で発生)。
@@ -78,6 +80,9 @@ try{
   var r1=await fetch('/h/'+storeCode+'/cgi-bin/nc-m03-001.php?cd_ps=2&dt='+today,{credentials:'include'});
   if(!r1.ok)throw new Error('機種一覧失敗 '+r1.status);
   var d1=await r1.json();
+  // 【2026-12-15】captcha未通過だと200で{"redirect_captcha":"..."}が返る。
+  // そのまま進むと「ジャグラーなし」という的外れなエラーになるので、ここで見分ける。
+  if(d1&&d1.redirect_captcha)throw new Error(sname+'は認証がまだです。この店のページを一度開いて認証を通してください');
   var ki=d1.Ki||[];
 
   // ジャグラー系のみ絞り込み
