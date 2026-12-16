@@ -28,29 +28,87 @@ function hw2fw(s) {
 
 // ===== ジャグラー設定値テーブル =====
 const JUGGLER_SETTINGS = {
-  "default": {
-    1: { bb: 287.4, rb: 442.5, combined: 176.0 },
-    2: { bb: 282.5, rb: 393.9, combined: 163.8 },
-    3: { bb: 273.1, rb: 331.8, combined: 149.3 },
-    4: { bb: 264.3, rb: 287.4, combined: 138.2 },
-    5: { bb: 252.2, rb: 252.2, combined: 126.1 },
-    6: { bb: 240.9, rb: 240.9, combined: 120.5 },
+  // 【2026-12-16 全面差し替え】
+  // それまでの3つの表(default/アイム/ミスター)は、どれも実機より悪い数字が入っていた。
+  //      default   設定1合算 1/176.0 … 実際のマイジャグラーⅤは 1/163.8
+  //      ミスター   設定1合算 1/190.2 … 実際は 1/156.4
+  //      アイム     設定1合算 1/181.9 … 実際は 1/168.5
+  // 設定1の基準が実際より辛いと、普通に回っている設定1の台が「設定3〜4相当」に見える。
+  // 成沢のミスターが店平均2.69なのに3.77と出ていたのはこれが原因。
+  // さらにゴーゴー等5機種は表自体が無く default(マイジャグ)で判定していた。
+  // 数値は nana-press / pachiseven / P-Town / P-WORLD の一致する掲載値。
+  // 各サイトとも独自調査値を含むため、メーカー公表値ではない。
+  "default": {   // マイジャグラーⅤ / Ⅵ
+    1: { bb: 273.1, rb: 409.6, combined: 163.8 },
+    2: { bb: 270.8, rb: 385.5, combined: 159.1 },
+    3: { bb: 266.4, rb: 336.1, combined: 148.6 },
+    4: { bb: 254.0, rb: 290.0, combined: 135.4 },
+    5: { bb: 240.1, rb: 268.6, combined: 126.8 },
+    6: { bb: 229.1, rb: 229.1, combined: 114.6 },
   },
-  "ネオアイムジャグラーEX": {
-    1: { bb: 297.9, rb: 455.1, combined: 181.9 },
-    2: { bb: 289.5, rb: 399.6, combined: 168.2 },
-    3: { bb: 278.3, rb: 341.3, combined: 153.2 },
-    4: { bb: 268.0, rb: 292.6, combined: 140.8 },
-    5: { bb: 255.0, rb: 255.0, combined: 127.5 },
-    6: { bb: 242.0, rb: 242.0, combined: 121.0 },
+  "ネオアイムジャグラー": {
+    1: { bb: 273.1, rb: 439.8, combined: 168.5 },
+    2: { bb: 269.7, rb: 399.6, combined: 161.0 },
+    3: { bb: 269.7, rb: 331.0, combined: 148.6 },
+    4: { bb: 259.0, rb: 315.1, combined: 142.2 },
+    5: { bb: 259.0, rb: 255.0, combined: 128.5 },
+    6: { bb: 255.0, rb: 255.0, combined: 127.5 },
+  },
+  "アイムジャグラー": {   // ネオでない従来のアイム。確率は同じと各サイト。
+    1: { bb: 273.1, rb: 439.8, combined: 168.5 },
+    2: { bb: 269.7, rb: 399.6, combined: 161.0 },
+    3: { bb: 269.7, rb: 331.0, combined: 148.6 },
+    4: { bb: 259.0, rb: 315.1, combined: 142.2 },
+    5: { bb: 259.0, rb: 255.0, combined: 128.5 },
+    6: { bb: 255.0, rb: 255.0, combined: 127.5 },
   },
   "ミスタージャグラー": {
-    1: { bb: 300.7, rb: 491.3, combined: 190.2 },
-    2: { bb: 291.0, rb: 409.6, combined: 170.7 },
-    3: { bb: 279.7, rb: 357.0, combined: 158.0 },
-    4: { bb: 268.4, rb: 306.3, combined: 143.5 },
-    5: { bb: 256.0, rb: 256.0, combined: 128.0 },
-    6: { bb: 240.1, rb: 240.1, combined: 120.1 },
+    1: { bb: 268.6, rb: 374.5, combined: 156.4 },
+    2: { bb: 267.5, rb: 354.2, combined: 152.4 },
+    3: { bb: 260.1, rb: 331.0, combined: 145.6 },
+    4: { bb: 249.2, rb: 291.3, combined: 134.3 },
+    5: { bb: 240.9, rb: 257.0, combined: 124.4 },
+    6: { bb: 237.4, rb: 237.4, combined: 118.7 },
+  },
+  "ゴーゴージャグラー3": {
+    1: { bb: 259.0, rb: 354.2, combined: 149.6 },
+    2: { bb: 258.0, rb: 332.7, combined: 145.3 },
+    3: { bb: 257.0, rb: 306.2, combined: 139.7 },
+    4: { bb: 254.0, rb: 268.6, combined: 130.5 },
+    5: { bb: 247.3, rb: 247.3, combined: 123.7 },
+    6: { bb: 234.9, rb: 234.9, combined: 117.4 },
+  },
+  "ファンキージャグラー2": {
+    1: { bb: 266.4, rb: 439.8, combined: 165.9 },
+    2: { bb: 259.0, rb: 407.1, combined: 158.3 },
+    3: { bb: 256.0, rb: 366.1, combined: 150.7 },
+    4: { bb: 249.2, rb: 322.8, combined: 140.6 },
+    5: { bb: 240.1, rb: 299.3, combined: 133.2 },
+    6: { bb: 219.9, rb: 262.1, combined: 119.6 },
+  },
+  "ウルトラミラクルジャグラー": {
+    1: { bb: 267.5, rb: 425.6, combined: 164.3 },
+    2: { bb: 261.1, rb: 402.1, combined: 158.3 },
+    3: { bb: 256.0, rb: 350.5, combined: 147.9 },
+    4: { bb: 242.7, rb: 322.8, combined: 138.6 },
+    5: { bb: 233.2, rb: 297.9, combined: 130.8 },
+    6: { bb: 216.3, rb: 277.7, combined: 121.6 },
+  },
+  "ハッピージャグラー": {
+    1: { bb: 273.1, rb: 397.2, combined: 161.8 },
+    2: { bb: 270.8, rb: 362.1, combined: 154.9 },
+    3: { bb: 263.2, rb: 332.7, combined: 146.9 },
+    4: { bb: 254.0, rb: 300.6, combined: 137.7 },
+    5: { bb: 239.2, rb: 273.1, combined: 127.5 },
+    6: { bb: 226.0, rb: 256.0, combined: 120.0 },
+  },
+  "ジャグラーガールズ": {
+    1: { bb: 273.1, rb: 381.0, combined: 159.1 },
+    2: { bb: 270.8, rb: 350.5, combined: 152.8 },
+    3: { bb: 260.1, rb: 316.6, combined: 142.8 },
+    4: { bb: 250.1, rb: 281.3, combined: 132.4 },
+    5: { bb: 243.6, rb: 270.8, combined: 128.3 },
+    6: { bb: 226.0, rb: 252.1, combined: 119.2 },
   },
 };
 
@@ -211,44 +269,59 @@ function saveGithubToken(token) {
 
 // ===== 設定推測ロジック =====
 function getMachineSettings(machineName) {
+  // 店のデータは「Ｓゴーゴージャグラー３ＫＡ」のように全角数字が混じる。
+  // NFKCで半角に寄せてから照合しないと、ゴーゴー3やファンキー2が表に当たらず
+  // default(マイジャグラー)で判定されてしまう。
+  const n = (machineName || '').normalize('NFKC');
   for (const key of Object.keys(JUGGLER_SETTINGS)) {
-    if (key !== 'default' && machineName.includes(key)) return JUGGLER_SETTINGS[key];
+    if (key !== 'default' && n.includes(key.normalize('NFKC'))) return JUGGLER_SETTINGS[key];
   }
   return JUGGLER_SETTINGS.default;
 }
 
 // 各設定の「当てはまり度」(0〜1)を両側ガウスで算出。設定値に近いほど高い。
 // 合成確率を主軸(0.45)、REG重視(0.35)、BIG軽め(0.20)。ジャグラーの設定差の出方に合わせた重み。
+// 【2026-12-16 全面改訂】手調整のガウスをやめ、そのままポアソンで計算する。
+//
+// 以前は「1/xの相対誤差が k=0.14*sqrt(2500/G)」という手で決めた幅を使っていた。
+// 実測すると、この k は本当のばらつきの 1/1.7〜1/2.6 しかなかった:
+//      G=2000 … モデル0.157 / 本当は0.407 (2.6倍狭い)
+//      G=5000 … モデル0.120 / 本当は0.258 (2.1倍狭い)
+// 幅が狭すぎると、ブレで良く見えているだけの台が「設定6で確定」に見える。
+// 12/16にアイランドで合算1/122・RB1/230の台を設定6相当と表示したのはこれが原因。
+//
+// ボーナス回数はポアソン分布そのものなので、幅を決める必要がない。
+// 回数が少なければ自動的に広く、多ければ自動的に狭くなる。調整つまみは置かない。
+//
+// BBとRBは独立なので、2つのポアソンの積で尽きている。
+// 以前あった「合算にも重み0.45」は、BB+RBを二重に数えていたので外した。
 function _rawLikelihoods(stand, settings) {
-  const { games } = stand;
+  const games = stand.games;
   if (!games || games < 100) return null;
-  // サンプル(G数)が少ないほど分布を広げる(自信を下げる)
-  const k = Math.max(0.12, 0.14 * Math.sqrt(2500 / Math.max(games, 800)));
-  const gauss = (obs, exp) => { const z = (obs - exp) / (exp * k); return Math.exp(-0.5 * z * z); };
-  const raw = {};
 
-  // ダイナム等: BB/RB内訳がなく合成確率のみ
+  // log P(k回 | 期待λ回) の定数部分を除いたもの。比較しかしないので k! は不要。
+  const logP = (k, lam) => (lam > 0 ? k * Math.log(lam) - lam : -Infinity);
+
+  const logs = {};
   if (stand.combined_only) {
-    const combProb = stand.combined_prob || (stand.total_bonus > 0 ? games / stand.total_bonus : 0);
-    if (!combProb || !isFinite(combProb)) return null;
+    const tb = (parseInt(stand.total_bonus) || 0);
+    if (tb <= 0) return null;
     for (const [setting, vals] of Object.entries(settings)) {
-      const expComb = vals.combined || (1 / (1 / vals.bb + 1 / vals.rb));
-      raw[parseInt(setting)] = gauss(combProb, expComb);
+      const cut = vals.combined || (1 / (1 / vals.bb + 1 / vals.rb));
+      logs[parseInt(setting)] = logP(tb, games / cut);
     }
-    return raw;
+  } else {
+    const bb = parseInt(stand.bb) || 0, rb = parseInt(stand.rb) || 0;
+    if (bb + rb <= 0) return null;
+    for (const [setting, vals] of Object.entries(settings)) {
+      logs[parseInt(setting)] = logP(bb, games / vals.bb) + logP(rb, games / vals.rb);
+    }
   }
-
-  const { bb, rb } = stand;
-  if (!bb || !rb) return null;
-  const bbProb = games / bb, rbProb = games / rb, combProb = games / (bb + rb);
-  if (!isFinite(bbProb) || !isFinite(rbProb)) return null;
-  for (const [setting, vals] of Object.entries(settings)) {
-    const expComb = vals.combined || (1 / (1 / vals.bb + 1 / vals.rb));
-    const bbScore = gauss(bbProb, vals.bb);
-    const rbScore = gauss(rbProb, vals.rb);
-    const combScore = gauss(combProb, expComb);
-    raw[parseInt(setting)] = Math.pow(bbScore, 0.20) * Math.pow(rbScore, 0.35) * Math.pow(combScore, 0.45);
-  }
+  // 一番大きいものを引いてから指数に戻す（桁あふれ防止）
+  const mx = Math.max(...Object.values(logs));
+  if (!isFinite(mx)) return null;
+  const raw = {};
+  for (const k of Object.keys(logs)) raw[k] = Math.exp(logs[k] - mx);
   return raw;
 }
 
@@ -270,51 +343,100 @@ const PRIOR_FALLBACK = { 1: 0.42, 2: 0.20, 3: 0.15, 4: 0.13, 5: 0.06, 6: 0.04 };
 const PRIOR_SHRINK_N = 40;     // 機種別の判定台数がこれ未満なら店平均へ縮める
 const PRIOR_MIN_N_STORE = 50;  // 店別を信じる最低台数
 const PRIOR_FLOOR = 0.01;      // どの設定も最低1%は残す（0に張り付くと事後が壊れる）
-const EM_ITER = 300;
-const PRIOR_SAMPLE_MIN_GAMES = 4000; // 設定が読める程度に回っている台だけ母数にする
+// 【2026-12-16】4000Gから1000Gに下げた。
+// 以前は「設定が読める程度に回っている台だけ」を母数にしていたが、これが強い上方バイアス
+// を生んでいた。人は出ている台を打ち続けるので、4000Gまで回った台は「払い出していた台」
+// に偏る。しきい値を変えて測ると水準Lがそのまま動いた（全店・同じ履歴）:
+//      500G → L=2.81 ／ 1000G → 2.87 ／ 2000G → 3.04 ／ 3000G → 3.21 ／ 4000G → 3.41
+// 設定0.6段ぶんの水増し。配分推定は総数の突き合わせなので高G台に限る必要がない。
+// 500Gまで下げてもLはほぼ動かないので、ポアソン数が小さくなりすぎない1000Gを採る。
+const PRIOR_SAMPLE_MIN_GAMES = 1000;
 
 // 履歴から推定した設定配分。loadHistoryData後に buildEmpiricalPriors() で構築する。
 let EMPIRICAL_PRIOR = { overall: { ...PRIOR_FALLBACK }, byStore: {}, byStoreMachine: {}, _n: 0 };
 // 「高設定率」は表示・説明用の要約値（配分の 5+6）。判定そのものには使わない。
 let EMPIRICAL_HIGH = { overall: PRIOR_FALLBACK[5] + PRIOR_FALLBACK[6], byStore: {}, byStoreMachine: {} };
 
-// 尤度ベクトルの集合から、設定配分πを推定する（混合比のEM）。
-// 【重要】素のEM(最尤)は使えない。隣り合う設定の尤度が重なりすぎて混合比が識別できず、
-// 実際に回すと 設2/設5/設6 が下限に張り付き「全体の高設定率1.9%」という現実離れした解に落ちた。
-// そこで業界的に妥当な基準配分 PRIOR_REFERENCE を疑似データとして混ぜたMAP推定にする。
-// 疑似データ数 = PRIOR_REG × 実データ数。データが基準を押し返せた分だけ動く。
-const PRIOR_REFERENCE = { 1: 0.40, 2: 0.18, 3: 0.15, 4: 0.15, 5: 0.08, 6: 0.04 }; // 高設定12%
-const PRIOR_REG = 1.0;
+// 【2026-12-16 全面改訂】基準配分を人が置くのをやめ、データのばらつきから作る。
+//
+// 以前は PRIOR_REFERENCE = {4:.15, 5:.08, 6:.04}（設定4以上27%）を疑似データとして
+// 実データと同数(PRIOR_REG=1.0)混ぜていた。つまり出力の半分は人が置いた仮定で、
+// データがどう言おうと「設定4以上は3割前後」から動けなかった。
+// 実際アプリは全店で31.4%と出していた。
+//
+// しかし素のEMが出していた「高設定1.9%」の方が正しかった。
+// 10月+12月の約2,000台日を過分散検定にかけた結果（2026-12-16）:
+//      ばらつき比 = アイランド米沢1.04 / ベガス米沢1.02 / 成沢0.86 / 天童0.92
+// 全台が同じ設定なら1.0になる指標で、設定6が5%混ざっていれば1.29、4割なら2.14。
+// 実測は全店1.0前後、つまり台ごとの設定差は検出できない。
+// 「現実離れしている」と判断して仮定で上書きしたのが誤りだった。
+//
+// そこで配分は2つの実測量だけから作る:
+//      ① 平均の水準 L … 総ボーナス数と総ゲーム数が、設定いくつの理論値に一致するか
+//      ② 散らばり σ  … 過分散(ばらつき比)から逆算した、設定の広がり
+// どちらも台を1つの設定に決めつけないので、ノイズが設定差に化けない。
+const PRIOR_SIGMA_MIN = 0.30;  // 完全な一点集中にはしない（店は多少は散らす）
+const PRIOR_SIGMA_MAX = 2.00;  // 散らばりの上限
+const PRIOR_MIN_STANDS = 30;   // これ未満の台数では水準も散らばりも測れない
 
-function _emFitPrior(vectors, init) {
-  if (!vectors || !vectors.length) return null;
-  const n = vectors.length;
-  const pseudo = PRIOR_REG * n;
-  let pi = {}, s0 = 0;
-  for (const k of SETTINGS_ALL) { pi[k] = (init && init[k]) || 1 / 6; s0 += pi[k]; }
-  for (const k of SETTINGS_ALL) pi[k] /= s0;
-  for (let it = 0; it < EM_ITER; it++) {
-    const acc = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0 };
-    let used = 0;
-    for (const L of vectors) {
-      const w = {}; let tot = 0;
-      for (const k of SETTINGS_ALL) { const v = (L[k] || 0) * pi[k]; w[k] = v; tot += v; }
-      if (!(tot > 0)) continue;
-      used++;
-      for (const k of SETTINGS_ALL) acc[k] += w[k] / tot;
-    }
-    if (!used) return null;
-    let diff = 0;
-    for (const k of SETTINGS_ALL) {
-      const nv = (acc[k] + pseudo * PRIOR_REFERENCE[k]) / (used + pseudo);
-      diff += Math.abs(nv - pi[k]); pi[k] = nv;
-    }
-    if (diff < 1e-7) break;
+// 設定を連続値Lとして扱い、出現率(1/cut)を線形補間する。
+function _rateAt(vals, key, L) {
+  const lo = Math.max(1, Math.min(5, Math.floor(L))), hi = lo + 1, f = L - lo;
+  const cut = (s) => key === 'combined'
+    ? (vals[s].combined || (1 / (1 / vals[s].bb + 1 / vals[s].rb)))
+    : vals[s][key];
+  return (1 / cut(lo)) * (1 - f) + (1 / cut(hi)) * f;
+}
+
+// 台の集合から設定配分を推定する。samples = [{games, count, vals, key}]
+function _momentPrior(samples) {
+  if (!samples || samples.length < PRIOR_MIN_STANDS) return null;
+  const totCount = samples.reduce((a, s) => a + s.count, 0);
+  if (totCount < 50) return null;
+
+  // ① 総数が一致する水準Lを二分法で探す
+  const expAt = (L) => samples.reduce((a, s) => a + s.games * _rateAt(s.vals, s.key, L), 0);
+  let lo = 1, hi = 6;
+  if (expAt(lo) > totCount) hi = lo;           // 設定1より悪い → 1に張り付ける
+  else if (expAt(hi) < totCount) lo = hi;      // 設定6より良い → 6に張り付ける
+  else for (let i = 0; i < 60; i++) {
+    const mid = (lo + hi) / 2;
+    if (expAt(mid) < totCount) lo = mid; else hi = mid;
   }
-  let t = 0;
-  for (const k of SETTINGS_ALL) { pi[k] = Math.max(PRIOR_FLOOR, pi[k]); t += pi[k]; }
-  for (const k of SETTINGS_ALL) pi[k] /= t;
-  return pi;
+  const L = (lo + hi) / 2;
+
+  // ② 過分散から設定の広がりを逆算する
+  let chi = 0, sumE = 0, sumD = 0, sumD2 = 0, n = 0;
+  const h = 0.01;
+  for (const s of samples) {
+    const E = s.games * _rateAt(s.vals, s.key, L);
+    if (!(E > 0)) continue;
+    chi += Math.pow(s.count - E, 2) / E;
+    sumE += E;
+    // dE/dL … 設定が1段ちがうと期待回数がどれだけ動くか
+    const d = s.games * (_rateAt(s.vals, s.key, Math.min(6, L + h)) - _rateAt(s.vals, s.key, Math.max(1, L - h)))
+              / (Math.min(6, L + h) - Math.max(1, L - h));
+    sumD += d; sumD2 += d * d;
+    n++;
+  }
+  if (n < PRIOR_MIN_STANDS || !(sumD2 > 0) || !(Math.abs(sumD) > 0)) return null;
+  const phi = chi / Math.max(1, n - 1);                      // ばらつき比
+  const spread = Math.sqrt(Math.max(0, phi - 1) * sumE / sumD2);
+  // 【重要】水準L自体の誤差も配分の広さに足す。これが無いと、台数の少ない
+  // 店×機種でLがたまたま高く出たときに「設定4以上」を確信してしまう。
+  // (成沢のミスター417Gの台が66.7%と出たのがこれ。)
+  // ΣRのばらつきは√ΣE、Lが1動くとΣEはΣdだけ動くので SE(L)=√ΣE/|Σd|。
+  const seL = Math.sqrt(sumE) / Math.abs(sumD);
+  let sigma = Math.sqrt(spread * spread + seL * seL);
+  sigma = Math.min(PRIOR_SIGMA_MAX, Math.max(PRIOR_SIGMA_MIN, sigma));
+
+  const p = {}; let t = 0;
+  for (const s of SETTINGS_ALL) { p[s] = Math.exp(-Math.pow(s - L, 2) / (2 * sigma * sigma)); t += p[s]; }
+  for (const s of SETTINGS_ALL) p[s] = Math.max(PRIOR_FLOOR, p[s] / t);
+  t = 0; for (const s of SETTINGS_ALL) t += p[s];
+  for (const s of SETTINGS_ALL) p[s] /= t;
+  p._L = L; p._sigma = sigma; p._phi = phi; p._seL = seL;    // 画面に出すため保持
+  return p;
 }
 
 function _blendPrior(a, b, w) { // w の重みで a、残りで b
@@ -332,27 +454,32 @@ function buildEmpiricalPriors() {
       for (const m of store.machines || []) {
         const mn = hw2fw(m.machine_name || '');
         if (!mn.includes('ジャグラー')) continue;
-        const settings = getMachineSettings(mn);
+        const vals = getMachineSettings(mn);
         for (const st of m.stands || []) {
           if ((st.games || 0) < PRIOR_SAMPLE_MIN_GAMES) continue;
-          const L = _rawLikelihoods({ ...st, machine_name: mn }, settings);
-          if (!L) continue;
-          all.push(L);
-          (byStore[sid] = byStore[sid] || []).push(L);
-          const key = sid + '|' + mn;
-          (bySm[key] = bySm[key] || []).push(L);
+          if (st.bb_only) continue;                 // BIGのみの店は設定が読めない
+          // 設定差が一番出るものを使う: 内訳があればREG、無ければ合算。
+          let count, key;
+          if (st.combined_only) { count = parseInt(st.total_bonus) || 0; key = 'combined'; }
+          else { count = parseInt(st.rb) || 0; key = 'rb'; }
+          if (count <= 0) continue;
+          const sample = { games: st.games, count, vals, key };
+          all.push(sample);
+          (byStore[sid] = byStore[sid] || []).push(sample);
+          const k2 = sid + '|' + mn;
+          (bySm[k2] = bySm[k2] || []).push(sample);
         }
       }
     }
   }
-  const overall = (all.length >= 100 && _emFitPrior(all, PRIOR_FALLBACK)) || { ...PRIOR_FALLBACK };
+  const overall = _momentPrior(all) || { ...PRIOR_FALLBACK };
   EMPIRICAL_PRIOR = { overall, byStore: {}, byStoreMachine: {}, _n: all.length };
   for (const [k, v] of Object.entries(byStore)) {
-    const p = _emFitPrior(v, overall);
+    const p = _momentPrior(v);
     if (p) EMPIRICAL_PRIOR.byStore[k] = { prior: p, n: v.length };
   }
   for (const [k, v] of Object.entries(bySm)) {
-    const p = _emFitPrior(v, overall);
+    const p = _momentPrior(v);
     if (p) EMPIRICAL_PRIOR.byStoreMachine[k] = { prior: p, n: v.length };
   }
   // 表示用の要約
@@ -650,6 +777,9 @@ async function loadHistoryData(base) {
     buildPrevFromHistory();
     // 履歴読み込み完了後に傾向タブを更新
     renderTrendTab();
+    // 鮮度欄のばらつき告知は配分の計算結果を使う。stores.json と history は別々に
+    // 読み込まれるので、どちらが後になってもいいように、ここでもう一度描き直す。
+    renderStoreFreshness();
   } catch { historyData = {}; }
 }
 
@@ -756,7 +886,33 @@ function renderStoreFreshness() {
         ${bbOnlyStores.join('・')}は<b>BIGしか公開していない</b>ため、狙い台の判定から外しています。
         BIGだけでは設定1(1/287)と設定6(1/241)が5000G回しても重なって見分けられません(分離度0.77σ)。
         <span style="color:#888">※2026-12-16まで、この店のBIGを合算として扱う不具合がありました。</span></div>` : '')
+    + renderSpreadNotice()
     + renderBorderNotice();
+}
+
+// ===== 設定のばらつきの告知 =====
+// 【なぜ出すか 2026-12-16】配分推定を直した結果、どの店も「台ごとの設定差が検出できない」
+// という答えになった。これを画面に出さないと、★の数だけ見て「良い台がある」と読んでしまう。
+// 数字は毎回データから計算し直すので、店が設定を入れ始めたら自然に変わる。
+function renderSpreadNotice() {
+  const o = EMPIRICAL_PRIOR && EMPIRICAL_PRIOR.overall;
+  if (!o || typeof o._phi !== 'number') return '';
+  const PAY = {1:97.0,2:98.0,3:99.5,4:102.8,5:105.3,6:109.4};
+  const L = o._L, lo = Math.max(1, Math.min(5, Math.floor(L)));
+  const pay = PAY[lo] + (PAY[lo+1] - PAY[lo]) * (L - lo);
+  const flat = o._phi < 1.15;                 // 設定6が5%混ざれば1.29になる指標
+  const over = pay >= 101;
+  return `<div style="font-size:11px;margin-top:6px;padding:8px;border-radius:6px;
+      background:${flat && !over ? '#ffebee' : '#f1f8e9'};color:#333">
+    <b>実測の設定ばらつき</b>（${EMPIRICAL_PRIOR._n.toLocaleString()}台日・1000G以上）<br>
+    ばらつき比 <b>${o._phi.toFixed(2)}</b>
+    ${flat ? '＝ 台ごとの設定差は検出できない（設定6が5%でも混ざれば1.29になる指標）'
+           : '＝ 台ごとに設定差がある'}<br>
+    平均の水準 <b>設定${L.toFixed(1)}相当</b>・機械割 <b>${pay.toFixed(1)}%</b>
+    ${over ? '（ボーダー101%を超えている）'
+           : '<b style="color:#c1121f">（ボーダー101%に届いていない）</b>'}
+    ${flat && !over ? '<br><b style="color:#c1121f">→ 絞り込んでも拾えるのは偶然の上振れです。</b>' : ''}
+  </div>`;
 }
 
 // ===== 交換率ボーダーの告知 =====
@@ -780,7 +936,7 @@ function renderBorderNotice() {
 // アプリの版。index.html の main.js?v=... と揃えること。
 // 【なぜ画面に出すか】スマホで新機能が見えないとき、キャッシュが古いのか
 // そもそも入っていないのかが分からず、原因切り分けに何往復もしたため。
-const APP_VERSION = '20261014c';
+const APP_VERSION = '20261216a';
 
 function updateDataStatus() {
   const vEl = document.getElementById('app-version');
