@@ -96,9 +96,15 @@ async function __finish(pushPromise){
 // data-page から読んでいる(下のSTEP2)ので、どの店のページに立っていても
 // 同じオリジンの別店を取れる。オリジンをまたぐのはCORSで不可能。
 var __SITES=[
-  {host:'island.pt.teramoba2.com',     stores:[{sid:'yonezawa'},{sid:'kaminoyama'}]},
-  {host:'vegasmobile.pt.teramoba2.com',stores:[{sid:'vegas_yonezawa'}]},
-  {host:'dynam-data.jp',               stores:[{code:'a725254'},{code:'a736724'}]},
+  // 【2026-12-17 追加】南陽・山形・寒河江へ範囲を広げた。データ元はみんパチの各店ページで確認。
+  //   ベガス南陽   vegasmobile/hl-107 （米沢hl-105・成沢hl-106の続き番号）
+  //   アイランド長井 island/nagai       （米沢yonezawa・上山kaminoyamaと同型）
+  //   ダイナム山形   dynam-data a725356
+  //   ダイナム寒河江 dynam-data a725566
+  // マルハン(米沢/宮町/寒河江)は台データを公開していないので足せない。
+  {host:'island.pt.teramoba2.com',     stores:[{sid:'yonezawa'},{sid:'kaminoyama'},{sid:'nagai'}]},
+  {host:'vegasmobile.pt.teramoba2.com',stores:[{sid:'vegas_yonezawa'},{sid:'vegas_nanyo'}]},
+  {host:'dynam-data.jp',               stores:[{code:'a725254'},{code:'a736724'},{code:'a725356'},{code:'a725566'}]},
 ];
 var __site=__SITES.filter(function(s){return location.hostname.indexOf(s.host)>=0;})[0];
 // 呼び出し側が1店だけ指定してきたらそれに従う(新しいローダーとの二重ループ防止)
@@ -110,6 +116,7 @@ __list.sort(function(a,b){
   var k=function(x){
     var v=x.code||x.sid||'';
     if(v==='vegas_yonezawa')v='hl-105';
+    if(v==='vegas_nanyo')v='hl-107';
     return (v&&location.href.indexOf(v)>=0)?0:1;
   };
   return k(a)-k(b);
@@ -130,7 +137,9 @@ if(__list.length>1){
   }
 }
 var __names={yonezawa:'アイランド米沢',kaminoyama:'1円劇場上山',vegas_yonezawa:'ベガス米沢',
-             a725254:'ダイナム米沢',a736724:'ダイナム天童'};
+             a725254:'ダイナム米沢',a736724:'ダイナム天童',
+             nagai:'アイランド長井',vegas_nanyo:'ベガス南陽',
+             a725356:'ダイナム山形',a725566:'ダイナム寒河江'};
 
 for(var __i=0;__i<__list.length;__i++){
   window.__JUG_SID__   = __list[__i].sid  || null;
@@ -154,7 +163,8 @@ if(location.href.includes('dynam-data.jp')){
   // 【2026-12-15】天童と米沢は同じ www.dynam-data.jp。ローダーが
   // window.__JUG_STORE__ を差し替えて1回の実行で両店とも回す。
   var storeCode=(typeof window!=='undefined'&&window.__JUG_STORE__)||dm[1];
-  var DSTORES={'a725254':{sid:'dynam_yonezawa',name:'ダイナム米沢店'},'a736724':{sid:'dynam_tendo',name:'ダイナム天童店'}};
+  var DSTORES={'a725254':{sid:'dynam_yonezawa',name:'ダイナム米沢店'},'a736724':{sid:'dynam_tendo',name:'ダイナム天童店'},
+               'a725356':{sid:'dynam_yamagata',name:'ダイナム山形店'},'a725566':{sid:'dynam_sagae',name:'ダイナム寒河江店'}};
   // 【2026-10-14】未知のホールコードで勝手にIDを作らないこと。
   // 以前 dynam_a736724 という重複IDができ、今回も古いコードが動いた結果
   // pscube_c741309(全台G数0)がstores.jsonに紛れ込んだ。どちらも、本来は
@@ -352,15 +362,21 @@ if(location.href.includes('p-town.dmm.com')){
 // data-page から読んでいるため（下の STEP2 を参照）。ローダーが
 // window.__JUG_SID__ を順に差し替えて、1回の実行で同サイトの全店を回す。
 var sid=(typeof window!=='undefined'&&window.__JUG_SID__)||
-  ((location.href.includes('vegasmobile')&&location.href.includes('hl-105'))?'vegas_yonezawa':location.href.includes('yonezawa')?'yonezawa':location.href.includes('kaminoyama')?'kaminoyama':null);
-if(!sid){alert('この店舗サイトには対応していません。\n対応: アイランド米沢/上山/ベガス米沢(テラモバ)、ダイナム米沢/天童(dynam-data.jp)、ベガス成沢(pscube.jp)\n現在のURL: '+location.hostname);return;}
-var sname={yonezawa:'アイランド米沢店',kaminoyama:'1円劇場上山店',vegas_yonezawa:'ベガスベガス米沢店'}[sid];
+  ((location.href.includes('vegasmobile')&&location.href.includes('hl-105'))?'vegas_yonezawa':
+   (location.href.includes('vegasmobile')&&location.href.includes('hl-107'))?'vegas_nanyo':
+   location.href.includes('yonezawa')?'yonezawa':location.href.includes('kaminoyama')?'kaminoyama':
+   location.href.includes('nagai')?'nagai':null);
+if(!sid){alert('この店舗サイトには対応していません。\n対応: アイランド米沢/上山/長井・ベガス米沢/南陽(テラモバ)、ダイナム米沢/天童/山形/寒河江(dynam-data.jp)、ベガス成沢/MGM米沢(pscube.jp)\n現在のURL: '+location.hostname);return;}
+var sname={yonezawa:'アイランド米沢店',kaminoyama:'1円劇場上山店',vegas_yonezawa:'ベガスベガス米沢店',
+           nagai:'アイランド長井店',vegas_nanyo:'ベガスベガス南陽店'}[sid];
 // hall_idはページのpropsから自動検出される（下記propsHid）。ここは検出失敗時のフォールバック値。
 // ベガス米沢のテラモバ内部hall_id=435（hall_informations.hall_id）。propsからも自動検出される。
 // ※ベガス成沢はテラモバ(hl-106)が500で非公開。P'sCUBE側（上のpscube.jp分岐）で取得する。
+// 長井と南陽の内部hall_idは未調査。propsからの自動検出に任せる（検出できなければ止まる）。
 var hid={yonezawa:292,kaminoyama:1303,vegas_yonezawa:435}[sid];
 // standlist_slotフォールバック用のURLパスセグメント（ベガスはテラモバ上のパスがhl-105）
-var pathSeg={yonezawa:'yonezawa',kaminoyama:'kaminoyama',vegas_yonezawa:'hl-105'}[sid];
+var pathSeg={yonezawa:'yonezawa',kaminoyama:'kaminoyama',vegas_yonezawa:'hl-105',
+             nagai:'nagai',vegas_nanyo:'hl-107'}[sid];
 var bar=document.createElement('div');
 bar.style='position:fixed;top:10px;right:10px;background:#e63946;color:#fff;padding:10px 16px;border-radius:8px;z-index:99999;font-size:12px;font-family:sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.3);max-width:85vw;word-break:break-all';
 bar.textContent='🎰 v10 起動中...';document.body.appendChild(bar);

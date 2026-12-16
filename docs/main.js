@@ -155,6 +155,18 @@ const STORE_RATES = {
   dynam_tendo:    { coinsPer1000: 88, exchangeYenPerCoin: 100 / 10 },
   // 米沢は「非等価」としか出ておらず交換枚数が不明。同チェーンの天童と同じと仮定している。
   dynam_yonezawa: { coinsPer1000: 89, exchangeYenPerCoin: 100 / 10, exchangeAssumed: true },
+
+  // 【2026-12-17 追加】南陽・山形・寒河江へ範囲を広げた。交換率はみんパチの各店ページの記載。
+  // 投稿型サイトなので、行ったら必ず店頭の景品交換一覧と突き合わせること。
+  // 等価の店は1軒も無かった。4店とも実質88〜89%で、既存6店と同じ壁の中にある。
+  // 21.74円(46枚貸し) / 5.2枚交換 → 実質88.5%
+  nagai:          { coinsPer1000: 46, exchangeYenPerCoin: 100 / 5.2 },
+  // 21.27円(47枚貸し) / 5.3枚交換 → 実質88.7%
+  vegas_nanyo:    { coinsPer1000: 47, exchangeYenPerCoin: 100 / 5.3 },
+  // 21.74円(46枚貸し) / 5.2枚交換 → 実質88.5%。同じダイナムでも米沢・天童と違い20スロがある。
+  dynam_yamagata: { coinsPer1000: 46, exchangeYenPerCoin: 100 / 5.2 },
+  // 低貸(1000円88枚=11.36円) / 10枚交換 → 実質88.0%
+  dynam_sagae:    { coinsPer1000: 88, exchangeYenPerCoin: 100 / 10 },
 };
 const DEFAULT_COINS_PER_1000 = 46;
 
@@ -672,6 +684,10 @@ const STORE_NAME_FIX = {
   'dynam_yonezawa': 'ダイナム米沢店',
   'mgm_yonezawa': 'MGM米沢店',
   'vegas_narusawa': 'ベガスベガス成沢店',
+  'nagai': 'アイランド長井店',
+  'vegas_nanyo': 'ベガスベガス南陽店',
+  'dynam_yamagata': 'ダイナム山形店',
+  'dynam_sagae': 'ダイナム寒河江店',
 };
 function normalizeStoresDict(stores) {
   if (!stores) return stores;
@@ -936,7 +952,7 @@ function renderBorderNotice() {
 // アプリの版。index.html の main.js?v=... と揃えること。
 // 【なぜ画面に出すか】スマホで新機能が見えないとき、キャッシュが古いのか
 // そもそも入っていないのかが分からず、原因切り分けに何往復もしたため。
-const APP_VERSION = '20261216a';
+const APP_VERSION = '20261217a';
 
 function updateDataStatus() {
   const vEl = document.getElementById('app-version');
