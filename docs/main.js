@@ -717,7 +717,18 @@ function buildAllStands() {
   }
   // 古い店のデータで今日の判定をしない
   allStands = allStands.filter(s => s._ageDays < STALE_STORE_DAYS);
+
+  // BIGしか公開していない店(MGM米沢)は順位付けから外す。
+  // 【2026-12-16】それまでMGMのBIGを合算として記録していたため、1/250前後という
+  // 有り得ない合算値で判定していた。収集側は直したが、BIGだけでは
+  // 設定1(1/287)と設定6(1/241)の分離度が5000Gでも0.77σしかなく、
+  // 何回まわしても設定は見分けられない。推測を出すより、出さない方が正しい。
+  bbOnlyStores = [...new Set(allStands.filter(s => s.bb_only).map(s => s.store_name))];
+  allStands = allStands.filter(s => !s.bb_only);
 }
+
+// BIGのみで除外した店の名前。理由を画面に出すために持っておく。
+let bbOnlyStores = [];
 
 // 店ごとの鮮度を一覧で出す。古い店を黙って混ぜないための表示。
 function renderStoreFreshness() {
@@ -741,6 +752,10 @@ function renderStoreFreshness() {
   el.innerHTML = rows
     + (anyStale ? `<div style="font-size:11px;color:#c1121f;margin-top:4px">⚠が付いた店は取得に失敗して古いデータのままです。今日の狙い台からは外しています。</div>` : '')
     + (anyUnknown ? `<div style="font-size:11px;color:#888;margin-top:4px">「日付不明」の店は、新しいスクリプトでまだ取り直していません。1回取得すると日付が入ります。</div>` : '')
+    + (bbOnlyStores.length ? `<div style="font-size:11px;color:#c1121f;margin-top:4px">
+        ${bbOnlyStores.join('・')}は<b>BIGしか公開していない</b>ため、狙い台の判定から外しています。
+        BIGだけでは設定1(1/287)と設定6(1/241)が5000G回しても重なって見分けられません(分離度0.77σ)。
+        <span style="color:#888">※2026-12-16まで、この店のBIGを合算として扱う不具合がありました。</span></div>` : '')
     + renderBorderNotice();
 }
 

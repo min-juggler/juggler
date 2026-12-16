@@ -23,7 +23,7 @@
   ② nc-m05-003.php?<機種クエリ>          → その機種の台一覧 Dai[]
   Dai[] の各台は D0(当日)〜Dn(n日前) を持つ。保持日数は店で違う:
      成沢 D0〜D6 (7日) / MGM D0〜D2 (3日)
-  合算データのキーも店で違う(成沢=toku0 / MGM=toku1)ので決め打ちせず走査する。
+  toku* の番号の意味は TOKU_MEANING を見ること。成沢は合算、MGMはBIGのみ。
 
 【自己修復】
 毎回「その店が保持している全日分」を取り直して履歴にマージする。
@@ -85,14 +85,30 @@ def get_json(url):
     return json.loads(t)
 
 
-def pick_toku(day):
-    """合算データの入ったキーは店により toku0 / toku1 と違う。ratio を持つものを探す。"""
+# toku* の番号が何を指すかは表示テンプレート(nc-v05-0xx.php)に定義されている。
+# 2026-12-16 に実物から確認:
+#     toku0 = 合成確率 / toku1 = BIG / toku4 = AT/ART / toku5 = REG
+# 店によって公開している列が違う。ジャグラーについては:
+#     成沢(nc-v05-011) = toku0 だけ → 合算が取れる
+#     MGM (nc-v05-001) = toku1 だけ → BIGしか取れない
+# 以前は「ratio を持つ最初の toku」を拾っていたため、MGMのBIGを合算として
+# 記録してしまっていた(10月から12月まで。1/250前後という有り得ない合算値になる)。
+# 番号は意味で引くこと。知らない番号が来たら黙って拾わない。
+TOKU_MEANING = {"toku0": "combined", "toku1": "bb", "toku5": "rb"}
+
+
+def read_bonus(day):
+    """その台日から取れるボーナス情報を {種類: {count, ratio}} で返す。"""
+    out = {}
     if not isinstance(day, dict):
-        return None
+        return out
     for k, v in day.items():
-        if re.fullmatch(r"toku\d+", k) and isinstance(v, dict) and "ratio" in v:
-            return v
-    return None
+        if not (re.fullmatch(r"toku\d+", k) and isinstance(v, dict) and "ratio" in v):
+            continue
+        kind = TOKU_MEANING.get(k)
+        if kind:
+            out[kind] = v
+    return out
 
 
 def day_keys(dai):
@@ -143,22 +159,41 @@ def collect_hall(hall, sid, name):
                 if len(ymd) != 8:
                     continue
                 date = "%s-%s-%s" % (ymd[:4], ymd[4:6], ymd[6:8])
-                tk = pick_toku(day)
-                bonus = int((tk or {}).get("count") or 0)
-                try:
-                    prob = float((tk or {}).get("ratio") or 0)
-                except (TypeError, ValueError):
-                    prob = 0.0
-                games = round(bonus * prob) if bonus > 0 and prob > 0 else 0
-                by_date.setdefault(date, {}).setdefault(mname, []).append({
+                b = read_bonus(day)
+
+                def num(kind, field):
+                    try:
+                        return float((b.get(kind) or {}).get(field) or 0)
+                    except (TypeError, ValueError):
+                        return 0.0
+
+                # count × ratio は、どの種類で計算しても総ゲーム数になる。
+                games = 0
+                for kind in ("combined", "bb", "rb"):
+                    c, r = num(kind, "count"), num(kind, "ratio")
+                    if c > 0 and r > 0:
+                        games = round(c * r)
+                        break
+
+                rec = {
                     "rack_no": normalize_rack(day.get("cd_dai")),
                     "machine_name": mname,
                     "games": games,
-                    "bb": 0, "rb": 0, "diff": 0,
-                    "total_bonus": bonus,
-                    "combined_prob": prob,
-                    "combined_only": True,
-                })
+                    "bb": int(num("bb", "count")),
+                    "rb": int(num("rb", "count")),
+                    "diff": 0,
+                }
+                if "combined" in b:
+                    rec["total_bonus"] = int(num("combined", "count"))
+                    rec["combined_prob"] = num("combined", "ratio")
+                    rec["combined_only"] = True
+                elif "bb" in b and "rb" not in b:
+                    # BIGしか公開していない店(MGM)。合算のふりをさせない。
+                    # BIGだけでは設定1と設定6の分離度が0.77σしかなく、
+                    # 5000回してもまず見分けられないので、アプリ側で順位付けから外す。
+                    rec["bb_prob"] = num("bb", "ratio")
+                    rec["bb_only"] = True
+                by_date.setdefault(date, {}).setdefault(mname, []).append(rec)
 
     now = datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
     out = {}
