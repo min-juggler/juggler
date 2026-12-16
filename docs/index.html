@@ -170,6 +170,19 @@
           <summary style="font-weight:700;font-size:15px;cursor:pointer;color:#1d3557">🪑 座る台の見分け方（タップで開く）</summary>
           <div style="font-size:13px;line-height:1.9;color:#333;margin-top:10px">
             <p style="color:#888;font-size:12px;margin-bottom:8px">※アプリのリストは"当たりを付ける参考"。最終判断は目の前の台の今の数字（上の電卓）で。</p>
+            <!-- 【2026-12-16】仮定ではなく実測を置く。
+                 これが無いと、下の②③だけ読んで「絞れば勝てる」と思ってしまう。
+                 データが変わったら measure/disp スクリプトで測り直して書き換えること。 -->
+            <div style="background:#ffebee;border:2px solid #c62828;border-radius:8px;padding:12px;margin-bottom:10px">
+              <b style="color:#c62828">⓪ 実測（2026-12-16）：この4店では、いま打つ理由が見つかっていない</b><br>
+              10月＋12月の<b>約2,000台日</b>を測った結果:<br>
+              ・台ごとの設定差が<b>ほぼ無い</b>　ばらつき比 <b>0.86〜1.04</b>（＝偶然とほぼ同じ）<br>
+              　　※設定6が5%でも混ざっていれば1.29、4割なら2.14になるはずの指標<br>
+              ・店の平均は<b>設定2.7〜3.3相当</b>、機械割 <b>99.1〜100.5%</b> ＝ <b>全店ボーダー(101%)割れ</b><br>
+              <b>高設定を探す以前に、置かれていない。</b>下の②③で絞っても拾えるのは偶然の上振れだけ。<br>
+              <span style="font-size:12px;color:#555">内訳: アイランド米沢 RB1/328 ／ ベガス米沢 RB1/346 ／ ベガス成沢 合算1/146 ／ ダイナム天童 合算1/153。<br>
+              上山とダイナム米沢はデータ不足、MGM米沢は数値が壊れているため除外。</span>
+            </div>
             <div style="background:#fce4ec;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>① まず全台を見てから決める</b><br>
               ・良さそうな1台目に<b>即座らない</b><br>
@@ -183,9 +196,10 @@
             </div>
             <div style="background:#e8f5e9;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>③ 座っていい台</b><br>
-              ・マイジャグ/アイム → <b>RB 1/250以下</b><br>
+              ・マイジャグ → <b>RB 1/250以下</b><br>
+              ・<b>アイムは外す</b>（設定6でも105.5%しかなく、同じ基準で絞っても期待値マイナス）<br>
               ・ゴーゴー/ミスター等 → <b>合算 1/128以下 かつ RB 1/290以下</b><br>
-              ・どちらも <b>G2000以上</b>（未満はブレるので信用しない）
+              ・どちらも <b>G4000以上</b>（⓪の通り店のクセが使えないので、2000Gでは早すぎる）
             </div>
             <div style="background:#ffebee;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>④ 即・除外する罠</b><br>
