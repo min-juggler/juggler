@@ -71,18 +71,7 @@
         <p style="font-size:12px;color:#888;margin:-4px 0 10px">台のデータパネルの「累計ゲーム数・BB・RB」を入れるだけ。ネットのデータと違ってても、目の前の台の生数字で判定します。</p>
         <div class="form-row">
           <label>店</label>
-          <select id="calc-store">
-            <option value="yonezawa">アイランド米沢（46枚）</option>
-            <option value="kaminoyama">1円劇場上山（46枚）</option>
-            <option value="vegas_yonezawa">ベガス米沢（46枚）</option>
-            <option value="vegas_narusawa">ベガス成沢（46枚）</option>
-            <option value="dynam_yonezawa">ダイナム米沢（88枚）</option>
-            <option value="dynam_tendo">ダイナム天童（88枚）</option>
-            <option value="vegas_nanyo">ベガス南陽（47枚）</option>
-            <option value="nagai">アイランド長井（46枚）</option>
-            <option value="dynam_yamagata">ダイナム山形（46枚）</option>
-            <option value="dynam_sagae">ダイナム寒河江（88枚）</option>
-          </select>
+          <select id="calc-store"><!-- 中身は main.js の STORE_RATES から作る --></select>
         </div>
         <div class="form-row">
           <label>残り予算</label>
@@ -91,13 +80,19 @@
         <div class="form-row">
           <label>機種</label>
           <select id="calc-machine" onchange="toggleBudou();renderProbPanel()">
-            <option value="マイジャグラーⅤ" data-budou="1">マイジャグ</option>
-            <option value="ファンキージャグラー2" data-budou="1">ファンキー</option>
+            <option value="マイジャグラーV" data-budou="1">マイジャグ</option>
+            <option value="ファンキージャグラー2" data-budou="1">ファンキー2</option>
             <option value="ミスタージャグラー" data-budou="1">ミスター</option>
+            <option value="ゴーゴージャグラー3">ゴーゴー3</option>
             <option value="ネオアイムジャグラーEX">アイム</option>
-            <option value="ゴーゴージャグラー">ゴーゴー</option>
-            <option value="ハッピージャグラー">その他(ハッピー等)</option>
+            <option value="ウルトラミラクルジャグラー">ウルトラミラクル</option>
+            <option value="ジャグラーガールズSS">ガールズSS</option>
+            <option value="ハッピージャグラーVIII">ハッピー</option>
           </select>
+        </div>
+        <div class="form-row">
+          <label>台番号<br><span style="font-size:10px;color:#999">任意</span></label>
+          <div class="input-group"><input type="number" id="calc-rack" placeholder="例: 777"><span class="unit">番</span></div>
         </div>
         <div class="form-row">
           <label>ゲーム数</label>
@@ -174,45 +169,37 @@
           <summary style="font-weight:700;font-size:15px;cursor:pointer;color:#1d3557">🪑 座る台の見分け方（タップで開く）</summary>
           <div style="font-size:13px;line-height:1.9;color:#333;margin-top:10px">
             <p style="color:#888;font-size:12px;margin-bottom:8px">※アプリのリストは"当たりを付ける参考"。最終判断は目の前の台の今の数字（上の電卓）で。</p>
-            <!-- 【2026-12-16】仮定ではなく実測を置く。
-                 これが無いと、下の②③だけ読んで「絞れば勝てる」と思ってしまう。
-                 データが変わったら measure/disp スクリプトで測り直して書き換えること。 -->
-            <div style="background:#ffebee;border:2px solid #c62828;border-radius:8px;padding:12px;margin-bottom:10px">
-              <b style="color:#c62828">⓪ 実測（2026-12-16）：この4店では、いま打つ理由が見つかっていない</b><br>
-              10月＋12月の<b>約2,000台日</b>を測った結果:<br>
-              ・台ごとの設定差が<b>ほぼ無い</b>　ばらつき比 <b>0.86〜1.04</b>（＝偶然とほぼ同じ）<br>
-              　　※設定6が5%でも混ざっていれば1.29、4割なら2.14になるはずの指標<br>
-              ・店の平均は<b>設定2.7〜3.3相当</b>、機械割 <b>99.1〜100.5%</b> ＝ <b>全店ボーダー(101%)割れ</b><br>
-              <b>高設定を探す以前に、置かれていない。</b>下の②③で絞っても拾えるのは偶然の上振れだけ。<br>
-              <span style="font-size:12px;color:#555">内訳: アイランド米沢 RB1/328 ／ ベガス米沢 RB1/346 ／ ベガス成沢 合算1/146 ／ ダイナム天童 合算1/153。<br>
-              上山とダイナム米沢はデータ不足、MGM米沢は数値が壊れているため除外。</span>
+            <!-- 数字は書かない。店の実績は上の「店ごとの実績」に毎回データから計算して出す。
+                 以前はここに固定の数字を書いていて、データが変わっても古いまま残っていた。 -->
+            <div style="background:#fff8e1;border:2px solid #f9a825;border-radius:8px;padding:12px;margin-bottom:10px">
+              <b style="color:#b26a00">⓪ まず「いつ・どの店か」で決める</b><br>
+              ・いま平均でボーダーを超えている候補（毎回データから計算）:
+              <div id="guide-where" style="margin:4px 0">データ読み込み中…</div>
+              ・それ以外の店・日・台は、客全員の平均がボーダー割れ。<b>行かないのが一番の得</b>
             </div>
             <div style="background:#fce4ec;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>① まず全台を見てから決める</b><br>
               ・良さそうな1台目に<b>即座らない</b><br>
-              ・候補を全部この電卓にかけて、<b>推定設定が一番高い1台だけ</b>に予算を集中
+              ・候補を全部上の電卓にかけて、<b>期待機械割が一番高い1台だけ</b>に予算を集中
             </div>
             <div style="background:#ede7f6;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>② 残り予算で1000G回せないなら座らない</b><br>
               ・47枚貸しなら1000G ≒ <b>1.5万円</b>の余力が必要<br>
-              ・163G＝期待値はブレの28%／1000G＝69%／3000G＝120%<br>
+              ・本物の設定5でも、期待値はブレの <b>1000Gで約3割／3000Gで約6割</b><br>
               ・<b>短時間で良台を打つのは「+EV」ではなくギャンブル</b>
             </div>
             <div style="background:#e8f5e9;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>③ 座っていい台</b><br>
-              ・マイジャグ → <b>RB 1/250以下</b><br>
-              ・<b>アイムは外す</b>（設定6でも105.5%しかなく、同じ基準で絞っても期待値マイナス）<br>
-              ・ゴーゴー/ミスター等 → <b>合算 1/128以下 かつ RB 1/290以下</b><br>
-              ・どちらも <b>G4000以上</b>（⓪の通り店のクセが使えないので、2000Gでは早すぎる）
+              <div id="guide-seat" style="margin-top:4px">データ読み込み中…</div>
             </div>
             <div style="background:#ffebee;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>④ 即・除外する罠</b><br>
               ・差枚が大きくプラス(+1500超)なのに <b>RB 1/300超</b> → BB上振れの偽物。座らない<br>
-              ・リストで上位でも、現地でRBが③を割ってたら外す
+              ・リストで上位でも、現地のRBが③に届かなければ外す
             </div>
             <div style="background:#e3f2fd;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>⑤ 穴場（群衆が見落とす本物）</b><br>
-              ・差枚は地味orマイナスなのに <b>RB 1/250以下</b> の空き台 → 狙い目
+              ・差枚は地味orマイナスなのに <b>RBが③を満たす</b>空き台 → 狙い目
             </div>
             <div style="background:#fff3e0;border-radius:8px;padding:10px;margin-bottom:8px">
               <b>⑥ 空いてなかったら</b><br>
@@ -220,7 +207,7 @@
             </div>
             <div style="background:#f3e5f5;border-radius:8px;padding:10px">
               <b>⑦ 座った後</b><br>
-              ・1000gごとに③の数字をキープしてるか再確認。割れたら即撤退
+              ・1000Gごとに電卓へ入れ直す。<b>❌に変わったら即撤退</b>
             </div>
           </div>
         </details>
@@ -237,7 +224,7 @@
         <div class="section-header">
           <h2>📊 店舗の傾向</h2>
         </div>
-        <p style="font-size:12px;color:#999;padding:0 16px 6px">過去データから据え置き傾向を分析（朝イチの狙い方）</p>
+        <p style="font-size:12px;color:#999;padding:0 16px 6px">同じ台の前日と翌日を比べて、据え置きやクセの有無を調べています</p>
         <div id="tendency-list"></div>
       </section>
 
@@ -247,7 +234,7 @@
           <h2>🌅 朝イチ狙い台</h2>
           <span id="morning-count" class="badge"></span>
         </div>
-        <p style="font-size:12px;color:#999;padding:0 16px 6px">前日データから据え置き期待台をピックアップ</p>
+        <p style="font-size:12px;color:#999;padding:0 16px 6px">据え置きの形跡がある店だけ、前日の良台を表示</p>
         <div id="morning-list"></div>
       </section>
 
@@ -257,7 +244,7 @@
           <h2>🌆 夕方以降狙い台</h2>
           <span id="evening-count" class="badge"></span>
         </div>
-        <p style="font-size:12px;color:#999;padding:0 16px 6px">当日データ（十分なG数）から高設定確定に近い台</p>
+        <p style="font-size:12px;color:#999;padding:0 16px 6px">当日データが良い台（店の実績も加味）</p>
         <div id="evening-list"></div>
       </section>
 
@@ -290,7 +277,7 @@
         <div class="section-header">
           <h2>📈 設定傾向（過去データ）</h2>
         </div>
-        <p style="font-size:12px;color:#999;padding:0 16px 8px">台番ごとの推定設定推移。<span style="background:#2d6a4f;color:#fff;padding:1px 5px;border-radius:3px;font-size:11px">6</span><span style="background:#52b788;color:#fff;padding:1px 5px;border-radius:3px;font-size:11px">5</span><span style="background:#b7e4c7;padding:1px 5px;border-radius:3px;font-size:11px">4</span>が複数日続く台に注目</p>
+        <p style="font-size:12px;color:#999;padding:0 16px 8px">直近31日、その日の数字に一番近い設定。<b>1日ぶんの色は誤差が大きく、6が出ても設定6とは限りません</b>。🔥は最近ずっと強い台番号だけに付きます</p>
         <div id="trend-store-tabs" style="display:flex;gap:8px;padding:0 16px 8px;overflow-x:auto"></div>
         <div id="trend-machine-tabs" style="display:flex;gap:6px;padding:0 16px 8px;overflow-x:auto;flex-wrap:wrap"></div>
         <div id="trend-table-wrap" style="overflow-x:auto;padding:0 16px 16px">
@@ -385,6 +372,6 @@
 
   </div><!-- /app -->
 
-  <script src="main.js?v=20261014c"></script>
+  <script src="main.js?v=20261223a"></script>
 </body>
 </html>

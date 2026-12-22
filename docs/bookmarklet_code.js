@@ -110,6 +110,11 @@ var __site=__SITES.filter(function(s){return location.hostname.indexOf(s.host)>=
 // 呼び出し側が1店だけ指定してきたらそれに従う(新しいローダーとの二重ループ防止)
 var __only=(window.__JUG_SID__||window.__JUG_STORE__)
   ? [{sid:window.__JUG_SID__||null,code:window.__JUG_STORE__||null}] : null;
+// 【2026-12-23】登録済みのブックマークは店を名指しで1店ずつ回してくる（リストが焼き付いている）。
+// そのため12/17に__SITESへ足した4店は、ブックマークを押しても一度も回っていなかった。
+// 名指しされた店に「相乗り」させて、登録し直さなくても新しい店まで取れるようにする。
+var __RIDE={kaminoyama:[{sid:'nagai'}],vegas_yonezawa:[{sid:'vegas_nanyo'}],a736724:[{code:'a725356'},{code:'a725566'}]};
+if(__only)__only=__only.concat(__RIDE[__only[0].sid||__only[0].code]||[]);
 var __list=__only||(__site?__site.stores.slice():[{}]);
 // 今いるページの店を先頭に。そこは確実に認証を通っているので切り分けやすい。
 __list.sort(function(a,b){
@@ -598,7 +603,8 @@ try{
       var props=JSON.parse(decoded).props||{};
       var data=props.data||{};
       var propsHid=props.hall_id||props.hallId||data.hall_id||(props.hall_informations&&props.hall_informations.hall_id);
-      if(propsHid)hid=parseInt(propsHid);
+      // 開いているページが別の店なら、そのhall_idは使わない（他店のデータをこの店の名前で保存してしまう）
+      if(propsHid&&location.pathname.split('/')[1]===pathSeg)hid=parseInt(propsHid);
       // dataの全配列フィールドをスキャン（ネスト含む）
       function scanForMachineNames(obj,depth){
         if(!obj||depth>3)return;
@@ -687,6 +693,12 @@ try{
   if(!encKey){
     bar.textContent='❌ AES鍵取得失敗 ok='+dbgStep2.ok+' nodp='+dbgStep2.nodp+' nokey='+dbgStep2.nokey;
     setTimeout(()=>{bar.textContent='🔍 最後の200URL機種:'+dbgStep2.lastUrl+' sp.data.keys='+dbgStep2.lastKeys;},4000);
+    setTimeout(()=>bar.remove(),15000);return;
+  }
+
+  // hall_idが分からないまま進むと、別の店のデータを取り違えかねない
+  if(!hid){
+    bar.style.background='#888';bar.textContent='❌ '+sname+': 店の番号(hall_id)が読めませんでした。この店のページを一度開いてから試してください';
     setTimeout(()=>bar.remove(),15000);return;
   }
 
